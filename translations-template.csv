@@ -1,0 +1,713 @@
+﻿key,scope,translate_as_interface,source_ru,en,es,pt-BR,context
+common.all,interface,True,Все,All,Todos,Todos,semantic
+common.cancel,interface,True,Отмена,Cancel,Cancelar,Cancelar,semantic
+common.close,interface,True,Закрыть,Close,Cerrar,Fechar,semantic
+common.continue,interface,True,Продолжить,Continue,Continuar,Continuar,semantic
+common.none,interface,True,Нет,None,Ninguno,Nenhum,semantic
+common.open,interface,True,Открыть,Open,Abrir,Abrir,semantic
+common.save,interface,True,Сохранить,Save,Guardar,Salvar,semantic
+common.search,interface,True,Поиск,Search,Buscar,Pesquisar,semantic
+discovered.000919d5,runtime,False,Для внешнего источника нужна ссылка. Добавьте ссылку на первоисточник.,,,,dom-text
+discovered.00603d4d,runtime,False,минут,,,,dom-text
+discovered.02255054,runtime,False,Геотег не определён (в географии не распознана страна).,,,,dom-text
+discovered.0298139b,runtime,False,▼ −4% к прошлой,,,,dom-text
+discovered.029a9282,runtime,False,"Публикация создаётся из материала (связь по material_id сохраняется). Медиа материала подтягиваются автоматически; можно догрузить свои файлы (обложка, обработанное видео). Источник наследуется snapshot-ом.",,,,dom-text
+discovered.04b349fc,runtime,False,Без скрытого рекомендательного алгоритма — по дате,,,,dom-text
+discovered.04d1581a,runtime,False,ID: 542350 · mat_88101 · медиа: 1,,,,dom-text
+discovered.054bf6ae,runtime,False,⚠ Зависимость от Facebook как неконтролируемого канала дистрибуции — ключевой риск экосистемы (из стратегического анализа).,,,,dom-text
+discovered.08e8302e,runtime,False,Прямые заходы,,,,dom-text
+discovered.0930e2b4,runtime,False,Предпубликационная модерация,,,,dom-text
+discovered.0a0e3df9,runtime,False,Новый запуск SpaceX: что известно.,,,,dom-text
+discovered.0ae786a0,runtime,False,менять название и тему,,,,dom-attribute
+discovered.0e8e4cb0,runtime,False,2 польз.,,,,dom-text
+discovered.0f9e661e,runtime,False,Например: Elecciones 2026,,,,dom-attribute
+discovered.0ff6b580,runtime,False,(медиа материала + свои загруженные; перетащите — первая плитка станет обложкой),,,,dom-text
+discovered.10cf9191,runtime,False,Вход через id.express,,,,dom-text
+discovered.129acb6e,runtime,False,Статус выдаётся только после KYC,,,,dom-attribute
+discovered.12a375fb,runtime,False,адаптивный,,,,dom-text
+discovered.13dd2273,runtime,False,Новых подписок,,,,dom-text
+discovered.152c67d2,runtime,False,Добавьте хотя бы один тематический тег (1–11); первый — главный,,,,dom-text
+discovered.156e136b,runtime,False,все,,,,dom-text
+discovered.15f7fe41,runtime,False,Протесты в столице: кадры очевидца.,,,,dom-text
+discovered.15fa1a3a,runtime,False,Аналитика · Активность,,,,dom-text
+discovered.15ff78de,runtime,False,Аналитика · Аудитория,,,,dom-text
+discovered.1634c2d6,runtime,False,Скрыто в MVP — flow за permission can_create_channel (404 без права),,,,dom-text
+discovered.175945e7,runtime,False,Категория контента,,,,dom-text
+discovered.17735cae,runtime,False,Укажи название,,,,dom-text
+discovered.17a5772c,runtime,False,прямоугольник 300×250,,,,dom-text
+discovered.17a6bdb6,runtime,False,"Начните вводить: «Bo» → Bogotá, Colombia",,,,dom-attribute
+discovered.17d556ab,runtime,False,Прочее,,,,dom-text
+discovered.18066403,runtime,False,Основная метрика MVP — доля открытий из показов. Без скрытого алгоритма: лента хронологическая.,,,,dom-text
+discovered.187986e8,runtime,False,"Впишите город — система подставит «Город, Страна». В проде гео определяется автоматически из EXIF-координат фото.",,,,dom-text
+discovered.18bddbb5,runtime,False,ID: 542357 · mat_88140 · медиа: 2,,,,dom-text
+discovered.19139553,runtime,False,Канал публикации,,,,dom-text
+discovered.19792de1,runtime,False,Ср. открытий/публ.,,,,dom-text
+discovered.1a112825,runtime,False,Открытие публикации,,,,dom-text
+discovered.1d40400b,runtime,False,· 35 мин назад · автор: Ricardo Cordero (доверенный),,,,dom-text
+discovered.1e2bd1b6,runtime,False,БЛОГ,,,,dom-text
+discovered.1f25c9f0,runtime,False,Чувствительность,,,,dom-text
+discovered.1fa0fbf0,runtime,False,Начните вводить тематический тег…,,,,dom-attribute
+discovered.1fc39587,runtime,False,Источник (получил от другого человека):,,,,dom-text
+discovered.2019c10f,runtime,False,"фото, видео и аудио разом — обработанная обложка, видео с блюром и т.д.",,,,dom-text
+discovered.23b59bad,runtime,False,Новый тег «#Медицина» → pending_review,,,,dom-text
+discovered.23f8fa72,runtime,False,раздельные сущности,,,,dom-text
+discovered.254ac9a0,runtime,False,ID: 542351 · mat_88098 · медиа: 1,,,,dom-text
+discovered.259b2326,runtime,False,Facebook (органика),,,,dom-text
+discovered.25ad3497,runtime,False,канал закреплён за Историей,,,,dom-text
+discovered.2751a00b,runtime,False,"Звёздочка (главный) и порядок относятся только к тематическим тегам. Геотег добавляется системой отдельно. Новый тематический тег уйдёт в pending_review. Можно вставить сразу список (через запятую, ; или с новой строки) — откроется панель проверки.",,,,dom-text
+discovered.2927967e,runtime,False,· 15 мин назад · автор: внешний автор,,,,dom-text
+discovered.29764c1a,runtime,False,Источник истины — id.express / внешний KYC-провайдер.,,,,dom-text
+discovered.2a1d0de3,runtime,False,Название канала,,,,dom-text
+discovered.2a5f8d21,runtime,False,Открытая регистрация каналов,,,,dom-text
+discovered.2af2f845,runtime,False,"Материал создаёте вы — автор проставляется автоматически. Канал выбирается позже, в редакторе публикации. Теги и Breaking у материала запрещены.",,,,dom-text
+discovered.2b9f3f6c,runtime,False,Только публично видимые публикации этого канала. Одна публикация может входить в несколько Историй.,,,,dom-text
+discovered.2c9c9534,runtime,False,Читателей за месяц,,,,dom-text
+discovered.2db63e42,runtime,False,· 28 мин назад · автор: внешний автор,,,,dom-text
+discovered.2fc57e09,runtime,False,"Статус меняется командами внизу: «Сохранить черновик» / «Опубликовать» / «Скрыть» / «Восстановить». При редактировании опубликованного создаётся новая версия, дата публикации не подменяется.",,,,dom-text
+discovered.30430cf7,runtime,False,История · Elecciones 2026: la historia completa,,,,dom-text
+discovered.3393d2b3,runtime,False,"Ссылка на первоисточник или описание, от кого получен материал",,,,dom-attribute
+discovered.33eb80e0,runtime,False,＋ Добавить язык,,,,dom-text
+discovered.35a1bff9,runtime,False,Пока нет медиа. Нажмите «+ Добавить файл» — первый файл станет обложкой (главным медиа).,,,,dom-text
+discovered.3628adc1,runtime,False,Публикаций всего,,,,dom-text
+discovered.3669fd0d,runtime,False,Текст материала,,,,dom-text
+discovered.37816e0b,runtime,False,Сохранить материал в Инкубатор (active) и сразу открыть редактор публикации — без переброса,,,,dom-attribute
+discovered.37bdefa5,runtime,False,владелец,,,,dom-text
+discovered.38c0c040,runtime,False,Показ карточки в ленте,,,,dom-text
+discovered.3b23b132,runtime,False,Публикация без источника невозможна,,,,dom-text
+discovered.3d0239ba,runtime,False,вы,,,,dom-text
+discovered.3d1747c8,runtime,False,ID: 542354 · mat_88121 · медиа: 1,,,,dom-text
+discovered.3d4ccadb,runtime,False,"mat_88140 · сырые кадры концентрации в центре, вертикальное …",,,,dom-text
+discovered.3dd920a9,runtime,False,Открытий,,,,dom-text
+discovered.40b2b0d9,runtime,False,только Читатель,,,,dom-text
+discovered.41084211,runtime,False,Реферальные ссылки,,,,dom-text
+discovered.416c6613,runtime,False,Для внешнего источника ссылка обязательна. Указание источника ≠ право на копирование.,,,,dom-text
+discovered.42716a06,runtime,False,#Космос,,,,dom-text
+discovered.430cc3fa,runtime,False,"Черновик: можно дозаполнять, в работу пока недоступен. Скрытие — отдельной кнопкой «Скрыть» (вне формы).",,,,dom-text
+discovered.438d56bb,runtime,False,1 польз.,,,,dom-text
+discovered.43bd1ca7,runtime,False,"Владелец меняется отдельной транзакционной командой — она синхронизирует channelMembers (прежний теряет право выпуска, новый получает).",,,,dom-text
+discovered.44397af9,runtime,False,Доверенный автор,,,,dom-text
+discovered.44af960e,runtime,False,Владелец канала: создаёт материалы и публикации своего канала.,,,,dom-text
+discovered.44bd7783,runtime,False,основной канал,,,,dom-text
+discovered.44c99cd9,runtime,False,KYB не пройден,,,,dom-attribute
+discovered.48342020,runtime,False,"· добавлен 06.08.2026, 10:10",,,,dom-text
+discovered.49a906ff,runtime,False,Канал закреплён за публикацией при создании (пара материал+канал уникальна) и не меняется. Для другого канала создайте отдельную публикацию из материала.,,,,dom-text
+discovered.4a37d8fc,runtime,False,Доступ и регистрация,,,,dom-text
+discovered.4a7916a0,runtime,False,#Экономика,,,,dom-text
+discovered.4ad453b8,runtime,False,Публичный показ зависит от типа: своя съёмка и «от человека» — скрыты; внешний — показывается; неизвестный — «не подтверждён»; ИИ — отметка о генерации. Изменение — в audit log.,,,,dom-text
+discovered.4b4438f3,runtime,False,Полностью исключены из MVP,,,,dom-text
+discovered.4cacb462,runtime,False,▲ +12% к вчера,,,,dom-text
+discovered.4e9845f6,runtime,False,Читатель,,,,dom-text
+discovered.4efa1d68,runtime,False,внутренний статус,,,,dom-attribute
+discovered.4f12eabe,runtime,False,"TAGS не создаёт пользователя, не хранит email и не редактирует имя/логин/KYC. Здесь меняются только локальные продуктовые права.",,,,dom-text
+discovered.4f9f9070,runtime,False,Администратор · 12.05.2026,,,,dom-text
+discovered.5023cc22,runtime,False,Канал · Tech World,,,,dom-text
+discovered.512a7fc5,runtime,False,#Технологии,,,,dom-text
+discovered.515522d9,runtime,False,Публикация · Протесты в столице: кадры очевидца.,,,,dom-text
+discovered.5167379f,runtime,False,Администратор · admin,,,,dom-text
+discovered.530208f2,runtime,False,"фото, видео и аудио разом",,,,dom-text
+discovered.5320be28,runtime,False,Нет — только автоматическая backend-валидация + пост-контроль админа,,,,dom-text
+discovered.536515d6,runtime,False,✓→ Добавить в Инкубатор и продолжить выпуск,,,,dom-text
+discovered.56eda442,runtime,False,"· добавлен 06.08.2026, 13:40",,,,dom-text
+discovered.5ab30f68,runtime,False,· добавлен вчера 17:40,,,,dom-text
+discovered.5af0e1e9,runtime,False,"ES · Столица, центр · событие: 08.06.2026 · автор: Carlos Fuentes · добавлен 06.08.2026, 14:50",,,,dom-text
+discovered.5ba6e6db,runtime,False,Публикация без текста невозможна,,,,dom-text
+discovered.5c1c8a20,runtime,False,Ср. подписок на юзера,,,,dom-text
+discovered.5cdd79e9,runtime,False,"Инкубатор — контролируемый вход, кнопки нет",,,,dom-text
+discovered.5dc1f434,runtime,False,"Без исключений, включая доверенных авторов и СМИ",,,,dom-text
+discovered.5f1729f0,runtime,False,Локальные права · Администратор,,,,dom-text
+discovered.60f13952,runtime,False,30 мин маркер в ленте · 24 ч в верхнем блоке канала · без алгоритмического буста,,,,dom-text
+discovered.62cbd84f,runtime,False,#Климат,,,,dom-text
+discovered.653eecbd,runtime,False,Участники и права · Tech World,,,,dom-text
+discovered.65a737b8,runtime,False,Сохранить изменения,,,,dom-text
+discovered.65b5127a,runtime,False,"Администратор · 15.07.2026, 19:52",,,,dom-text
+discovered.669a0810,runtime,False,KYC-статус,,,,dom-text
+discovered.67d47e67,runtime,False,Запрошен: @carlos.foto · 22 мин назад,,,,dom-text
+discovered.69457234,runtime,False,СМИ · канал закреплён за публикацией,,,,dom-text
+discovered.6983f531,runtime,False,активировать/скрывать/восстанавливать канал,,,,dom-attribute
+discovered.6b3b4f93,runtime,False,Ваш материал — можно редактировать,,,,dom-attribute
+discovered.6b824424,runtime,False,#Экология,,,,dom-text
+discovered.6c5e971d,runtime,False,Локальные флаги TAGS,,,,dom-text
+discovered.6dc2291c,runtime,False,ID: 542353 · mat_88134 · медиа: 2,,,,dom-text
+discovered.6e4eaac3,runtime,False,Дата события важнее даты загрузки.,,,,dom-text
+discovered.6efb88b6,runtime,False,Лимит до обязательной регистрации,,,,dom-text
+discovered.7007202a,runtime,False,Источник (внешний источник):,,,,dom-text
+discovered.724508ab,runtime,False,"История принадлежит одному каналу; публикации добавляются после создания. Тегов, Breaking и попадания в поиск отдельным результатом у Истории нет.",,,,dom-text
+discovered.732f7a83,runtime,False,Публикации из одного материала схлопываются в ленте,,,,dom-text
+discovered.7413f268,runtime,False,Пометить как Breaking,,,,dom-text
+discovered.7430d605,runtime,False,▲ +2.1K за неделю,,,,dom-text
+discovered.761cb586,runtime,False,KYB · организация,,,,dom-text
+discovered.76e3cf53,runtime,False,Досмотр медиа,,,,dom-text
+discovered.7752983b,runtime,False,Новых читателей,,,,dom-text
+discovered.78989892,runtime,False,#Медицина,,,,dom-text
+discovered.795a62fc,runtime,False,Все новые теги → pending_review,,,,dom-text
+discovered.7981e9c2,runtime,False,Статус меняется отдельными командами (Скрыть / Восстановить) в списке каналов — через них фиксируется _prevStatus и пишется audit log.,,,,dom-text
+discovered.7a87350c,runtime,False,. Тип после создания не меняется.,,,,dom-text
+discovered.7d4e7e20,runtime,False,Участники канала и их операционные права. Все изменения фиксируются в audit log. Владельца нельзя отозвать здесь — только через смену владельца.,,,,dom-text
+discovered.7eac7aa0,runtime,False,mat_88098 · карта аномалий температуры за май.…,,,,dom-text
+discovered.7f517b87,runtime,False,Запрошен: Health Life · 28 мин назад,,,,dom-text
+discovered.7f93934b,runtime,False,Поисковые системы,,,,dom-text
+discovered.7fc7698c,runtime,False,ES · Регион · событие: 05.06.2026 · автор: Ricardo Cordero,,,,dom-text
+discovered.7fd2711f,runtime,False,Публикаций за 7 дней,,,,dom-text
+discovered.7fde52a6,runtime,False,"material_id неизменяем после создания публикации (спека «+ещё по теме», п.18). Из одного материала можно сделать отдельные публикации для разных каналов.",,,,dom-text
+discovered.8035103d,runtime,False,Язык контента,,,,dom-text
+discovered.80e9980f,runtime,False,Материал (Инкубатор),,,,dom-text
+discovered.81c3a6a6,runtime,False,"Это название цепочки событий, не заголовок публикации.",,,,dom-text
+discovered.82ca3887,runtime,False,Автор канала,,,,dom-text
+discovered.835653c3,runtime,False,Дата события обязательна,,,,dom-text
+discovered.83cde1ec,runtime,False,Клик по тегу/каналу,,,,dom-text
+discovered.85c20cd8,runtime,False,"Базовая роль у всех. Чтение ленты, подписки на теги и каналы (после входа).",,,,dom-text
+discovered.8609694c,runtime,False,публикаций: 2,,,,dom-text
+discovered.86350cdc,runtime,False,Лента · между публикациями,,,,dom-text
+discovered.86aa4785,runtime,False,Публичная кнопка «Прислать материал»,,,,dom-text
+discovered.87cf84b1,runtime,False,США (испаноязычные),,,,dom-text
+discovered.8894b478,runtime,False,Read-only внешний subject.,,,,dom-text
+discovered.89096e05,runtime,False,публикаций: 1,,,,dom-text
+discovered.8ca6a554,runtime,False,(перетаскивайте плитки; первая — обложка),,,,dom-text
+discovered.8ceb7046,runtime,False,публиковать в ленту (нужен активный канал и KYC),,,,dom-attribute
+discovered.8de0f7df,runtime,False,Тип источника,,,,dom-text
+discovered.8e730fc9,runtime,False,KYC · физлицо,,,,dom-text
+discovered.8ec69a28,runtime,False,Описание (необязательно),,,,dom-text
+discovered.8fb49294,runtime,False,Тематика (главный тег),,,,dom-text
+discovered.9085a77a,runtime,False,"ES · Medellín, Colombia · событие: 09.07.2026 · автор: Администратор",,,,dom-text
+discovered.90c86f57,runtime,False,Добавить в Инкубатор,,,,dom-text
+discovered.92e7beec,runtime,False,Хронологическая лента,,,,dom-text
+discovered.93104d50,runtime,False,оскорбление / оценочное определение,,,,dom-attribute
+discovered.95747128,runtime,False,#Политика,,,,dom-text
+discovered.959a4ca5,runtime,False,· 22 мин назад · автор: Carlos Fuentes (KYC pending),,,,dom-text
+discovered.96ec2337,runtime,False,Аналитика · Источники трафика,,,,dom-text
+discovered.9a7216be,runtime,False,Агрегация дублей по материалу,,,,dom-text
+discovered.9ad18f9b,runtime,False,ждём заявителя,,,,dom-text
+discovered.9d6f64b5,runtime,False,часов,,,,dom-text
+discovered.9e645404,runtime,False,Синхронизировать,,,,dom-text
+discovered.a149d218,runtime,False,"(тематические: 1–11, первый — главный)",,,,dom-text
+discovered.a20d4534,runtime,False,Прочтений за 24ч,,,,dom-text
+discovered.a304f8af,runtime,False,Топ публикаций недели,,,,dom-text
+discovered.a47caf7e,runtime,False,вчера 17:40 · ID: mat_88152,,,,dom-text
+discovered.a4f7bc09,runtime,False,"Внутреннее описание, не текст публичной публикации.",,,,dom-text
+discovered.a7cfcf6b,runtime,False,Прочтений за 7 дней,,,,dom-text
+discovered.a89043f8,runtime,False,▲ +18 за неделю,,,,dom-text
+discovered.ab3ae956,runtime,False,"mat_88152 · ал: интервью с местным предпринимателем, аудио +…",,,,dom-text
+discovered.ab8206f9,runtime,False,Загрузить свои медиа,,,,dom-text
+discovered.ac51be4e,runtime,False,Лента и лимиты,,,,dom-text
+discovered.acabe057,runtime,False,СМИ и блогерские каналы —,,,,dom-text
+discovered.acc3ac60,runtime,False,материал закреплён за публикацией,,,,dom-text
+discovered.ad00030f,runtime,False,"Материал: сырые кадры концентрации в центре, вертикальное видео …",,,,dom-text
+discovered.ad0765eb,runtime,False,Создать материал,,,,dom-text
+discovered.ad63d425,runtime,False,"Фото ≤20MB · видео ≤500MB/10мин · аудио ≤100MB/60мин · до 20 файлов. Файлы — в MinIO, в БД только media_asset_id и метаданные.",,,,dom-text
+discovered.ae7b7f26,runtime,False,Identity управляется только id.express.,,,,dom-text
+discovered.af8e1c0c,runtime,False,#МразьГода,,,,dom-text
+discovered.b01f96d3,runtime,False,ES · Нац. уровень · событие: 07.06.2026 · автор: Ricardo Cordero,,,,dom-text
+discovered.b0927150,runtime,False,"Мой материал: интервью с местным предпринимателем, аудио + фото.…",,,,dom-text
+discovered.b5f80ec2,runtime,False,Блогер-канал,,,,dom-text
+discovered.b62abe1e,runtime,False,"Медиа материала подтянуты автоматически. Свои файлы (обложка, обработанное видео) можно догрузить пакетно — они помечаются значком. Обложка = первая плитка, уходит на карточку в ленте.",,,,dom-text
+discovered.b74c75e2,runtime,False,Загрузить медиа,,,,dom-text
+discovered.b90768d8,runtime,False,Динамика прочтений (14 дней),,,,dom-text
+discovered.ba754405,runtime,False,География события,,,,dom-text
+discovered.bc02fb0d,runtime,False,СМИ (медиа-выпуск),,,,dom-text
+discovered.bcf62352,runtime,False,управление — через смену владельца,,,,dom-text
+discovered.bd3b64c4,runtime,False,Название Истории,,,,dom-text
+discovered.bdf31b74,runtime,False,(первая фраза станет превью-строкой в ленте),,,,dom-text
+discovered.be212ecf,runtime,False,"mat_88155 · ик: репортаж с открытия выставки, ещё дописываю …",,,,dom-text
+discovered.bea9b06c,runtime,False,Запрошен: Eco Planet · 35 мин назад,,,,dom-text
+discovered.c0107f05,runtime,False,Можно готовить цепочку заранее (draft). Одна публикация может входить в несколько Историй.,,,,dom-text
+discovered.c049f5e4,runtime,False,Добавить участника,,,,dom-text
+discovered.c234944e,runtime,False,Breaking в общей ленте,,,,dom-text
+discovered.c35f3a54,runtime,False,прочитанных публикаций,,,,dom-text
+discovered.c5d10374,runtime,False,#Фото,,,,dom-text
+discovered.c62e90dd,runtime,False,Запрошен:,,,,dom-text
+discovered.c69505b0,runtime,False,заблокирован для повторного использования,,,,dom-text
+discovered.c76e1d74,runtime,False,создавать и править публикации канала,,,,dom-attribute
+discovered.c7b5a2b5,runtime,False,Текст публикации,,,,dom-text
+discovered.c7d125b9,runtime,False,На обложку,,,,dom-text
+discovered.cac31751,runtime,False,20 публикаций до регистрации,,,,dom-text
+discovered.cd39a802,runtime,False,adult_restricted → age-policy check через id.express; hard/adult — без реального медиа в social preview.,,,,dom-text
+discovered.d091f04f,runtime,False,Кейс у провайдера ↗,,,,dom-text
+discovered.d191c0af,runtime,False,Ключевая воронка: показ карточки → открытие публикации,,,,dom-text
+discovered.d1f62515,runtime,False,mat_88101 · выпуск подкаста об экономике.…,,,,dom-text
+discovered.d2610761,runtime,False,Название обязательно,,,,dom-text
+discovered.d2747d95,runtime,False,манипуляция выдачей,,,,dom-attribute
+discovered.d2a5c953,runtime,False,Лента · верх,,,,dom-text
+discovered.d353bae9,runtime,False,Администратор · 28.05.2026,,,,dom-text
+discovered.d37f651c,runtime,False,Медиа публикации,,,,dom-text
+discovered.d3cbf573,runtime,False,ОБЛОЖКА,,,,dom-text
+discovered.d45d13bb,runtime,False,Система · Логи системы,,,,dom-text
+discovered.d5778483,runtime,False,Запрошен: Tech World · 8 мин назад,,,,dom-text
+discovered.d665eed1,runtime,False,У владельца не пройден KYC/KYB — публикации канала ограничены до подтверждения в id.express.,,,,dom-text
+discovered.d6b815df,runtime,False,распространяется,,,,dom-text
+discovered.d6ce8bac,runtime,False,ID: 542356 · mat_88121 · медиа: 3,,,,dom-text
+discovered.d6dec413,runtime,False,Зарегистрированных,,,,dom-text
+discovered.d7206878,runtime,False,похож на существующий,,,,dom-text
+discovered.d973fac3,runtime,False,Единственный способ входа (KYC/KYB — внешний контур),,,,dom-text
+discovered.da781c72,runtime,False,Страница 1 / 8 · 578,,,,dom-text
+discovered.dac34ad1,runtime,False,"Впишите город — система подставит «Город, Страна». Гео наследуется из материала, можно уточнить.",,,,dom-text
+discovered.dac9ec94,runtime,False,Как ИИ меняет будущее медицины.,,,,dom-text
+discovered.db2fd2d2,runtime,False,Публикация · под материалом,,,,dom-text
+discovered.dc7052b7,runtime,False,Сменить владельца,,,,dom-text
+discovered.dd3eae08,runtime,False,Статус материала,,,,dom-text
+discovered.dede6678,runtime,False,Система · Языки и локализация,,,,dom-text
+discovered.df57cc38,runtime,False,Источник (snapshot из материала),,,,dom-text
+discovered.e09409b2,runtime,False,Ручной статус поверх пользователя. Не роль и не бейдж — внутренняя пометка.,,,,dom-text
+discovered.e0a8fca8,runtime,False,"Структурированный audit log (AUDIT): actor, canonical action/commandId, API mapping, entity, before/after, reason, время. Фиксирует смену владельца, состояние каналов, операции с Историями, решения по заявкам СМИ. В реальной модели — ISO timestamp вместо «сейчас».",,,,dom-text
+discovered.e12a80d7,runtime,False,Breaking в блоке канала,,,,dom-text
+discovered.e1c89ecd,runtime,False,Новый участник получает роль editor с правом «Редактирование». Остальные права выдаются переключателями. Владельца назначают отдельной сменой владельца.,,,,dom-text
+discovered.e1cc2c84,runtime,False,География (LATAM-first),,,,dom-text
+discovered.e2566741,runtime,False,Язык материала может не совпадать с языком публикации.,,,,dom-text
+discovered.e29af921,runtime,False,Для статуса active текст материала обязателен,,,,dom-text
+discovered.e5724249,runtime,False,Источник (снял/записал сам):,,,,dom-text
+discovered.e5c11adf,runtime,False,· 8 мин назад · автор: Ricardo Cordero (доверенный),,,,dom-text
+discovered.e69488b6,runtime,False,Профиль id.express,,,,dom-text
+discovered.e6e1fffa,runtime,False,"Полный доступ: публикации, материалы, теги, каналы, заявки, audit log.",,,,dom-text
+discovered.e6f8634f,runtime,False,Отображение из id.express,,,,dom-text
+discovered.e80486d7,runtime,False,Подкаст: экономика недели.,,,,dom-text
+discovered.ead055c3,runtime,False,Запрошен: Crypto News · 15 мин назад,,,,dom-text
+discovered.ec5cde77,runtime,False,Facebook (страница 1.7M),,,,dom-text
+discovered.ed17f679,runtime,False,Климат: рекордный май в регионе.,,,,dom-text
+discovered.ef6ffddb,runtime,False,добавлять и настраивать других участников,,,,dom-attribute
+discovered.f04950ac,runtime,False,"→ после: {""status"":""pending_review"",""pubId"":542356}",,,,dom-text
+discovered.f183b507,runtime,False,"mat_88134 · два фото стартовой площадки, источник не подтвер…",,,,dom-text
+discovered.f260140e,runtime,False,Медиа материала,,,,dom-text
+discovered.f59aec63,runtime,False,реальные связи с публикациями,,,,dom-attribute
+discovered.f6adbbff,runtime,False,(только KYC-verified),,,,dom-text
+discovered.f6ee179f,runtime,False,Тип зафиксирован при создании.,,,,dom-text
+discovered.f8a25f7d,runtime,False,С KYC,,,,dom-text
+discovered.fb2beed9,runtime,False,↺ Вернуть все медиа материала,,,,dom-text
+discovered.fb6bcfc3,runtime,False,Активных подписок,,,,dom-text
+discovered.fba58447,runtime,False,Добавить как editor,,,,dom-text
+discovered.fda93c6a,runtime,False,mat_88121 · релиз о пилотных ИИ-диагностиках + фото из клини…,,,,dom-text
+discovered.ffc4172a,runtime,False,управлять опубликованными Историями событий,,,,dom-attribute
+error.auth_required,error,True,Требуется вход в систему.,Authentication is required.,Se requiere autenticación.,É necessário autenticar-se.,semantic
+error.permission_denied,error,True,Недостаточно прав для выполнения действия.,You do not have permission to perform this action.,No tiene permiso para realizar esta acción.,Você não tem permissão para realizar esta ação.,semantic
+error.validation_failed,error,True,Проверьте заполнение обязательных полей.,Check the required fields.,Revise los campos obligatorios.,Verifique os campos obrigatórios.,semantic
+error.version_conflict,error,True,Сущность была изменена другим пользователем.,The entity was changed by another user.,La entidad fue modificada por otro usuario.,A entidade foi alterada por outro usuário.,semantic
+i18n.actions,interface,True,Действия,Actions,Acciones,Ações,semantic
+i18n.add_language,interface,True,Добавить язык,Add language,Agregar idioma,Adicionar idioma,semantic
+i18n.content_note,interface,True,Язык интерфейса не переводит тексты публикаций и материалов. Язык контента управляется отдельно.,The interface language does not translate publication or material content. Content languages are managed separately.,El idioma de la interfaz no traduce el contenido de publicaciones o materiales. Los idiomas de contenido se gestionan por separado.,O idioma da interface não traduz o conteúdo de publicações ou materiais. Os idiomas de conteúdo são gerenciados separadamente.,semantic
+i18n.coverage,interface,True,Покрытие переводов,Translation coverage,Cobertura de traducción,Cobertura de tradução,semantic
+i18n.current_language,interface,True,Текущий язык интерфейса,Current interface language,Idioma actual de la interfaz,Idioma atual da interface,semantic
+i18n.discovered,interface,True,Обнаружено незарегистрированных текстов,Unregistered texts discovered,Textos no registrados detectados,Textos não registrados encontrados,semantic
+i18n.edit_language,interface,True,Редактируемый язык,Language being edited,Idioma editado,Idioma em edição,semantic
+i18n.export,interface,True,Экспорт JSON,Export JSON,Exportar JSON,Exportar JSON,semantic
+i18n.fallback,interface,True,Показывается fallback,Fallback is displayed,Se muestra el fallback,Fallback exibido,semantic
+i18n.filter_all,interface,True,Все записи,All entries,Todas las entradas,Todas as entradas,semantic
+i18n.filter_draft,interface,True,Только черновики,Drafts only,Solo borradores,Somente rascunhos,semantic
+i18n.filter_missing,interface,True,Только без перевода,Missing translations only,Solo sin traducción,Somente sem tradução,semantic
+i18n.import,interface,True,Импорт JSON,Import JSON,Importar JSON,Importar JSON,semantic
+i18n.import_done,interface,True,Переводы импортированы,Translations imported,Traducciones importadas,Traduções importadas,semantic
+i18n.invalid_file,interface,True,Файл переводов имеет неверный формат.,The translation file has an invalid format.,El archivo de traducción tiene un formato no válido.,O arquivo de tradução tem formato inválido.,semantic
+i18n.key,interface,True,Ключ,Key,Clave,Chave,semantic
+i18n.language_switcher,interface,True,Язык интерфейса,Interface language,Idioma de la interfaz,Idioma da interface,semantic
+i18n.locale_added,interface,True,Язык добавлен,Language added,Idioma agregado,Idioma adicionado,semantic
+i18n.locale_code,interface,True,Код языка,Language code,Código de idioma,Código do idioma,semantic
+i18n.locale_name,interface,True,Название языка,Language name,Nombre del idioma,Nome do idioma,semantic
+i18n.missing,interface,True,Не заполнен,Missing,Sin completar,Não preenchido,semantic
+i18n.next,interface,True,Далее,Next,Siguiente,Próxima,semantic
+i18n.page,interface,True,Страница,Page,Página,Página,semantic
+i18n.placeholder_error,interface,True,Перевод должен содержать те же переменные: {placeholders},The translation must contain the same variables: {placeholders},La traducción debe contener las mismas variables: {placeholders},A tradução deve conter as mesmas variáveis: {placeholders},semantic
+i18n.previous,interface,True,Назад,Previous,Anterior,Anterior,semantic
+i18n.registered,interface,True,Зарегистрировано ключей,Registered keys,Claves registradas,Chaves registradas,semantic
+i18n.reset,interface,True,Сбросить пользовательские переводы,Reset custom translations,Restablecer traducciones personalizadas,Redefinir traduções personalizadas,semantic
+i18n.save,interface,True,Сохранить перевод,Save translation,Guardar traducción,Salvar tradução,semantic
+i18n.scan,interface,True,Проверить покрытие,Check coverage,Comprobar cobertura,Verificar cobertura,semantic
+i18n.scope_error,interface,True,Ошибки,Errors,Errores,Erros,semantic
+i18n.scope_interface,interface,True,Интерфейс,Interface,Interfaz,Interface,semantic
+i18n.scope_notification,interface,True,Уведомления,Notifications,Notificaciones,Notificações,semantic
+i18n.scope_runtime,interface,True,Системные сообщения,System messages,Mensajes del sistema,Mensagens do sistema,semantic
+i18n.search_placeholder,interface,True,Поиск по ключу или исходному тексту…,Search by key or source text…,Buscar por clave o texto de origen…,Pesquisar por chave ou texto de origem…,semantic
+i18n.source,interface,True,Исходный текст (ru),Source text (ru),Texto de origen (ru),Texto de origem (ru),semantic
+i18n.status,interface,True,Статус,Status,Estado,Status,semantic
+i18n.status_draft,interface,True,Черновик,Draft,Borrador,Rascunho,semantic
+i18n.status_published,interface,True,Опубликован,Published,Publicado,Publicado,semantic
+i18n.subtitle,interface,True,"Все интерфейсные тексты, уведомления и системные сообщения управляются через ключи переводов.","All interface texts, notifications and system messages are managed through translation keys.","Todos los textos de interfaz, notificaciones y mensajes del sistema se gestionan mediante claves de traducción.","Todos os textos da interface, notificações e mensagens do sistema são gerenciados por chaves de tradução.",semantic
+i18n.title,interface,True,Языки и переводы,Languages and translations,Idiomas y traducciones,Idiomas e traduções,semantic
+i18n.translated,interface,True,Переведено,Translated,Traducido,Traduzido,semantic
+i18n.translation,interface,True,Перевод,Translation,Traducción,Tradução,semantic
+i18n.translation_saved,interface,True,Перевод сохранён,Translation saved,Traducción guardada,Tradução salva,semantic
+i18n.untranslated,interface,True,Без перевода,Untranslated,Sin traducir,Não traduzido,semantic
+legacy.016c9d571ea3,interface,True,А,A,A,A,html:span
+legacy.02df24730c0c,runtime_message,True,отправка материалов в общий пул,send materials to the shared pool,enviar materiales al grupo común,enviar materiais para o pool compartilhado,js:string
+legacy.03315cf3ab48,interface,True,В ожидании ответа,Awaiting response,En espera de respuesta,Aguardando resposta,html:div
+legacy.042e1a18f9d9,interface,True,Публикации по статусам,Publications by status,Publicaciones por estado,Publicações por status,html:h3
+legacy.04d82ac78a59,demo_content,False,"#Технологии, #Медицина",,,,js:demo
+legacy.058f162d2926,interface,True,Сбросить,Reset,Restablecer,Redefinir,html:button
+legacy.0635075f8f73,interface,True,Истории событий,Event stories,Historias de eventos,Histórias de eventos,html:div
+legacy.0a7425de5077,interface,True,Новый канал,New channel,Nuevo canal,Novo canal,core-seed
+legacy.0a9ab74e9419,demo_content,False,Как ИИ меняет будущее медицины. La inteligencia artificial ya asiste a médicos en diagnósticos tempranos,,,,js:demo
+legacy.0ab3fd0fc36e,runtime_message,True,Тип источника: неизвестный — ожидает подтверждения,Source type: unknown — awaiting confirmation,Tipo de fuente: desconocida — pendiente de confirmación,Tipo de fonte: desconhecida — aguardando confirmação,js:string
+legacy.0b48cc875658,interface,True,выключен,disabled,desactivado,desativado,core-seed
+legacy.0b7f37d07c94,interface,True,2.1M,2.1M,2.1M,2.1M,html:div
+legacy.0bcd1cbd79a0,interface,True,Запрошены правки,Changes requested,Cambios solicitados,Alterações solicitadas,core-seed
+legacy.0c65a41dc03b,interface,True,Кто,Actor,Quién,Quem,core-seed
+legacy.0c74eb21ef1f,interface,True,Новый материал,New material,Nuevo material,Novo material,core-seed
+legacy.0d57053c516f,interface,True,Заблокировать,Block,Bloquear,Bloquear,core-seed
+legacy.0d5c28e5c571,interface,True,KYC: все,KYC: all,KYC: todos,KYC: todos,html:option
+legacy.0e4f7ba7ed71,interface,True,По подписчикам,By subscribers,Por suscriptores,Por assinantes,html:option
+legacy.0e7766b460fd,interface,True,draft,draft,draft,draft,html:option
+legacy.0ec753be8df9,interface,True,Отмена,Cancel,Cancelar,Cancelar,html:button
+legacy.0f0b8f55edcc,interface,True,Пользователи,Users,Usuarios,Usuários,html:div
+legacy.0f95ffc9bb4a,interface,True,не в MVP,not in MVP,fuera del MVP,fora do MVP,html:span
+legacy.10729118a0e1,interface,True,Скрыть,Hide,Ocultar,Ocultar,core-seed
+legacy.10815931f9eb,interface,True,Отклонены,Rejected,Rechazadas,Rejeitadas,html:span
+legacy.1089c8142df8,content_data,False,Регион,,,,js:string
+legacy.11476354098c,interface,True,Архивировать,Archive,Archivar,Arquivar,core-seed
+legacy.121539239d36,interface,True,от человека,from a person,de una persona,de uma pessoa,html:option
+legacy.1397df99e3a0,interface,True,Лимит,Limit,Límite,Limite,html:th
+legacy.13ded02b4f3a,interface,True,Взять в работу,Start working,Tomar en trabajo,Assumir trabalho,core-seed
+legacy.14d8c22fbb16,interface,True,Источники трафика,Traffic sources,Fuentes de tráfico,Fontes de tráfego,html:div
+legacy.156f5c867e05,interface,True,Одобрить,Approve,Aprobar,Aprovar,core-seed
+legacy.1587a2347e1f,runtime_message,True,Управление СМИ-каналом,Manage a media channel,Gestionar un canal de medios,Gerenciar um canal de mídia,js:string
+legacy.1617625da254,interface,True,Поиск по названию…,Search by name…,Buscar por nombre…,Pesquisar por nome…,attr:input[placeholder]
+legacy.1630ad46c3b8,interface,True,KYC (id.express),KYC (id.express),KYC (id.express),KYC (id.express),html:th
+legacy.164b94906ffa,demo_content,False,Carlos Fuentes · KYC подтверждён,,,,html:span
+legacy.179499a10b03,interface,True,"Значения ad-unit берутся из аккаунта Google AdSense. Панель управляет только тем, где и какой слот включён — сама реклама подгружается скриптом Google на сайте.",Ad-unit values come from the Google AdSense account. The panel only controls which slot is enabled and where; the ad itself is loaded on the site by the Google script.,Los valores ad-unit proceden de la cuenta de Google AdSense. El panel solo controla qué bloque está activado y dónde; el anuncio se carga en el sitio mediante el script de Google.,Os valores de ad-unit vêm da conta do Google AdSense. O painel controla apenas qual bloco está ativado e onde; o anúncio é carregado no site pelo script do Google.,html:div
+legacy.17af935cd0ea,interface,True,доверие снято,trust revoked,confianza revocada,confiança revogada,core-seed
+legacy.17b39be17d02,interface,True,фото,photo,foto,foto,html:option
+legacy.18d7c095aad7,demo_content,False,5 мин назад,,,,html:span
+legacy.19114f713f60,interface,True,Материал,Material,Material,Material,html:th
+legacy.198be2a9a816,interface,True,Медиа,Media,Medios,Mídia,html:th
+legacy.19a91f50d916,interface,True,Жалобы,Reports,Denuncias,Denúncias,html:div
+legacy.19c73ce587be,runtime_message,True,Создан постоянный draft публикации из материала,A persistent publication draft was created from the material,Se creó un borrador persistente de la publicación a partir del material,Um rascunho persistente da publicação foi criado a partir do material,js:string
+legacy.1a70e93896d4,interface,True,Добавлена,Added,Añadida,Adicionada,html:th
+legacy.1b1e8b5fab80,demo_content,False,Климат: рекордный май в регионе. Mayo registró temperaturas récord,,,,js:demo
+legacy.1bd29404fa0a,interface,True,Не в MVP,Not in MVP,Fuera del MVP,Fora do MVP,attr:div[title]
+legacy.1e1b70b17c42,interface,True,Ничего не найдено,Nothing found,No se encontró nada,Nada encontrado,html:div
+legacy.1e6ce4b982ed,interface,True,Готовые и черновые публикации. Медиа MVP: фото / видео / аудио. Материал может выходить в нескольких каналах — в ленте дубли схлопываются в один пост.,Published and draft publications. MVP media: photo / video / audio. A material may be published by several channels; duplicates are grouped into one feed item.,Publicaciones terminadas y borradores. Medios del MVP: foto / video / audio. Un material puede publicarse en varios canales; los duplicados se agrupan en una sola entrada del feed.,Publicações prontas e rascunhos. Mídia do MVP: foto / vídeo / áudio. Um material pode sair em vários canais; duplicatas são agrupadas em um único item do feed.,html:div
+legacy.1f584cf46364,interface,True,TAGS,TAGS,TAGS,TAGS,html:span
+legacy.1f85d2038b4e,interface,True,Объект,Entity,Objeto,Objeto,core-seed
+legacy.1fd92c46cb08,interface,True,can_create_channel,can_create_channel,can_create_channel,can_create_channel,html:th
+legacy.2023f2d01c96,runtime_message,True,полный доступ к панели,full access to the panel,acceso completo al panel,acesso completo ao painel,js:string
+legacy.2176089bac89,interface,True,Динамика активности,Activity trend,Dinámica de actividad,Dinâmica de atividade,html:h3
+legacy.22a297f20e23,runtime_message,True,Добавлено медиа: grafico_ia.png,Media added: grafico_ia.png,Medio agregado: grafico_ia.png,Mídia adicionada: grafico_ia.png,js:string
+legacy.22af8f935859,interface,True,Форма,Form,Formulario,Formulário,html:h2
+legacy.2421ff55adc6,interface,True,Заявитель,Applicant,Solicitante,Solicitante,html:th
+legacy.27298dc47015,interface,True,Пользователи и их флаги,Users and their flags,Usuarios y sus indicadores,Usuários e seus sinalizadores,html:h3
+legacy.2961dd3477d8,demo_content,False,Пресс-релиз Минздрава + собственные фото редакции,,,,js:demo
+legacy.2996eeb3a2b3,interface,True,нет статуса,no status,sin estado,sem status,core-seed
+legacy.29f3b29df0d0,interface,True,Восстановить,Restore,Restaurar,Restaurar,core-seed
+legacy.29f74d4302a6,interface,True,Редактирование,Editing,Edición,Edição,core-seed
+legacy.2a3eef2c4f32,interface,True,is_admin,is_admin,is_admin,is_admin,html:option
+legacy.2b7635298bb8,demo_content,False,Материал: релиз о пилотных ИИ-диагностиках + фото из клиник.,,,,js:demo
+legacy.2cc87dac3c7a,interface,True,KYC подтверждён,KYC verified,KYC verificado,KYC verificado,core-seed
+legacy.2d12946ab214,interface,True,доверенный,trusted,de confianza,confiável,core-seed
+legacy.2d136afc350d,interface,True,Каналы на проверке · СМИ-заявки,Channels under review · media applications,Canales en revisión · solicitudes de medios,Canais em revisão · solicitações de mídia,html:h1
+legacy.2d4d56b962de,interface,True,Публикации,Publications,Publicaciones,Publicações,html:div
+legacy.2d59c8bfcc5d,interface,True,Теги на проверке,Tags for review,Etiquetas para revisión,Tags para revisão,html:div
+legacy.2dbc2fd2358e,interface,True,online,online,online,online,html:div
+legacy.2de6dff1bd08,interface,True,KYB verified,KYB verified,KYB verified,KYB verified,html:option
+legacy.2e95e9db7e48,runtime_message,True,снял/записал сам,recorded/created by the author,grabado/creado por el autor,gravado/criado pelo autor,js:string
+legacy.2f45f4a624e9,demo_content,False,Материал: карта аномалий температуры за май.,,,,js:demo
+legacy.30ba26d2e71b,interface,True,Активность,Activity,Actividad,Atividade,html:div
+legacy.31f9b36fb784,runtime_message,True,Переведён в active,Moved to active,Cambiado a active,Movido para active,js:string
+legacy.32af4c2d68ba,interface,True,"Поиск: имя, логин, id.express subject…","Search: name, handle, id.express subject…","Buscar: nombre, usuario, subject de id.express…","Pesquisar: nome, usuário, subject do id.express…",attr:input[placeholder]
+legacy.32f042eb5ba6,interface,True,"Одобренные теги — ядро навигации и подписок. Тег создаётся только вместе с публикацией; здесь — управление уже одобренными: переименование (slug сохраняется, редирект), синонимы, статистика. Новые теги ждут в «Теги на проверке».","Approved tags are the core of navigation and subscriptions. A tag is created only together with a publication; this section manages approved tags: renaming (slug preserved with redirect), synonyms and statistics. New tags wait in “Tags for review”.","Las etiquetas aprobadas son el núcleo de la navegación y las suscripciones. Una etiqueta se crea solo junto con una publicación; esta sección gestiona las aprobadas: cambio de nombre (se conserva el slug con redirección), sinónimos y estadísticas. Las nuevas esperan en «Etiquetas para revisión».","As tags aprovadas são o núcleo da navegação e das assinaturas. Uma tag é criada somente junto com uma publicação; esta seção gerencia as aprovadas: renomeação (slug preservado com redirecionamento), sinônimos e estatísticas. Novas tags aguardam em “Tags para revisão”.",html:div
+legacy.33de18099467,interface,True,Помощь,Help,Ayuda,Ajuda,attr:button[title]
+legacy.34366986a12d,interface,True,Медиа: все,Media: all,Medios: todos,Mídia: todos,html:option
+legacy.34736d897126,interface,True,Статус: все,Status: all,Estado: todos,Status: todos,html:option
+legacy.3514fdc1270a,interface,True,Открыть очередь,Open queue,Abrir cola,Abrir fila,core-seed
+legacy.35ed070ceba8,demo_content,False,Публикация прошла автопроверку и вышла в ленту,,,,html:b
+legacy.365adc3ed6f8,interface,True,Статус заявки,Application status,Estado de la solicitud,Status da solicitação,html:th
+legacy.36d00fd77c55,interface,True,Администратор,Administrator,Administrador,Administrador,html:b
+legacy.37af2e84fcab,content_data,False,Нац. уровень,,,,js:string
+legacy.395e00a24a65,interface,True,Каналы на проверке,Channels for review,Canales para revisión,Canais para revisão,html:div
+legacy.39704f311a86,runtime_message,True,Черновик,Draft,Borrador,Rascunho,js:string
+legacy.39c63872060e,interface,True,Обзор,Overview,Resumen,Visão geral,html:div
+legacy.3ac98f278c8c,interface,True,Система,System,Sistema,Sistema,html:div
+legacy.3adf47b9e496,interface,True,Снять статус,Revoke status,Revocar estado,Revogar status,core-seed
+legacy.3b5143902e0c,interface,True,Всего,Total,Total,Total,core-seed
+legacy.3b6c1163c283,content_data,False,организация Noticias Norte,,,,js:string
+legacy.3b9c7a5844ee,interface,True,"Пользователи появляются через id.express — TAGS не создаёт их вручную и не хранит персональные данные (только profile_id, статусы и системные роли).","Users are provisioned through id.express — TAGS does not create them manually or store personal data (only profile_id, statuses and system roles).","Los usuarios se aprovisionan mediante id.express; TAGS no los crea manualmente ni almacena datos personales (solo profile_id, estados y roles del sistema).","Os usuários são provisionados pelo id.express — o TAGS não os cria manualmente nem armazena dados pessoais (apenas profile_id, status e funções do sistema).",html:span
+legacy.3d51050347ed,interface,True,есть,yes,sí,sim,html:option
+legacy.3d57d95d88d3,interface,True,В синонимы,Make synonym,Convertir en sinónimo,Tornar sinônimo,core-seed
+legacy.3d6ab5f7e696,demo_content,False,вчера 17:40,,,,js:demo
+legacy.3e7b8a92297d,interface,True,KYB,KYB,KYB,KYB,html:th
+legacy.3f75368ab958,interface,True,Продолжить,Continue,Continuar,Continuar,html:button
+legacy.4102bc7b9936,interface,True,Запросить изменения,Request changes,Solicitar cambios,Solicitar alterações,core-seed
+legacy.42a1e6723cfa,runtime_message,True,Лента — после 5-й публикации,Feed — after the 5th publication,Feed — después de la 5.ª publicación,Feed — após a 5ª publicação,js:string
+legacy.43648e9ddd83,interface,True,Смотреть все публикации →,View all publications →,Ver todas las publicaciones →,Ver todas as publicações →,html:a
+legacy.4464b5a6ac5e,interface,True,Последние действия,Recent activity,Actividad reciente,Atividade recente,html:h3
+legacy.4523b74ec786,interface,True,Тип: все,Type: all,Tipo: todos,Tipo: todos,html:option
+legacy.4567e2095d78,interface,True,Профиль канала,Channel profile,Perfil del canal,Perfil do canal,core-seed
+legacy.45f83cca3794,interface,True,Отказы age-policy,Age-policy rejections,Rechazos por política de edad,Rejeições por política de idade,html:div
+legacy.461d22517a03,interface,True,По алфавиту,Alphabetically,Alfabéticamente,Em ordem alfabética,html:option
+legacy.465e9f5b4908,interface,True,Отметить все прочитанными,Mark all as read,Marcar todo como leído,Marcar tudo como lido,core-seed
+legacy.46add3055bae,runtime_message,True,Отказано в создании draft: нет права на канал,Draft creation denied: no permission for the channel,Creación del borrador denegada: no hay permiso para el canal,Criação do rascunho negada: sem permissão para o canal,js:string
+legacy.47833d3b3fcc,interface,True,опубликовано,published,publicado,publicado,html:option
+legacy.4845b0e24875,interface,True,Локальные права,Local permissions,Permisos locales,Permissões locais,core-seed
+legacy.484f3ba9b5c3,interface,True,Обновлено,Updated,Actualizado,Atualizado,html:th
+legacy.4864057d626a,interface,True,Сохранить,Save,Guardar,Salvar,html:button
+legacy.4882a6a1a35d,demo_content,False,Администратор · вчера 17:40,,,,js:demo
+legacy.48b493a19d1f,interface,True,Организация,Organization,Organización,Organização,html:th
+legacy.4a9ea52cdacb,interface,True,Причина,Reason,Motivo,Motivo,html:th
+legacy.4ae50d30739d,interface,True,Закрыть,Close,Cerrar,Fechar,attr:button[aria-label]
+legacy.4b16028d09d5,interface,True,Публикации в работе,Publications in progress,Publicaciones en curso,Publicações em andamento,html:h3
+legacy.4b80389072aa,interface,True,"Метрики MVP — это цепочки поведения, не просто просмотры. Демо-данные.","MVP metrics are behavior funnels, not just views. Demo data.","Las métricas del MVP son cadenas de comportamiento, no solo visualizaciones. Datos de demostración.","As métricas do MVP são jornadas de comportamento, não apenas visualizações. Dados de demonstração.",html:div
+legacy.4d07ef916821,runtime_message,True,обычный,standard,normal,padrão,js:string
+legacy.4dd6bd1559ce,interface,True,возможный дубль,possible duplicate,posible duplicado,possível duplicata,core-seed
+legacy.4ddb1eeb702d,interface,True,MVP: Google-реклама (AdSense). Здесь настраиваются слоты — где показывается блок и с каким ad-unit. Собственный рекламный кабинет — после MVP.,MVP: Google advertising (AdSense). Configure where each slot is displayed and which ad unit it uses. A first-party advertising console comes after the MVP.,MVP: publicidad de Google (AdSense). Configure dónde se muestra cada bloque y qué unidad publicitaria utiliza. El panel publicitario propio llegará después del MVP.,MVP: publicidade do Google (AdSense). Configure onde cada bloco é exibido e qual unidade de anúncio utiliza. Um painel de publicidade próprio virá após o MVP.,html:div
+legacy.4e4032b55223,interface,True,"Инкубатор — лента поступлений. Добавить материал — кнопкой вверху (доступна везде). Свои материалы можно править прямо здесь, чужие — только просмотр и «Взять в работу».","The Incubator is the incoming-material feed. Add material using the top button, available everywhere. You can edit your own materials here; other materials are view-only with “Start working”.","La Incubadora es el feed de materiales recibidos. Agregue material con el botón superior, disponible en todas partes. Puede editar sus propios materiales aquí; los ajenos son de solo lectura con «Tomar en trabajo».","A Incubadora é o feed de materiais recebidos. Adicione material pelo botão superior, disponível em todos os lugares. Você pode editar seus próprios materiais aqui; os demais são somente leitura com “Assumir trabalho”.",html:div
+legacy.4ee438ca7028,interface,True,"Все новые теги от всех авторов без исключений создаются в pending_review. Похожесть считается по триграммам (pg_trgm, порог ~0.4) — совпадения выше порога подсвечены как возможные дубли.","Every new tag from every author is created in pending_review without exceptions. Similarity is calculated with trigrams (pg_trgm, threshold ~0.4); matches above the threshold are highlighted as possible duplicates.","Cada etiqueta nueva de cualquier autor se crea en pending_review sin excepciones. La similitud se calcula mediante trigramas (pg_trgm, umbral ~0,4); las coincidencias superiores al umbral se resaltan como posibles duplicados.","Toda nova tag de qualquer autor é criada em pending_review, sem exceções. A similaridade é calculada por trigramas (pg_trgm, limite ~0,4); correspondências acima do limite são destacadas como possíveis duplicatas.",html:div
+legacy.4f7d3c7b3110,interface,True,"Правила MVP: статус выдаётся только после KYC; не отменяет обязательный источник, теги, Sensitive/adult и backend-проверки. Уровни (бронза/серебро/золото) и репутационные баллы — будущая фаза, не MVP.","MVP rules: the status is granted only after KYC; it does not bypass the required source, tags, Sensitive/adult rules or backend checks. Bronze/silver/gold levels and reputation points belong to a future phase, not the MVP.","Reglas del MVP: el estado se otorga solo después del KYC; no omite la fuente obligatoria, las etiquetas, las reglas Sensitive/adult ni las verificaciones del backend. Los niveles bronce/plata/oro y los puntos de reputación pertenecen a una fase futura, no al MVP.","Regras do MVP: o status é concedido somente após o KYC; ele não dispensa fonte obrigatória, tags, regras Sensitive/adult nem verificações do backend. Níveis bronze/prata/ouro e pontos de reputação pertencem a uma fase futura, não ao MVP.",html:div
+legacy.4fafabeb40cb,interface,True,Система · Настройки платформы,System · Platform settings,Sistema · Configuración de la plataforma,Sistema · Configurações da plataforma,html:h1
+legacy.4fb34c296952,interface,True,пройден,verified,verificado,verificado,core-seed
+legacy.4fe9c0675c39,interface,True,Действие,Action,Acción,Ação,core-seed
+legacy.5047a0698663,interface,True,Отклонить,Reject,Rechazar,Rejeitar,core-seed
+legacy.5081a83f1c87,interface,True,Истории,Stories,Historias,Histórias,core-seed
+legacy.50b852978c9f,demo_content,False,18 мин назад,,,,html:span
+legacy.51903ff40863,interface,True,не начат,not started,no iniciado,não iniciado,core-seed
+legacy.51aff1853949,interface,True,Пользователь,User,Usuario,Usuário,html:th
+legacy.51fb95cd3d36,interface,True,"Редакционная цепочка публикаций ОДНОГО канала (из разных материалов). Не смешивается с «+ещё по теме» (тот строится автоматически по material_id). Не показывается отдельным результатом поиска, не Breaking, тегов у Истории нет.","An editorial chain of publications from ONE channel (from different materials). It is separate from “more on this topic”, which is generated automatically by material_id. A Story is not shown as a separate search result, is not Breaking, and has no tags.","Cadena editorial de publicaciones de UN canal (de distintos materiales). No se mezcla con «más sobre el tema», que se genera automáticamente por material_id. La Historia no aparece como resultado de búsqueda independiente, no es Breaking y no tiene etiquetas.","Uma sequência editorial de publicações de UM canal (de materiais diferentes). Não se mistura com “mais sobre o tema”, gerado automaticamente por material_id. A História não aparece como resultado de busca separado, não é Breaking e não possui tags.",html:div
+legacy.52cfa0bc156e,interface,True,нужен KYC,KYC required,KYC requerido,KYC obrigatório,core-seed
+legacy.53081c6d9604,interface,True,Логи системы,System logs,Registros del sistema,Logs do sistema,html:div
+legacy.542c39317521,demo_content,False,Канал: News Global,,,,html:span
+legacy.5488bf150cc9,interface,True,Каналов,Channels,Canales,Canais,html:th
+legacy.5537fc8e69d7,interface,True,Русский,Russian,Ruso,Russo,core-seed
+legacy.559a87f7cc13,interface,True,Добавить,Add,Agregar,Adicionar,core-seed
+legacy.5642ccaa6c3d,interface,True,Сделать синонимом,Make synonym,Convertir en sinónimo,Tornar sinônimo,core-seed
+legacy.585ea6338691,interface,True,Экспорт отчёта,Export report,Exportar informe,Exportar relatório,html:button
+legacy.5874be0d8090,demo_content,False,Материал: выпуск подкаста об экономике.,,,,js:demo
+legacy.5a38f60cda8d,demo_content,False,"Мой материал: интервью с местным предпринимателем, аудио + фото. Готов к работе.",,,,js:demo
+legacy.5a7c6ba3c511,runtime_message,True,ведение медиа-выпуска от лица редакции,manage media publishing on behalf of the newsroom,gestionar la publicación de medios en nombre de la redacción,gerenciar a publicação de mídia em nome da redação,js:string
+legacy.5aed17e11ae4,interface,True,снял сам,self-produced,producido por el autor,produzido pelo autor,html:option
+legacy.5b19b10f7cfa,interface,True,Права,Permissions,Permisos,Permissões,html:th
+legacy.5c3f478f2e26,interface,True,Смотреть все,View all,Ver todo,Ver tudo,html:a
+legacy.5c5a86cf4c3c,interface,True,Уведомлений нет.,No notifications.,No hay notificaciones.,Não há notificações.,core-seed
+legacy.5c862dcad024,demo_content,False,Новый запуск SpaceX: что известно. SpaceX confirmó una nueva ventana de lanzamiento,,,,js:demo
+legacy.5cb76e9ac6db,demo_content,False,Администратор · вчера 17:55,,,,js:demo
+legacy.5ce08b089638,interface,True,"TAGS хранит только редакционные данные и KYB-статус/reference — документы организации живут во внешнем защищённом контуре. Решение по заявке принимает админ, SLA в MVP нет.",TAGS stores only editorial data and the KYB status/reference; organization documents remain in an external protected system. An administrator decides on the application. The MVP has no SLA.,TAGS almacena solo datos editoriales y el estado/referencia KYB; los documentos de la organización permanecen en un sistema externo protegido. Un administrador decide sobre la solicitud. El MVP no tiene SLA.,O TAGS armazena apenas dados editoriais e o status/referência KYB; os documentos da organização permanecem em um sistema externo protegido. Um administrador decide sobre a solicitação. O MVP não possui SLA.,html:div
+legacy.5d092ca855f6,interface,True,Предпросмотр,Preview,Vista previa,Pré-visualização,core-seed
+legacy.5d6f0197bcdc,interface,True,Права: все,Permissions: all,Permisos: todos,Permissões: todas,html:option
+legacy.5e52520af44e,interface,True,Теги,Tags,Etiquetas,Tags,html:div
+legacy.5e8d641f1a57,runtime_message,True,(без текста),(no text),(sin texto),(sem texto),js:string
+legacy.5ee528dcba78,interface,True,Выключить,Disable,Desactivar,Desativar,core-seed
+legacy.6009f6cb7cc6,interface,True,Активные,Active,Activos,Ativos,html:span
+legacy.60e1990cfbe9,interface,True,аудио,audio,audio,áudio,html:option
+legacy.61edc217cc88,interface,True,Мои,Mine,Míos,Meus,html:span
+legacy.6245ac940c7b,interface,True,По числу публикаций,By publication count,Por número de publicaciones,Por número de publicações,html:option
+legacy.629d23aba419,runtime_message,True,одобрение/отклонение публикаций перед лентой,approve/reject publications before the feed,aprobar/rechazar publicaciones antes del feed,aprovar/rejeitar publicações antes do feed,js:string
+legacy.6349aef3ff31,interface,True,Черновики,Drafts,Borradores,Rascunhos,html:span
+legacy.637be218c75e,interface,True,12.4M,12.4M,12.4M,12.4M,html:div
+legacy.63b3c79a91ea,interface,True,can_manage_trusted,can_manage_trusted,can_manage_trusted,can_manage_trusted,html:th
+legacy.662592485dca,runtime_message,True,Источник проверен,Source verified,Fuente verificada,Fonte verificada,js:string
+legacy.66be7e0c9aee,interface,True,Включить,Enable,Activar,Ativar,core-seed
+legacy.66bfb93e5f54,interface,True,Настройки платформы,Platform settings,Configuración de la plataforma,Configurações da plataforma,html:div
+legacy.67e16da29928,interface,True,Фильтры,Filters,Filtros,Filtros,html:button
+legacy.6905f6853d2f,demo_content,False,"Материал: сырые кадры концентрации в центре, вертикальное видео + 1 фото.",,,,js:demo
+legacy.693af043f57e,interface,True,Подписки на теги,Tag subscriptions,Suscripciones a etiquetas,Assinaturas de tags,html:div
+legacy.6b8af20fe233,runtime_message,True,"Город, Страна","City, Country","Ciudad, País","Cidade, País",js:string
+legacy.6b9f4c713884,interface,True,Выпуск,Publishing,Publicación,Publicação,core-seed
+legacy.6bbdf8a92641,runtime_message,True,Скрыто,Hidden,Oculto,Oculto,js:string
+legacy.6cc2dec995de,demo_content,False,Новый пользователь прошёл KYC,,,,html:b
+legacy.6dd0ab5c3bea,interface,True,Тематика,Topic,Tema,Tema,html:th
+legacy.6de5f548eb70,interface,True,KYC не подтверждён,KYC not verified,KYC no verificado,KYC não verificado,core-seed
+legacy.6e1a1d08e302,interface,True,Очередь пуста,Queue is empty,La cola está vacía,A fila está vazia,html:h3
+legacy.6e1a8d32fdb8,interface,True,Блог,Blog,Blog,Blog,html:option
+legacy.6ee6a20083a0,interface,True,В очередь проверки,Send to review queue,Enviar a la cola de revisión,Enviar para a fila de revisão,core-seed
+legacy.6f6ffae48283,interface,True,Новые поступления,New submissions,Nuevos ingresos,Novos recebimentos,html:h3
+legacy.6fab1f18c995,interface,True,Новая публикация,New publication,Nueva publicación,Nova publicação,core-seed
+legacy.6fc0e248cb24,demo_content,False,"Материал: два фото стартовой площадки, источник не подтверждён.",,,,js:demo
+legacy.70ffe19a7ba3,runtime_message,True,Сделать обложкой,Set as cover,Establecer como portada,Definir como capa,js:string
+legacy.715e8f0c321e,interface,True,Переименовать,Rename,Renombrar,Renomear,core-seed
+legacy.71f4b4df1c96,interface,True,Базовая роль «Читатель» у всех + флаги прав. KYC-статус приходит из id.express.,Everyone has the base “Reader” role plus permission flags. KYC status comes from id.express.,Todos tienen el rol base «Lector» más indicadores de permisos. El estado KYC proviene de id.express.,Todos têm a função base “Leitor” mais sinalizadores de permissões. O status KYC vem do id.express.,html:div
+legacy.749c43953c6f,demo_content,False,Тег отправлен на проверку,,,,html:b
+legacy.74b1768b42d2,interface,True,suspended,suspended,suspended,suspended,html:option
+legacy.74c344b80380,interface,True,На проверке,Under review,En revisión,Em revisão,core-seed
+legacy.77a8c0a9db8a,interface,True,manage_media,manage_media,manage_media,manage_media,html:option
+legacy.780e09a3eaa5,interface,True,Сбросить демо-данные,Reset demo data,Restablecer datos de demostración,Redefinir dados de demonstração,html:button
+legacy.78bb6f24ed54,interface,True,Поиск по тегу…,Search tags…,Buscar etiquetas…,Pesquisar tags…,attr:input[placeholder]
+legacy.78cd1257c37f,interface,True,moderate,moderate,moderate,moderate,html:option
+legacy.79913937e913,runtime_message,True,Правее,Move right,Mover a la derecha,Mover para a direita,js:string
+legacy.7ab3b11fa53f,interface,True,Выдать статус,Grant status,Otorgar estado,Conceder status,core-seed
+legacy.7bc2f626288f,interface,True,Страна,Country,País,País,html:th
+legacy.7bf00500da1f,demo_content,False,Подкаст: экономика недели. Resumen semanal en audio.,,,,js:demo
+legacy.7c493ab5b72e,interface,True,submit_incubator,submit_incubator,submit_incubator,submit_incubator,html:option
+legacy.7d2f474846eb,interface,True,Все материалы,All materials,Todos los materiales,Todos os materiais,core-seed
+legacy.7d74563e4576,interface,True,Примечание,Note,Nota,Observação,html:th
+legacy.7ed6c58c3dd8,interface,True,Публикации: все,Publications: all,Publicaciones: todas,Publicações: todas,html:option
+legacy.7f13d82dea4c,interface,True,последнее событие 2 мин назад,last event 2 minutes ago,último evento hace 2 minutos,último evento há 2 minutos,html:div
+legacy.7f17c7c62a7f,interface,True,Настройки,Settings,Configuración,Configurações,html:span
+legacy.7f25b7e9a05a,interface,True,KYC + KYB суммарно,KYC + KYB combined,KYC + KYB combinados,KYC + KYB combinados,html:div
+legacy.8050909767f4,content_data,False,"Столица, центр",,,,js:string
+legacy.80ae616e0bcf,interface,True,Модерация,Moderation,Moderación,Moderação,html:div
+legacy.81e4bb361c4a,interface,True,Состояние,State,Estado,Estado,core-seed
+legacy.81e54bd8de29,interface,True,в очереди,in queue,en cola,na fila,html:span
+legacy.829038c9ec94,interface,True,Комментарий,Comment,Comentario,Comentário,html:th
+legacy.8290a3dbc0c8,interface,True,Источник,Source,Fuente,Fonte,core-seed
+legacy.82ac0f39d897,runtime_message,True,Добавлен в Инкубатор (active),Added to the Incubator (active),Agregado a la Incubadora (active),Adicionado à Incubadora (active),js:string
+legacy.82b1edc0b388,content_data,False,Материалы регулярно уходят в публикации без замечаний,,,,js:string
+legacy.836c848216a4,interface,True,внешний,external,externa,externa,html:option
+legacy.844ecaa34db8,interface,True,"Внутренняя зона исходных материалов. Материал = медиа + источник + текст + язык/гео/дата + категория. Теги, Breaking и назначенный модератор здесь не существуют — по спеке MVP.","Internal area for source materials. Material = media + source + text + language/location/date + category. Tags, Breaking and an assigned moderator do not exist here under the MVP specification.","Zona interna de materiales de origen. Material = medios + fuente + texto + idioma/geografía/fecha + categoría. Según la especificación del MVP, aquí no existen etiquetas, Breaking ni moderador asignado.","Área interna de materiais de origem. Material = mídia + fonte + texto + idioma/localização/data + categoria. Tags, Breaking e moderador atribuído não existem aqui conforme a especificação do MVP.",html:div
+legacy.846aff7071bb,interface,True,Подтверждение,Confirmation,Confirmación,Confirmação,html:h2
+legacy.8473d4853c16,demo_content,False,Администратор · 08.06 09:10,,,,js:demo
+legacy.84ce6866f3d9,interface,True,активен,active,activo,ativo,html:option
+legacy.84d5bb8d5020,interface,True,Публикации создаются из материалов Инкубатора — откройте материал и нажмите «Взять в работу».,Publications are created from Incubator materials — open a material and select “Start working”.,Las publicaciones se crean a partir de materiales de la Incubadora: abra un material y seleccione «Tomar en trabajo».,As publicações são criadas a partir de materiais da Incubadora — abra um material e selecione “Assumir trabalho”.,html:span
+legacy.854abd066285,runtime_message,True,Нет права выпуска в этот канал.,You do not have publishing permission for this channel.,No tiene permiso para publicar en este canal.,Você não tem permissão para publicar neste canal.,js:string
+legacy.8628b54bf150,demo_content,False,Пользователь ID: 987654,,,,html:span
+legacy.86ea33aef5e9,interface,True,Удалить,Delete,Eliminar,Excluir,core-seed
+legacy.88a8ecd3ffee,interface,True,Каналы,Channels,Canales,Canais,html:div
+legacy.88fb5c571ba6,interface,True,На доработке,Needs changes,Requieren cambios,Requerem alterações,html:span
+legacy.8b818011c832,interface,True,Публикации в ленте,Publications in the feed,Publicaciones en el feed,Publicações no feed,html:div
+legacy.8e297fa1c294,runtime_message,True,создание и ведение блогерских каналов,create and manage blogger channels,crear y gestionar canales de blogueros,criar e gerenciar canais de blogueiros,js:string
+legacy.8fd46ec9ad0e,interface,True,AI-generated,AI-generated,AI-generated,AI-generated,html:option
+legacy.901beb5fcd38,interface,True,Редактировать,Edit,Editar,Editar,core-seed
+legacy.90588f3ee3c9,interface,True,Автор,Author,Autor,Autor,html:th
+legacy.9130fa9af61c,interface,True,География,Location,Geografía,Localização,core-seed
+legacy.9226b6cdb0a9,interface,True,в процессе,in progress,en proceso,em andamento,core-seed
+legacy.925dde0e084f,demo_content,False,Пресс-релиз Минздрава + собственные фото редакции · https://minsalud.gob/...,,,,js:demo
+legacy.926e3b436e29,interface,True,Владелец,Owner,Propietario,Proprietário,html:th
+legacy.92a86e447d99,interface,True,Ограничить,Restrict,Restringir,Restringir,core-seed
+legacy.944019ea5d01,interface,True,скрыт,hidden,oculto,oculto,html:option
+legacy.950a39b6c293,interface,True,html,html,html,html,html:[document]
+legacy.96389d8d60c8,runtime_message,True,система (геотег),system (geo tag),sistema (etiqueta geográfica),sistema (tag geográfica),js:string
+legacy.987fcb7508d4,demo_content,False,Администратор · 08.06 15:00,,,,js:demo
+legacy.98b0e178475c,interface,True,Языки и локализация,Languages and localization,Idiomas y localización,Idiomas e localização,html:div
+legacy.9978ac34b293,interface,True,Действия,Actions,Acciones,Ações,html:th
+legacy.9a675599b181,demo_content,False,"#Технологии, #Salud",,,,js:demo
+legacy.9ab768799f77,interface,True,Размещение,Placement,Ubicación,Posicionamento,html:th
+legacy.9ad3d574b5c8,runtime_message,True,Публикация создана из материала,Publication created from material,Publicación creada a partir del material,Publicação criada a partir do material,js:string
+legacy.9ba4d497368f,interface,True,не пройден,not verified,no verificado,não verificado,html:option
+legacy.9c2386e61901,interface,True,KYC,KYC,KYC,KYC,html:th
+legacy.9c7449bfd16b,runtime_message,True,Убрать,Remove,Quitar,Remover,js:string
+legacy.9cd4b0c5e2d9,demo_content,False,12 мин назад,,,,html:span
+legacy.9d6ad4bef315,interface,True,Active · готовы к работе,Active · ready to work,Activos · listos para trabajar,Ativos · prontos para trabalhar,core-seed
+legacy.9d809f884b63,interface,True,Изменить,Edit,Editar,Editar,core-seed
+legacy.9da41988e0d1,interface,True,Очередь Инкубатора,Incubator queue,Cola de la Incubadora,Fila da Incubadora,html:h3
+legacy.9ef22ff4171b,interface,True,Просмотры,Views,Visualizaciones,Visualizações,html:div
+legacy.9f54f925f6bd,runtime_message,True,Левее,Move left,Mover a la izquierda,Mover para a esquerda,js:string
+legacy.a0046799db1d,interface,True,Неделя ▾,Week ▾,Semana ▾,Semana ▾,html:span
+legacy.a1bb00444d2b,interface,True,за неделю,for the week,de la semana,da semana,html:div
+legacy.a4c9f23ef9e7,interface,True,Статус в профиле пользователя — read-only зеркало этих данных. Изменить его вручную нельзя: источник истины — внешний провайдер через id.express.,The status in the user profile is a read-only mirror of this data. It cannot be changed manually: the external provider through id.express is the source of truth.,El estado del perfil del usuario es un reflejo de solo lectura de estos datos. No puede cambiarse manualmente: el proveedor externo mediante id.express es la fuente de verdad.,O status no perfil do usuário é um espelho somente leitura desses dados. Ele não pode ser alterado manualmente: o provedor externo via id.express é a fonte da verdade.,html:div
+legacy.a56043a37fb6,content_data,False,Столица,,,,js:string
+legacy.a5df92e212af,interface,True,Доверенные авторы,Trusted authors,Autores de confianza,Autores confiáveis,html:div
+legacy.a747d93b111e,interface,True,Webhook провайдера,Provider webhook,Webhook del proveedor,Webhook do provedor,html:div
+legacy.a7e4f9eb616a,interface,True,Поиск по тексту материала…,Search material text…,Buscar en el texto del material…,Pesquisar no texto do material…,attr:input[placeholder]
+legacy.a831e2c5ad74,interface,True,Подписчиков,Subscribers,Suscriptores,Assinantes,html:th
+legacy.a8c9825a47f3,demo_content,False,"Мой черновик: репортаж с открытия выставки, ещё дописываю описание.",,,,js:demo
+legacy.a8e4e042e31a,runtime_message,True,ограничен,restricted,restringido,restrito,js:string
+legacy.a96710cfae4b,interface,True,TAGS © 2026 · Prototype 1.0.1,TAGS © 2026 · Prototype 1.0.1,TAGS © 2026 · Prototype 1.0.1,TAGS © 2026 · Prototype 1.0.1,html:div
+legacy.abae786ac531,interface,True,Общий Инкубатор,Shared Incubator,Incubadora general,Incubadora geral,html:span
+legacy.ac985b82b905,interface,True,кейсов у провайдера,cases at provider,casos con el proveedor,casos no provedor,html:div
+legacy.ae0e3aadbc85,interface,True,Поиск по тексту публикации…,Search publication text…,Buscar en el texto de la publicación…,Pesquisar no texto da publicação…,attr:input[placeholder]
+legacy.aea689a33618,interface,True,Тег,Tag,Etiqueta,Tag,html:th
+legacy.af2c7cc6110c,demo_content,False,сегодня 09:15,,,,js:demo
+legacy.afc7acb2a9b7,demo_content,False,Администратор · сегодня 09:15,,,,js:demo
+legacy.afe3c641c87a,interface,True,TAGS — Admin Prototype 1.0.1,TAGS — Admin Prototype 1.0.1,TAGS — Admin Prototype 1.0.1,TAGS — Admin Prototype 1.0.1,html:title
+legacy.b0a07680bb7b,demo_content,False,Протесты в столице: кадры очевидца. Vecinos del centro reportaron una concentración espontánea,,,,js:demo
+legacy.b19730d8a4ee,runtime_message,True,выдача и снятие статуса «Доверенный автор»,grant and revoke “Trusted Author” status,otorgar y revocar el estado «Autor de confianza»,conceder e revogar o status “Autor confiável”,js:string
+legacy.b215f400f027,runtime_message,True,Лента — верхний блок,Feed — top block,Feed — bloque superior,Feed — bloco superior,js:string
+legacy.b2288cb67c5f,interface,True,"Проверку выполняет внешняя компания — TAGS документов не видит и решений не принимает. Здесь только монитор: статусы и reference, приходящие через id.express. Кнопок «одобрить/отклонить» нет намеренно.",Verification is performed by an external provider — TAGS neither sees documents nor makes verification decisions. This screen only monitors statuses and references received through id.express. Approve/reject actions are intentionally unavailable.,La verificación la realiza un proveedor externo: TAGS no ve documentos ni toma decisiones de verificación. Esta pantalla solo supervisa estados y referencias recibidos mediante id.express. Las acciones aprobar/rechazar no están disponibles intencionalmente.,A verificação é realizada por um provedor externo — o TAGS não vê documentos nem toma decisões de verificação. Esta tela apenas monitora status e referências recebidos pelo id.express. As ações aprovar/rejeitar não estão disponíveis intencionalmente.,html:div
+legacy.b27442739fc6,demo_content,False,"#Космос, #Технологии",,,,js:demo
+legacy.b2dbd958d969,runtime_message,True,Главный тег,Main tag,Etiqueta principal,Tag principal,js:string
+legacy.b3b16d3dcd6b,interface,True,Сохранить черновик,Save draft,Guardar borrador,Salvar rascunho,core-seed
+legacy.b3c43a26007d,interface,True,Опубликовать,Publish,Publicar,Publicar,core-seed
+legacy.b4200c3f08db,interface,True,Добавить материал в Инкубатор — быстрое реагирование,Add material to the Incubator — rapid response,Agregar material a la Incubadora — respuesta rápida,Adicionar material à Incubadora — resposta rápida,attr:button[title]
+legacy.b53319aa3799,interface,True,заявок,applications,solicitudes,solicitações,html:span
+legacy.b56765290b80,interface,True,С публикациями,With publications,Con publicaciones,Com publicações,core-seed
+legacy.b6fc5f01f52a,interface,True,Статусы заявки: draft → submitted → under_review → needs_changes / approved / rejected. При одобрении СМИ-канал создаётся в статусе draft (не активен публично) — активирует его админ.,"Application states: draft → submitted → under_review → needs_changes / approved / rejected. When approved, the media channel is created as a draft (not publicly active); an administrator activates it.","Estados de la solicitud: draft → submitted → under_review → needs_changes / approved / rejected. Al aprobarse, el canal del medio se crea como borrador (no activo públicamente); un administrador lo activa.","Status da solicitação: draft → submitted → under_review → needs_changes / approved / rejected. Quando aprovada, o canal de mídia é criado como rascunho (não ativo publicamente); um administrador o ativa.",html:div
+legacy.b738707dd930,interface,True,"Внутренний ручной статус поверх пользователя: none / trusted / revoked. Не роль, не публичный бейдж и не гарантия достоверности. Выдача — только вручную, с обязательной причиной, всё пишется в audit log.","Internal manual user status: none / trusted / revoked. It is not a role, public badge or guarantee of accuracy. It is assigned manually only, with a required reason, and every change is written to the audit log.","Estado manual interno del usuario: none / trusted / revoked. No es un rol, insignia pública ni garantía de veracidad. Se asigna solo manualmente, con motivo obligatorio, y todo cambio se registra en el audit log.","Status manual interno do usuário: none / trusted / revoked. Não é função, selo público nem garantia de veracidade. É atribuído apenas manualmente, com motivo obrigatório, e toda alteração é registrada no audit log.",html:div
+legacy.b9563c38abce,interface,True,Формат,Format,Formato,Formato,html:th
+legacy.b9c64a5499eb,interface,True,Публикаций,Publications,Publicaciones,Publicações,html:th
+legacy.ba3f7e437352,interface,True,Скрытые,Hidden,Ocultos,Ocultos,html:span
+legacy.ba9491bc764e,content_data,False,ожидаем ответ провайдера,,,,js:string
+legacy.bb213ca5266a,interface,True,Админ-панель,Admin panel,Panel de administración,Painel administrativo,html:span
+legacy.bbbf38509deb,interface,True,включён,enabled,activado,ativado,core-seed
+legacy.bc0842fc0317,interface,True,Аудитория,Audience,Audiencia,Público,html:div
+legacy.bc4b19b6e994,interface,True,id.express subject,id.express subject,id.express subject,id.express subject,html:th
+legacy.be25144b1060,runtime_message,True,Системный геотег «,System geo tag “,Etiqueta geográfica del sistema «,Tag geográfica do sistema “,js:string
+legacy.be5983f0a49d,interface,True,видео,video,video,vídeo,html:option
+legacy.bf7b184113b6,runtime_message,True,Материал скрыт,Material hidden,Material ocultado,Material ocultado,js:string
+legacy.c0751e463a2b,demo_content,False,система · 08.06 11:20,,,,js:demo
+legacy.c147aca5c0b3,interface,True,Создать Историю,Create story,Crear historia,Criar história,html:button
+legacy.c1857b369d77,interface,True,Аналитика · Обзор платформы,Analytics · Platform overview,Analítica · Resumen de la plataforma,Análises · Visão geral da plataforma,html:h1
+legacy.c2792a44247f,runtime_message,True,система,system,sistema,sistema,js:string
+legacy.c30a6d412b6d,interface,True,+ добавить публикацию канала…,+ add channel publication…,+ agregar publicación del canal…,+ adicionar publicação do canal…,core-seed
+legacy.c431f0638aa6,runtime_message,True,Свой блогер-канал,Own blogger channel,Canal propio de bloguero,Canal próprio de blogueiro,js:string
+legacy.c60ba9a279b0,interface,True,Опубликованы,Published,Publicadas,Publicadas,html:span
+legacy.c764b8f2720e,demo_content,False,Администратор · 07.06 18:00,,,,js:demo
+legacy.c79f9820f7f9,interface,True,Статус провайдера,Provider status,Estado del proveedor,Status do provedor,html:th
+legacy.c7aaa9677820,interface,True,Вернуть,Restore,Restaurar,Restaurar,core-seed
+legacy.c7bb01b32556,interface,True,Роли и права,Roles and permissions,Roles y permisos,Funções e permissões,html:div
+legacy.c80d7e81724d,interface,True,Время,Time,Hora,Hora,core-seed
+legacy.c820139458fe,runtime_message,True,канал,channel,canal,canal,js:string
+legacy.c8b2e9bd5541,interface,True,Похожие утверждённые теги (pg_trgm),Similar approved tags (pg_trgm),Etiquetas aprobadas similares (pg_trgm),Tags aprovadas semelhantes (pg_trgm),core-seed
+legacy.c98c09c11fa4,demo_content,False,"Отчёт национальной метеослужбы, графики построены редакцией",,,,js:demo
+legacy.ced07fd14401,interface,True,нет,no,no,não,html:option
+legacy.d01ba53dcdc5,interface,True,Канал,Channel,Canal,Canal,html:th
+legacy.d02f8333eaba,interface,True,неизвестный,unknown,desconocida,desconhecida,html:option
+legacy.d0c8c30b10ff,runtime_message,True,Снята: нет допустимых тегов,Removed: no valid tags,Retirada: no hay etiquetas válidas,Removida: sem tags válidas,js:string
+legacy.d25691ca401e,interface,True,Тип,Type,Tipo,Tipo,html:th
+legacy.d4374646e27a,interface,True,блок adult_restricted,adult_restricted block,bloqueo adult_restricted,bloqueio adult_restricted,html:div
+legacy.d444d6081e64,demo_content,False,Канал: World Economics,,,,html:span
+legacy.d4ab263ae425,interface,True,Разблокировать,Unblock,Desbloquear,Desbloquear,core-seed
+legacy.d574d4bd2474,interface,True,СМИ и блогерские каналы — раздельные сущности. У одного пользователя может быть несколько каналов.,Media and blogger channels are separate entities. One user may own multiple channels.,Los canales de medios y de blogueros son entidades separadas. Un usuario puede tener varios canales.,Canais de mídia e de blogueiros são entidades separadas. Um usuário pode ter vários canais.,html:div
+legacy.d5d0f59caa77,interface,True,Компоновочная модель MVP: базовая роль «Читатель» у всех + набор флагов. Полноценная RBAC-матрица (editor/channel_admin) — Phase 2. KYC-статус приходит из id.express и здесь не редактируется.,MVP composition model: everyone has the base “Reader” role plus a set of flags. A full RBAC matrix (editor/channel_admin) is Phase 2. KYC status comes from id.express and is not editable here.,Modelo de composición del MVP: todos tienen el rol base «Lector» más un conjunto de indicadores. La matriz RBAC completa (editor/channel_admin) corresponde a la Fase 2. El estado KYC proviene de id.express y no se edita aquí.,Modelo de composição do MVP: todos têm a função base “Leitor” mais um conjunto de sinalizadores. A matriz RBAC completa (editor/channel_admin) pertence à Fase 2. O status KYC vem do id.express e não é editável aqui.,html:div
+legacy.d5f278c439a1,interface,True,Статус доверия,Trust status,Estado de confianza,Status de confiança,html:th
+legacy.d7cfd3d2c094,interface,True,Инкубатор,Incubator,Incubadora,Incubadora,html:div
+legacy.da98e9027199,interface,True,Без источника,Without source,Sin fuente,Sem fonte,core-seed
+legacy.db1c784524e1,interface,True,Reference,Reference,Reference,Reference,html:th
+legacy.db4d819570e7,interface,True,черновик,draft,borrador,rascunho,html:option
+legacy.db5521f4ed2b,interface,True,без лимита,unlimited,sin límite,sem limite,core-seed
+legacy.db6544883743,interface,True,Слотов пока нет — добавь первый,No slots yet — add the first one,Aún no hay bloques; agregue el primero,Ainda não há blocos — adicione o primeiro,html:div
+legacy.db79c324c1bc,interface,True,Панель управления,Dashboard,Panel de control,Painel de controle,html:div
+legacy.dc9167f4cff4,interface,True,СМИ,Media outlet,Medio de comunicación,Veículo de mídia,html:option
+legacy.dcf15f2f552d,interface,True,"Поиск: публикации, материалы, каналы, теги, пользователи…","Search publications, materials, channels, tags, users…","Buscar publicaciones, materiales, canales, etiquetas, usuarios…","Pesquisar publicações, materiais, canais, tags e usuários…",attr:input[placeholder]
+legacy.dd73a2237bd7,interface,True,Выдан / снят,Granted / revoked,Otorgado / revocado,Concedido / revogado,html:th
+legacy.ddc6bde206bd,demo_content,False,25 мин назад,,,,html:span
+legacy.de5430cdf6a5,interface,True,Чувствительный контент,Sensitive content,Contenido sensible,Conteúdo sensível,core-seed
+legacy.df071ed4cc81,demo_content,False,"#Экология, #Климат",,,,js:demo
+legacy.df1f02e418c6,runtime_message,True,Новый тег «,New tag “,Nueva etiqueta «,Nova tag “,js:string
+legacy.df70ae187507,interface,True,Слот,Slot,Bloque,Bloco,html:th
+legacy.df88647504f9,demo_content,False,ИИ в медицине: что это значит для региона.,,,,js:demo
+legacy.e033f72571d8,content_data,False,"Стабильные редакционные материалы, источники всегда указаны",,,,js:string
+legacy.e04fe6e29d2c,demo_content,False,#ИскусственныйИнтеллект,,,,html:span
+legacy.e22586930a5b,interface,True,pending,pending,pending,pending,html:option
+legacy.e28b08112b78,interface,True,Подтверждено,Verified,Verificado,Verificado,html:div
+legacy.e2c7c7b2aaea,interface,True,KYC и верификация,KYC and verification,KYC y verificación,KYC e verificação,html:div
+legacy.e35ddfe3fd92,content_data,False,Уточните юридическое название организации,,,,js:string
+legacy.e48cc18a90a8,runtime_message,True,Управление доверенными авторами,Manage trusted authors,Gestionar autores de confianza,Gerenciar autores confiáveis,js:string
+legacy.e4dcfd56fea0,interface,True,Добавить слот,Add slot,Agregar bloque,Adicionar bloco,html:button
+legacy.e5ebc72c23a2,demo_content,False,Новый материал добавлен в Инкубатор,,,,html:b
+legacy.e6239c4fe036,interface,True,Ad Unit (Google),Ad Unit (Google),Ad Unit (Google),Ad Unit (Google),html:th
+legacy.e6a42851db9f,demo_content,False,"Съёмка очевидца, права переданы автором",,,,js:demo
+legacy.e6c57c4b20fc,demo_content,False,Канал отправлен на проверку,,,,html:b
+legacy.e6ffe21fc28f,interface,True,Материалы в Инкубаторе,Materials in the Incubator,Materiales en la Incubadora,Materiais na Incubadora,html:span
+legacy.eb8ec7038ec2,interface,True,Публикация,Publication,Publicación,Publicação,html:th
+legacy.ec734b651574,interface,True,verified,verified,verified,verified,html:option
+legacy.ed3f0e507a5b,interface,True,Язык,Language,Idioma,Idioma,core-seed
+legacy.edbe417e021a,interface,True,Контент,Content,Contenido,Conteúdo,html:div
+legacy.edddaf7dc974,runtime_message,True,Материал создан,Material created,Material creado,Material criado,js:string
+legacy.ee38259e9145,interface,True,Обзор платформы,Platform overview,Resumen de la plataforma,Visão geral da plataforma,html:div
+legacy.ee3c35f31147,interface,True,Уведомления,Notifications,Notificaciones,Notificações,attr:button[title]
+legacy.ee9ab8e0fcda,runtime_message,True,Страница публикации — под материалом,Publication page — below the material,Página de publicación — debajo del material,Página da publicação — abaixo do material,js:string
+legacy.eefc8cc36b19,interface,True,own_blog,own_blog,own_blog,own_blog,html:option
+legacy.ef4567f9236a,interface,True,Просмотр,View,Vista,Visualização,core-seed
+legacy.ef84bf6ae52d,interface,True,Дата события,Event date,Fecha del evento,Data do evento,core-seed
+legacy.f083c3a954bd,runtime_message,True,Публикация в инкубатор,Submit to the Incubator,Enviar a la Incubadora,Enviar para a Incubadora,js:string
+legacy.f0aabf765992,interface,True,Все запрошенные теги обработаны.,All requested tags have been processed.,Todas las etiquetas solicitadas fueron procesadas.,Todas as tags solicitadas foram processadas.,html:p
+legacy.f257071b2057,interface,True,Добавить материал,Add material,Agregar material,Adicionar material,html:button
+legacy.f346b35b9c21,interface,True,Рекламные блоки,Ad slots,Bloques publicitarios,Blocos de anúncios,html:div
+legacy.f4444ae432f2,demo_content,False,Собственный подкаст редакции,,,,js:demo
+legacy.f5b3a448cff4,interface,True,Глобальные параметры MVP.,Global MVP parameters.,Parámetros globales del MVP.,Parâmetros globais do MVP.,html:div
+legacy.f681d48c4d8b,demo_content,False,Администратор · 08.06 14:58,,,,js:demo
+legacy.f6b70397c646,interface,True,Участники и права,Members and permissions,Miembros y permisos,Membros e permissões,core-seed
+legacy.f7c82352c518,demo_content,False,Отчёт национальной метеослужбы,,,,js:demo
+legacy.f7f293b5c58c,interface,True,Статус,Status,Estado,Status,html:th
+legacy.f8473db7c278,interface,True,Источник: все,Source: all,Fuente: todas,Fonte: todas,html:option
+legacy.f8ff7b668e91,interface,True,Аналитика,Analytics,Analítica,Análises,html:div
+legacy.f9c9130453b3,runtime_message,True,получил от другого человека,received from another person,recibido de otra persona,recebido de outra pessoa,js:string
+legacy.fa02ff1b86b9,runtime_message,True,неизвестный источник,unknown source,fuente desconocida,fonte desconhecida,js:string
+legacy.fa4c7c02cb81,content_data,False,age-policy: доступ к adult_restricted запрещён,,,,js:string
+legacy.fa88ad8c478e,runtime_message,True,Опубликовано,Published,Publicado,Publicado,js:string
+legacy.fc9f3551d691,interface,True,Тип проверки,Verification type,Tipo de verificación,Tipo de verificação,html:th
+legacy.fcb848e42690,interface,True,Участники,Members,Miembros,Membros,core-seed
+legacy.fd08da7a630b,interface,True,Все,All,Todos,Todos,html:span
+legacy.fda1067c0b36,interface,True,Создать канал,Create channel,Crear canal,Criar canal,html:button
+legacy.fe5001db82cc,runtime_message,True,внешний источник,external source,fuente externa,fonte externa,js:string
+legacy.fed76dfa1077,demo_content,False,2 мин назад,,,,html:span
+notification.media_application.approved,notification,True,Ваша заявка СМИ «{organization}» одобрена. Канал создан как черновик — активируйте его.,Your media application “{organization}” was approved. A draft channel was created — activate it.,Su solicitud de medio «{organization}» fue aprobada. Se creó un canal en borrador; actívelo.,Sua solicitação de mídia “{organization}” foi aprovada. Um canal em rascunho foi criado — ative-o.,semantic
+notification.media_application.changes_requested,notification,True,По заявке СМИ «{organization}» запрошены изменения: {comment},Changes were requested for the media application “{organization}”: {comment},Se solicitaron cambios para la solicitud de medio «{organization}»: {comment},Foram solicitadas alterações na solicitação de mídia “{organization}”: {comment},semantic
+notification.media_application.rejected,notification,True,Ваша заявка СМИ «{organization}» отклонена: {comment},Your media application “{organization}” was rejected: {comment},Su solicitud de medio «{organization}» fue rechazada: {comment},Sua solicitação de mídia “{organization}” foi rejeitada: {comment},semantic
+notification.publication.blocked_tags,notification,True,Публикация {publicationId} снята с показа — нет допустимых тегов.,Publication {publicationId} was removed from distribution because it has no valid tags.,La publicación {publicationId} se retiró de la distribución porque no tiene etiquetas válidas.,A publicação {publicationId} foi removida da distribuição porque não possui tags válidas.,semantic
+notification.publication.restored,notification,True,Публикация {publicationId} восстановлена в показе.,Publication {publicationId} was restored to distribution.,La publicación {publicationId} volvió a la distribución.,A publicação {publicationId} voltou à distribuição.,semantic
+site.feed.title,public,True,Лента,Feed,Feed,Feed,public-site
+site.navigation.home,public,True,Главная,Home,Inicio,Início,public-site
+site.navigation.search,public,True,Поиск,Search,Buscar,Buscar,public-site
+site.search.placeholder,public,True,"Поиск публикаций, каналов, имён и тегов…","Search publications, channels, names and tags…","Buscar publicaciones, canales, nombres y etiquetas…","Buscar publicações, canais, nomes e tags…",public-site

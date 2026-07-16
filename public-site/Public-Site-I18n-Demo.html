@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TAGS i18n public-site demo</title>
+<style>body{font:16px system-ui;margin:2rem;max-width:850px}header{display:flex;gap:1rem;align-items:center}nav{display:flex;gap:1rem}.card{border:1px solid #ddd;border-radius:12px;padding:1rem;margin-top:1rem}.muted{color:#667}select,input{padding:.5rem}</style>
+</head>
+<body>
+<header>
+  <strong>TAGS</strong>
+  <nav><a href="#" data-i18n="site.navigation.home">Главная</a><a href="#" data-i18n="site.navigation.search">Поиск</a></nav>
+  <label>UI <select id="ui-language"><option value="ru">Русский</option><option value="en">English</option><option value="es">Español</option><option value="pt-BR">Português</option></select></label>
+</header>
+<div class="card">
+  <h1 data-i18n="site.feed.title">Лента</h1>
+  <input data-i18n-placeholder="site.search.placeholder" placeholder="Поиск">
+  <p class="muted">Редакционный контент остаётся на исходном языке и не меняется вместе с UI locale.</p>
+  <article lang="es"><h2>Contenido editorial de ejemplo</h2><p>Este texto no es una строка интерфейса.</p></article>
+</div>
+<script type="module">
+import { TagsI18n } from './tags-i18n.js';
+const i18n=new TagsI18n({defaultLocale:'ru',fallbackLocale:'ru',baseUrl:'../locales'});
+await i18n.init();
+document.getElementById('ui-language').value=i18n.locale;
+const languageSelector=document.getElementById('ui-language');
+const prefetchLocales=()=>Promise.allSettled([...languageSelector.options].map(option=>i18n.prefetch(option.value)));
+languageSelector.addEventListener('pointerenter',prefetchLocales,{once:true});
+languageSelector.addEventListener('focus',prefetchLocales,{once:true});
+languageSelector.addEventListener('change',e=>i18n.setLocale(e.target.value));
+</script>
+</body>
+</html>

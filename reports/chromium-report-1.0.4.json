@@ -1,0 +1,266 @@
+{
+  "package": "TAGS Localization Platform 1.0.4",
+  "tests": [
+    {
+      "name": "ArchitectureAudit passes",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "findings": [],
+        "commandLiterals": [
+          "ad_slot.create",
+          "ad_slot.delete",
+          "ad_slot.disable",
+          "ad_slot.enable",
+          "ad_slot.update",
+          "channel.activate",
+          "channel.change_owner",
+          "channel.create",
+          "channel.edit",
+          "channel.hide",
+          "channel.owner_transfer",
+          "channel.restore",
+          "channel.resume",
+          "channel.suspend",
+          "channel.unhide",
+          "channel.unsuspend",
+          "channel.update",
+          "material.activate",
+          "material.create",
+          "material.hide",
+          "material.history_import",
+          "material.restore",
+          "material.save_draft",
+          "material.update",
+          "media_application.approve",
+          "media_application.changes_request",
+          "media_application.reject",
+          "media_application.review_start",
+          "membership.add",
+          "membership.permission_update",
+          "membership.reinstate",
+          "membership.restore",
+          "membership.revoke",
+          "membership.update",
+          "notification.create",
+          "notification.read",
+          "notification.read_all",
+          "publication.create_draft",
+          "publication.distribution",
+          "publication.distribution_recalculate",
+          "publication.draft_create",
+          "publication.draft_create_denied",
+          "publication.draft_denied",
+          "publication.draft_save",
+          "publication.hide",
+          "publication.publish",
+          "publication.restore",
+          "publication.save_draft",
+          "publication.tag_unlink",
+          "publication.update",
+          "settings.update",
+          "smi.approve",
+          "smi.changes_requested",
+          "smi.reject",
+          "smi.to_review",
+          "story.add_pub",
+          "story.archive",
+          "story.archive_draft",
+          "story.create",
+          "story.edit",
+          "story.hide",
+          "story.publication_add",
+          "story.publication_remove",
+          "story.publication_reorder",
+          "story.publish",
+          "story.remove_pub",
+          "story.reorder",
+          "story.restore",
+          "story.update",
+          "tag.approve",
+          "tag.create_geo",
+          "tag.create_pending",
+          "tag.reject",
+          "tag.reject_link",
+          "tag.rename",
+          "tag.synonym",
+          "tag.synonym_remove",
+          "tag.unsynonym",
+          "trusted_author.grant",
+          "trusted_author.revoke",
+          "user.block",
+          "user.create",
+          "user.permission_update",
+          "user.system_permission_update",
+          "user.trusted_grant",
+          "user.trusted_revoke",
+          "user.unblock",
+          "user.update"
+        ],
+        "checkedAt": "2026-07-16T10:57:11.586Z"
+      }
+    },
+    {
+      "name": "RuntimeIntegrity passes",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "checkedAt": "2026-07-16T10:57:11.580Z"
+      }
+    },
+    {
+      "name": "Permission QA passes",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "results": [
+          {
+            "name": "admin is system admin",
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          {
+            "name": "verified owner publishes own active СМИ channel",
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          {
+            "name": "unrelated verified user cannot publish чужой канал",
+            "actual": false,
+            "expected": false,
+            "pass": true
+          },
+          {
+            "name": "non-KYC reader cannot publish",
+            "actual": false,
+            "expected": false,
+            "pass": true
+          },
+          {
+            "name": "blocked actor cannot edit story channel",
+            "actual": false,
+            "expected": false,
+            "pass": true
+          },
+          {
+            "name": "editor with manage_members cannot modify self",
+            "actual": false,
+            "expected": false,
+            "pass": true
+          },
+          {
+            "name": "editor with manage_members can modify other",
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          {
+            "name": "editor without can_publish cannot publish",
+            "actual": false,
+            "expected": false,
+            "pass": true
+          },
+          {
+            "name": "admin can manage media applications",
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          {
+            "name": "ordinary user cannot manage media applications",
+            "actual": false,
+            "expected": false,
+            "pass": true
+          }
+        ],
+        "checkedAt": "2026-07-16T10:57:11.580Z"
+      }
+    },
+    {
+      "name": "Bootstrap parsed normally",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "Localization status header translated",
+      "ok": true,
+      "details": "СТАТУС"
+    },
+    {
+      "name": "Localization draft option translated",
+      "ok": true,
+      "details": "Черновик"
+    },
+    {
+      "name": "Localization UI marked managed",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "Explicit empty translation preserved",
+      "ok": true,
+      "details": {
+        "value": "",
+        "translated": 386,
+        "hasValue": true
+      }
+    },
+    {
+      "name": "Entries memoization and invalidation",
+      "ok": true,
+      "details": {
+        "same": true,
+        "changed": true
+      }
+    },
+    {
+      "name": "Search is debounced",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "Public demo loads Russian",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "Public demo switches to English",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "Editorial content remains unchanged",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "Public demo has no console errors",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "Public demo has no page errors",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "Admin has no console errors",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "Admin has no page errors",
+      "ok": true,
+      "details": []
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "passed": 17,
+  "total": 17,
+  "ok": true
+}

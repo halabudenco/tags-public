@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "zz-ZZ",
+  "namespace": "site.navigation",
+  "messages": {
+    "site.navigation.home": "⟦Ǵĺáṽńáä ···⟧",
+    "site.navigation.search": "⟦Ṕôïšķ ···⟧"
+  },
+  "etag": "a30ef95592cda71e996277a509c99fafe9b349bd800b1c1b5269ea804089ea04"
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "en",
+  "namespace": "error",
+  "messages": {
+    "error.auth_required": "Authentication is required.",
+    "error.permission_denied": "You do not have permission to perform this action.",
+    "error.validation_failed": "Check the required fields.",
+    "error.version_conflict": "The entity was changed by another user."
+  },
+  "etag": "ce0ff3ce000dd6e970bfb0fb8de5d8b46b2a9541d76832dd891f4d0a55171176"
+}

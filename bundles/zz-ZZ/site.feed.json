@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "zz-ZZ",
+  "namespace": "site.feed",
+  "messages": {
+    "site.feed.title": "⟦Ĺëńťá ···⟧"
+  },
+  "etag": "2863dc3686b15f1694f8ceb9504700bd371ea03ccc8f342565847d173c4f67b4"
+}

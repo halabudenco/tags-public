@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "en",
+  "namespace": "notification",
+  "messages": {
+    "notification.media_application.approved": "Your media application “{organization}” was approved. A draft channel was created — activate it.",
+    "notification.media_application.changes_requested": "Changes were requested for the media application “{organization}”: {comment}",
+    "notification.media_application.rejected": "Your media application “{organization}” was rejected: {comment}",
+    "notification.publication.blocked_tags": "Publication {publicationId} was removed from distribution because it has no valid tags.",
+    "notification.publication.restored": "Publication {publicationId} was restored to distribution."
+  },
+  "etag": "058bc35f6c6c5bea4023bc2b4ac7b830ecc041a81a408b36e78a5372bb46e4a9"
+}

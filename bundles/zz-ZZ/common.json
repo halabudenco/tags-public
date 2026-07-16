@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "zz-ZZ",
+  "namespace": "common",
+  "messages": {
+    "common.all": "⟦Ṽšë ···⟧",
+    "common.cancel": "⟦Ôťḿëńá ···⟧",
+    "common.close": "⟦Źáķŕÿťь ···⟧",
+    "common.continue": "⟦Ṕŕôďôĺžïťь ···⟧",
+    "common.none": "⟦Ńëť ···⟧",
+    "common.open": "⟦Ôťķŕÿťь ···⟧",
+    "common.save": "⟦Šôĥŕáńïťь ···⟧",
+    "common.search": "⟦Ṕôïšķ ···⟧"
+  },
+  "etag": "d542d01ce75a5aa6291b878eec6f75d2edce9b20557c6e0d0d45f6b8747a5cc0"
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "pt-BR",
+  "namespace": "notification",
+  "messages": {
+    "notification.media_application.approved": "Sua solicitação de mídia “{organization}” foi aprovada. Um canal em rascunho foi criado — ative-o.",
+    "notification.media_application.changes_requested": "Foram solicitadas alterações na solicitação de mídia “{organization}”: {comment}",
+    "notification.media_application.rejected": "Sua solicitação de mídia “{organization}” foi rejeitada: {comment}",
+    "notification.publication.blocked_tags": "A publicação {publicationId} foi removida da distribuição porque não possui tags válidas.",
+    "notification.publication.restored": "A publicação {publicationId} voltou à distribuição."
+  },
+  "etag": "9a63f8172dc2af1fb695f15c537b929cd29559b9215aaa2a03b4a2665d7a6754"
+}

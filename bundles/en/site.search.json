@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "en",
+  "namespace": "site.search",
+  "messages": {
+    "site.search.placeholder": "Search publications, channels, names and tags…"
+  },
+  "etag": "d3558d48219393a64901e1a7e5d4eaa234fbdddd5e86415e86a0f9ea50d042b2"
+}

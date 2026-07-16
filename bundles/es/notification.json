@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "es",
+  "namespace": "notification",
+  "messages": {
+    "notification.media_application.approved": "Su solicitud de medio «{organization}» fue aprobada. Se creó un canal en borrador; actívelo.",
+    "notification.media_application.changes_requested": "Se solicitaron cambios para la solicitud de medio «{organization}»: {comment}",
+    "notification.media_application.rejected": "Su solicitud de medio «{organization}» fue rechazada: {comment}",
+    "notification.publication.blocked_tags": "La publicación {publicationId} se retiró de la distribución porque no tiene etiquetas válidas.",
+    "notification.publication.restored": "La publicación {publicationId} volvió a la distribución."
+  },
+  "etag": "4e1881f61229da9e7eb45f9ef7aaa84e93a54ddd52edda9c4a819725f6a1139c"
+}

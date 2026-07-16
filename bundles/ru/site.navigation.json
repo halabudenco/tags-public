@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "ru",
+  "namespace": "site.navigation",
+  "messages": {
+    "site.navigation.home": "Главная",
+    "site.navigation.search": "Поиск"
+  },
+  "etag": "257988c0acfb281d397d6cf8f209e265963eee68c5ff173e8dcd5351311d3d92"
+}

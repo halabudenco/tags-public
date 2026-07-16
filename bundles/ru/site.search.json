@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "ru",
+  "namespace": "site.search",
+  "messages": {
+    "site.search.placeholder": "Поиск публикаций, каналов, имён и тегов…"
+  },
+  "etag": "6c87de4088e56fefbe0d9148534eb3207d208cbf2f415a40fd5b7158657f503a"
+}

@@ -1,0 +1,5766 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceLocale": "ru",
+  "locales": {
+    "ru": {
+      "name": "Русский",
+      "nativeName": "Русский",
+      "dir": "ltr",
+      "enabled": true
+    },
+    "en": {
+      "name": "English",
+      "nativeName": "English",
+      "dir": "ltr",
+      "enabled": true
+    },
+    "es": {
+      "name": "Español",
+      "nativeName": "Español",
+      "dir": "ltr",
+      "enabled": true
+    },
+    "pt-BR": {
+      "name": "Português (Brasil)",
+      "nativeName": "Português (Brasil)",
+      "dir": "ltr",
+      "enabled": true
+    }
+  },
+  "entries": {
+    "legacy.950a39b6c293": {
+      "key": "legacy.950a39b6c293",
+      "source": "html",
+      "scope": "interface",
+      "context": "html:[document]",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.afe3c641c87a": {
+      "key": "legacy.afe3c641c87a",
+      "source": "TAGS — Admin Prototype 1.0.1",
+      "scope": "interface",
+      "context": "html:title",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.1f584cf46364": {
+      "key": "legacy.1f584cf46364",
+      "source": "TAGS",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.bb213ca5266a": {
+      "key": "legacy.bb213ca5266a",
+      "source": "Админ-панель",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.db79c324c1bc": {
+      "key": "legacy.db79c324c1bc",
+      "source": "Панель управления",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.39c63872060e": {
+      "key": "legacy.39c63872060e",
+      "source": "Обзор",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.edbe417e021a": {
+      "key": "legacy.edbe417e021a",
+      "source": "Контент",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.d7cfd3d2c094": {
+      "key": "legacy.d7cfd3d2c094",
+      "source": "Инкубатор",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.2d4d56b962de": {
+      "key": "legacy.2d4d56b962de",
+      "source": "Публикации",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.88a8ecd3ffee": {
+      "key": "legacy.88a8ecd3ffee",
+      "source": "Каналы",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0635075f8f73": {
+      "key": "legacy.0635075f8f73",
+      "source": "Истории событий",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5e52520af44e": {
+      "key": "legacy.5e52520af44e",
+      "source": "Теги",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.80ae616e0bcf": {
+      "key": "legacy.80ae616e0bcf",
+      "source": "Модерация",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.2d59c8bfcc5d": {
+      "key": "legacy.2d59c8bfcc5d",
+      "source": "Теги на проверке",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.395e00a24a65": {
+      "key": "legacy.395e00a24a65",
+      "source": "Каналы на проверке",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.19a91f50d916": {
+      "key": "legacy.19a91f50d916",
+      "source": "Жалобы",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0f95ffc9bb4a": {
+      "key": "legacy.0f95ffc9bb4a",
+      "source": "не в MVP",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0f0b8f55edcc": {
+      "key": "legacy.0f0b8f55edcc",
+      "source": "Пользователи",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.e2c7c7b2aaea": {
+      "key": "legacy.e2c7c7b2aaea",
+      "source": "KYC и верификация",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.c7bb01b32556": {
+      "key": "legacy.c7bb01b32556",
+      "source": "Роли и права",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.a5df92e212af": {
+      "key": "legacy.a5df92e212af",
+      "source": "Доверенные авторы",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.f8ff7b668e91": {
+      "key": "legacy.f8ff7b668e91",
+      "source": "Аналитика",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.ee38259e9145": {
+      "key": "legacy.ee38259e9145",
+      "source": "Обзор платформы",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.bc0842fc0317": {
+      "key": "legacy.bc0842fc0317",
+      "source": "Аудитория",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.30ba26d2e71b": {
+      "key": "legacy.30ba26d2e71b",
+      "source": "Активность",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.14d8c22fbb16": {
+      "key": "legacy.14d8c22fbb16",
+      "source": "Источники трафика",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.3ac98f278c8c": {
+      "key": "legacy.3ac98f278c8c",
+      "source": "Система",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.66bfb93e5f54": {
+      "key": "legacy.66bfb93e5f54",
+      "source": "Настройки платформы",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.98b0e178475c": {
+      "key": "legacy.98b0e178475c",
+      "source": "Языки и локализация",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.f346b35b9c21": {
+      "key": "legacy.f346b35b9c21",
+      "source": "Рекламные блоки",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.53081c6d9604": {
+      "key": "legacy.53081c6d9604",
+      "source": "Логи системы",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.a96710cfae4b": {
+      "key": "legacy.a96710cfae4b",
+      "source": "TAGS © 2026 · Prototype 1.0.1",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.780e09a3eaa5": {
+      "key": "legacy.780e09a3eaa5",
+      "source": "Сбросить демо-данные",
+      "scope": "interface",
+      "context": "html:button",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.f257071b2057": {
+      "key": "legacy.f257071b2057",
+      "source": "Добавить материал",
+      "scope": "interface",
+      "context": "html:button",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.016c9d571ea3": {
+      "key": "legacy.016c9d571ea3",
+      "source": "А",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.36d00fd77c55": {
+      "key": "legacy.36d00fd77c55",
+      "source": "Администратор",
+      "scope": "interface",
+      "context": "html:b",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.585ea6338691": {
+      "key": "legacy.585ea6338691",
+      "source": "Экспорт отчёта",
+      "scope": "interface",
+      "context": "html:button",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.a1bb00444d2b": {
+      "key": "legacy.a1bb00444d2b",
+      "source": "за неделю",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.8b818011c832": {
+      "key": "legacy.8b818011c832",
+      "source": "Публикации в ленте",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.9ef22ff4171b": {
+      "key": "legacy.9ef22ff4171b",
+      "source": "Просмотры",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.637be218c75e": {
+      "key": "legacy.637be218c75e",
+      "source": "12.4M",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.693af043f57e": {
+      "key": "legacy.693af043f57e",
+      "source": "Подписки на теги",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0b7f37d07c94": {
+      "key": "legacy.0b7f37d07c94",
+      "source": "2.1M",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.2176089bac89": {
+      "key": "legacy.2176089bac89",
+      "source": "Динамика активности",
+      "scope": "interface",
+      "context": "html:h3",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.a0046799db1d": {
+      "key": "legacy.a0046799db1d",
+      "source": "Неделя ▾",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.042e1a18f9d9": {
+      "key": "legacy.042e1a18f9d9",
+      "source": "Публикации по статусам",
+      "scope": "interface",
+      "context": "html:h3",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.e6ffe21fc28f": {
+      "key": "legacy.e6ffe21fc28f",
+      "source": "Материалы в Инкубаторе",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.88fb5c571ba6": {
+      "key": "legacy.88fb5c571ba6",
+      "source": "На доработке",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.c60ba9a279b0": {
+      "key": "legacy.c60ba9a279b0",
+      "source": "Опубликованы",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.10815931f9eb": {
+      "key": "legacy.10815931f9eb",
+      "source": "Отклонены",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6349aef3ff31": {
+      "key": "legacy.6349aef3ff31",
+      "source": "Черновики",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4464b5a6ac5e": {
+      "key": "legacy.4464b5a6ac5e",
+      "source": "Последние действия",
+      "scope": "interface",
+      "context": "html:h3",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5c3f478f2e26": {
+      "key": "legacy.5c3f478f2e26",
+      "source": "Смотреть все",
+      "scope": "interface",
+      "context": "html:a",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.e5ebc72c23a2": {
+      "key": "legacy.e5ebc72c23a2",
+      "source": "Новый материал добавлен в Инкубатор",
+      "scope": "demo_content",
+      "context": "html:b",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.164b94906ffa": {
+      "key": "legacy.164b94906ffa",
+      "source": "Carlos Fuentes · KYC подтверждён",
+      "scope": "demo_content",
+      "context": "html:span",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.fed76dfa1077": {
+      "key": "legacy.fed76dfa1077",
+      "source": "2 мин назад",
+      "scope": "demo_content",
+      "context": "html:span",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.749c43953c6f": {
+      "key": "legacy.749c43953c6f",
+      "source": "Тег отправлен на проверку",
+      "scope": "demo_content",
+      "context": "html:b",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.e04fe6e29d2c": {
+      "key": "legacy.e04fe6e29d2c",
+      "source": "#ИскусственныйИнтеллект",
+      "scope": "demo_content",
+      "context": "html:span",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.18d7c095aad7": {
+      "key": "legacy.18d7c095aad7",
+      "source": "5 мин назад",
+      "scope": "demo_content",
+      "context": "html:span",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.35ed070ceba8": {
+      "key": "legacy.35ed070ceba8",
+      "source": "Публикация прошла автопроверку и вышла в ленту",
+      "scope": "demo_content",
+      "context": "html:b",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.542c39317521": {
+      "key": "legacy.542c39317521",
+      "source": "Канал: News Global",
+      "scope": "demo_content",
+      "context": "html:span",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.9cd4b0c5e2d9": {
+      "key": "legacy.9cd4b0c5e2d9",
+      "source": "12 мин назад",
+      "scope": "demo_content",
+      "context": "html:span",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.6cc2dec995de": {
+      "key": "legacy.6cc2dec995de",
+      "source": "Новый пользователь прошёл KYC",
+      "scope": "demo_content",
+      "context": "html:b",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.8628b54bf150": {
+      "key": "legacy.8628b54bf150",
+      "source": "Пользователь ID: 987654",
+      "scope": "demo_content",
+      "context": "html:span",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.50b852978c9f": {
+      "key": "legacy.50b852978c9f",
+      "source": "18 мин назад",
+      "scope": "demo_content",
+      "context": "html:span",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.e6c57c4b20fc": {
+      "key": "legacy.e6c57c4b20fc",
+      "source": "Канал отправлен на проверку",
+      "scope": "demo_content",
+      "context": "html:b",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.d444d6081e64": {
+      "key": "legacy.d444d6081e64",
+      "source": "Канал: World Economics",
+      "scope": "demo_content",
+      "context": "html:span",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.ddc6bde206bd": {
+      "key": "legacy.ddc6bde206bd",
+      "source": "25 мин назад",
+      "scope": "demo_content",
+      "context": "html:span",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.4b16028d09d5": {
+      "key": "legacy.4b16028d09d5",
+      "source": "Публикации в работе",
+      "scope": "interface",
+      "context": "html:h3",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.fd08da7a630b": {
+      "key": "legacy.fd08da7a630b",
+      "source": "Все",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.67e16da29928": {
+      "key": "legacy.67e16da29928",
+      "source": "Фильтры",
+      "scope": "interface",
+      "context": "html:button",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.eb8ec7038ec2": {
+      "key": "legacy.eb8ec7038ec2",
+      "source": "Публикация",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.d01ba53dcdc5": {
+      "key": "legacy.d01ba53dcdc5",
+      "source": "Канал",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.f7f293b5c58c": {
+      "key": "legacy.f7f293b5c58c",
+      "source": "Статус",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.1a70e93896d4": {
+      "key": "legacy.1a70e93896d4",
+      "source": "Добавлена",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.9978ac34b293": {
+      "key": "legacy.9978ac34b293",
+      "source": "Действия",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.43648e9ddd83": {
+      "key": "legacy.43648e9ddd83",
+      "source": "Смотреть все публикации →",
+      "scope": "interface",
+      "context": "html:a",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.1e6ce4b982ed": {
+      "key": "legacy.1e6ce4b982ed",
+      "source": "Готовые и черновые публикации. Медиа MVP: фото / видео / аудио. Материал может выходить в нескольких каналах — в ленте дубли схлопываются в один пост.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.84d5bb8d5020": {
+      "key": "legacy.84d5bb8d5020",
+      "source": "Публикации создаются из материалов Инкубатора — откройте материал и нажмите «Взять в работу».",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.34366986a12d": {
+      "key": "legacy.34366986a12d",
+      "source": "Медиа: все",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.17b39be17d02": {
+      "key": "legacy.17b39be17d02",
+      "source": "фото",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.be5983f0a49d": {
+      "key": "legacy.be5983f0a49d",
+      "source": "видео",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.60e1990cfbe9": {
+      "key": "legacy.60e1990cfbe9",
+      "source": "аудио",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.34736d897126": {
+      "key": "legacy.34736d897126",
+      "source": "Статус: все",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.db4d819570e7": {
+      "key": "legacy.db4d819570e7",
+      "source": "черновик",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.47833d3b3fcc": {
+      "key": "legacy.47833d3b3fcc",
+      "source": "опубликовано",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.19114f713f60": {
+      "key": "legacy.19114f713f60",
+      "source": "Материал",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.198be2a9a816": {
+      "key": "legacy.198be2a9a816",
+      "source": "Медиа",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.90588f3ee3c9": {
+      "key": "legacy.90588f3ee3c9",
+      "source": "Автор",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.1e1b70b17c42": {
+      "key": "legacy.1e1b70b17c42",
+      "source": "Ничего не найдено",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.d574d4bd2474": {
+      "key": "legacy.d574d4bd2474",
+      "source": "СМИ и блогерские каналы — раздельные сущности. У одного пользователя может быть несколько каналов.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.fda1067c0b36": {
+      "key": "legacy.fda1067c0b36",
+      "source": "Создать канал",
+      "scope": "interface",
+      "context": "html:button",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4523b74ec786": {
+      "key": "legacy.4523b74ec786",
+      "source": "Тип: все",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.dc9167f4cff4": {
+      "key": "legacy.dc9167f4cff4",
+      "source": "СМИ",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6e1a8d32fdb8": {
+      "key": "legacy.6e1a8d32fdb8",
+      "source": "Блог",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0e7766b460fd": {
+      "key": "legacy.0e7766b460fd",
+      "source": "draft",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.84ce6866f3d9": {
+      "key": "legacy.84ce6866f3d9",
+      "source": "активен",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.944019ea5d01": {
+      "key": "legacy.944019ea5d01",
+      "source": "скрыт",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.74b1768b42d2": {
+      "key": "legacy.74b1768b42d2",
+      "source": "suspended",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.d25691ca401e": {
+      "key": "legacy.d25691ca401e",
+      "source": "Тип",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.926e3b436e29": {
+      "key": "legacy.926e3b436e29",
+      "source": "Владелец",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6dd0ab5c3bea": {
+      "key": "legacy.6dd0ab5c3bea",
+      "source": "Тематика",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.71f4b4df1c96": {
+      "key": "legacy.71f4b4df1c96",
+      "source": "Базовая роль «Читатель» у всех + флаги прав. KYC-статус приходит из id.express.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.3b9c7a5844ee": {
+      "key": "legacy.3b9c7a5844ee",
+      "source": "Пользователи появляются через id.express — TAGS не создаёт их вручную и не хранит персональные данные (только profile_id, статусы и системные роли).",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0d5c28e5c571": {
+      "key": "legacy.0d5c28e5c571",
+      "source": "KYC: все",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.9ba4d497368f": {
+      "key": "legacy.9ba4d497368f",
+      "source": "не пройден",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.e22586930a5b": {
+      "key": "legacy.e22586930a5b",
+      "source": "pending",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.ec734b651574": {
+      "key": "legacy.ec734b651574",
+      "source": "verified",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.2de6dff1bd08": {
+      "key": "legacy.2de6dff1bd08",
+      "source": "KYB verified",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5d6f0197bcdc": {
+      "key": "legacy.5d6f0197bcdc",
+      "source": "Права: все",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.eefc8cc36b19": {
+      "key": "legacy.eefc8cc36b19",
+      "source": "own_blog",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.77a8c0a9db8a": {
+      "key": "legacy.77a8c0a9db8a",
+      "source": "manage_media",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.7c493ab5b72e": {
+      "key": "legacy.7c493ab5b72e",
+      "source": "submit_incubator",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.78cd1257c37f": {
+      "key": "legacy.78cd1257c37f",
+      "source": "moderate",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.2a3eef2c4f32": {
+      "key": "legacy.2a3eef2c4f32",
+      "source": "is_admin",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.51aff1853949": {
+      "key": "legacy.51aff1853949",
+      "source": "Пользователь",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.bc4b19b6e994": {
+      "key": "legacy.bc4b19b6e994",
+      "source": "id.express subject",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.1630ad46c3b8": {
+      "key": "legacy.1630ad46c3b8",
+      "source": "KYC (id.express)",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5b19b10f7cfa": {
+      "key": "legacy.5b19b10f7cfa",
+      "source": "Права",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.1397df99e3a0": {
+      "key": "legacy.1397df99e3a0",
+      "source": "Лимит",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5488bf150cc9": {
+      "key": "legacy.5488bf150cc9",
+      "source": "Каналов",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.b2288cb67c5f": {
+      "key": "legacy.b2288cb67c5f",
+      "source": "Проверку выполняет внешняя компания — TAGS документов не видит и решений не принимает. Здесь только монитор: статусы и reference, приходящие через id.express. Кнопок «одобрить/отклонить» нет намеренно.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.a747d93b111e": {
+      "key": "legacy.a747d93b111e",
+      "source": "Webhook провайдера",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.2dbc2fd2358e": {
+      "key": "legacy.2dbc2fd2358e",
+      "source": "online",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.7f13d82dea4c": {
+      "key": "legacy.7f13d82dea4c",
+      "source": "последнее событие 2 мин назад",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.03315cf3ab48": {
+      "key": "legacy.03315cf3ab48",
+      "source": "В ожидании ответа",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.ac985b82b905": {
+      "key": "legacy.ac985b82b905",
+      "source": "кейсов у провайдера",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.e28b08112b78": {
+      "key": "legacy.e28b08112b78",
+      "source": "Подтверждено",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.7f25b7e9a05a": {
+      "key": "legacy.7f25b7e9a05a",
+      "source": "KYC + KYB суммарно",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.45f83cca3794": {
+      "key": "legacy.45f83cca3794",
+      "source": "Отказы age-policy",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.d4374646e27a": {
+      "key": "legacy.d4374646e27a",
+      "source": "блок adult_restricted",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.fc9f3551d691": {
+      "key": "legacy.fc9f3551d691",
+      "source": "Тип проверки",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.c79f9820f7f9": {
+      "key": "legacy.c79f9820f7f9",
+      "source": "Статус провайдера",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.db1c784524e1": {
+      "key": "legacy.db1c784524e1",
+      "source": "Reference",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.484f3ba9b5c3": {
+      "key": "legacy.484f3ba9b5c3",
+      "source": "Обновлено",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.7d74563e4576": {
+      "key": "legacy.7d74563e4576",
+      "source": "Примечание",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.a4c9f23ef9e7": {
+      "key": "legacy.a4c9f23ef9e7",
+      "source": "Статус в профиле пользователя — read-only зеркало этих данных. Изменить его вручную нельзя: источник истины — внешний провайдер через id.express.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.844ecaa34db8": {
+      "key": "legacy.844ecaa34db8",
+      "source": "Внутренняя зона исходных материалов. Материал = медиа + источник + текст + язык/гео/дата + категория. Теги, Breaking и назначенный модератор здесь не существуют — по спеке MVP.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4e4032b55223": {
+      "key": "legacy.4e4032b55223",
+      "source": "Инкубатор — лента поступлений. Добавить материал — кнопкой вверху (доступна везде). Свои материалы можно править прямо здесь, чужие — только просмотр и «Взять в работу».",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.61edc217cc88": {
+      "key": "legacy.61edc217cc88",
+      "source": "Мои",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.abae786ac531": {
+      "key": "legacy.abae786ac531",
+      "source": "Общий Инкубатор",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6009f6cb7cc6": {
+      "key": "legacy.6009f6cb7cc6",
+      "source": "Активные",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.ba3f7e437352": {
+      "key": "legacy.ba3f7e437352",
+      "source": "Скрытые",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.f8473db7c278": {
+      "key": "legacy.f8473db7c278",
+      "source": "Источник: все",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5aed17e11ae4": {
+      "key": "legacy.5aed17e11ae4",
+      "source": "снял сам",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.121539239d36": {
+      "key": "legacy.121539239d36",
+      "source": "от человека",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.836c848216a4": {
+      "key": "legacy.836c848216a4",
+      "source": "внешний",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.d02f8333eaba": {
+      "key": "legacy.d02f8333eaba",
+      "source": "неизвестный",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.8fd46ec9ad0e": {
+      "key": "legacy.8fd46ec9ad0e",
+      "source": "AI-generated",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.7ed6c58c3dd8": {
+      "key": "legacy.7ed6c58c3dd8",
+      "source": "Публикации: все",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.3d51050347ed": {
+      "key": "legacy.3d51050347ed",
+      "source": "есть",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.ced07fd14401": {
+      "key": "legacy.ced07fd14401",
+      "source": "нет",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.058f162d2926": {
+      "key": "legacy.058f162d2926",
+      "source": "Сбросить",
+      "scope": "interface",
+      "context": "html:button",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.9da41988e0d1": {
+      "key": "legacy.9da41988e0d1",
+      "source": "Очередь Инкубатора",
+      "scope": "interface",
+      "context": "html:h3",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6f6ffae48283": {
+      "key": "legacy.6f6ffae48283",
+      "source": "Новые поступления",
+      "scope": "interface",
+      "context": "html:h3",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.51fb95cd3d36": {
+      "key": "legacy.51fb95cd3d36",
+      "source": "Редакционная цепочка публикаций ОДНОГО канала (из разных материалов). Не смешивается с «+ещё по теме» (тот строится автоматически по material_id). Не показывается отдельным результатом поиска, не Breaking, тегов у Истории нет.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.c147aca5c0b3": {
+      "key": "legacy.c147aca5c0b3",
+      "source": "Создать Историю",
+      "scope": "interface",
+      "context": "html:button",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.2d136afc350d": {
+      "key": "legacy.2d136afc350d",
+      "source": "Каналы на проверке · СМИ-заявки",
+      "scope": "interface",
+      "context": "html:h1",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5ce08b089638": {
+      "key": "legacy.5ce08b089638",
+      "source": "TAGS хранит только редакционные данные и KYB-статус/reference — документы организации живут во внешнем защищённом контуре. Решение по заявке принимает админ, SLA в MVP нет.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.b53319aa3799": {
+      "key": "legacy.b53319aa3799",
+      "source": "заявок",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.48b493a19d1f": {
+      "key": "legacy.48b493a19d1f",
+      "source": "Организация",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.7bc2f626288f": {
+      "key": "legacy.7bc2f626288f",
+      "source": "Страна",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.2421ff55adc6": {
+      "key": "legacy.2421ff55adc6",
+      "source": "Заявитель",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.3e7b8a92297d": {
+      "key": "legacy.3e7b8a92297d",
+      "source": "KYB",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.365adc3ed6f8": {
+      "key": "legacy.365adc3ed6f8",
+      "source": "Статус заявки",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.829038c9ec94": {
+      "key": "legacy.829038c9ec94",
+      "source": "Комментарий",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.b6fc5f01f52a": {
+      "key": "legacy.b6fc5f01f52a",
+      "source": "Статусы заявки: draft → submitted → under_review → needs_changes / approved / rejected. При одобрении СМИ-канал создаётся в статусе draft (не активен публично) — активирует его админ.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4ee438ca7028": {
+      "key": "legacy.4ee438ca7028",
+      "source": "Все новые теги от всех авторов без исключений создаются в pending_review. Похожесть считается по триграммам (pg_trgm, порог ~0.4) — совпадения выше порога подсвечены как возможные дубли.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.81e54bd8de29": {
+      "key": "legacy.81e54bd8de29",
+      "source": "в очереди",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6e1a1d08e302": {
+      "key": "legacy.6e1a1d08e302",
+      "source": "Очередь пуста",
+      "scope": "interface",
+      "context": "html:h3",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.f0aabf765992": {
+      "key": "legacy.f0aabf765992",
+      "source": "Все запрошенные теги обработаны.",
+      "scope": "interface",
+      "context": "html:p",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.b738707dd930": {
+      "key": "legacy.b738707dd930",
+      "source": "Внутренний ручной статус поверх пользователя: none / trusted / revoked. Не роль, не публичный бейдж и не гарантия достоверности. Выдача — только вручную, с обязательной причиной, всё пишется в audit log.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.9c2386e61901": {
+      "key": "legacy.9c2386e61901",
+      "source": "KYC",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.d5f278c439a1": {
+      "key": "legacy.d5f278c439a1",
+      "source": "Статус доверия",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.dd73a2237bd7": {
+      "key": "legacy.dd73a2237bd7",
+      "source": "Выдан / снят",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4a9ea52cdacb": {
+      "key": "legacy.4a9ea52cdacb",
+      "source": "Причина",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4f7d3c7b3110": {
+      "key": "legacy.4f7d3c7b3110",
+      "source": "Правила MVP: статус выдаётся только после KYC; не отменяет обязательный источник, теги, Sensitive/adult и backend-проверки. Уровни (бронза/серебро/золото) и репутационные баллы — будущая фаза, не MVP.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4ddb1eeb702d": {
+      "key": "legacy.4ddb1eeb702d",
+      "source": "MVP: Google-реклама (AdSense). Здесь настраиваются слоты — где показывается блок и с каким ad-unit. Собственный рекламный кабинет — после MVP.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.e4dcfd56fea0": {
+      "key": "legacy.e4dcfd56fea0",
+      "source": "Добавить слот",
+      "scope": "interface",
+      "context": "html:button",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.df70ae187507": {
+      "key": "legacy.df70ae187507",
+      "source": "Слот",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.9ab768799f77": {
+      "key": "legacy.9ab768799f77",
+      "source": "Размещение",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.e6239c4fe036": {
+      "key": "legacy.e6239c4fe036",
+      "source": "Ad Unit (Google)",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.b9563c38abce": {
+      "key": "legacy.b9563c38abce",
+      "source": "Формат",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.db6544883743": {
+      "key": "legacy.db6544883743",
+      "source": "Слотов пока нет — добавь первый",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.179499a10b03": {
+      "key": "legacy.179499a10b03",
+      "source": "Значения ad-unit берутся из аккаунта Google AdSense. Панель управляет только тем, где и какой слот включён — сама реклама подгружается скриптом Google на сайте.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.32f042eb5ba6": {
+      "key": "legacy.32f042eb5ba6",
+      "source": "Одобренные теги — ядро навигации и подписок. Тег создаётся только вместе с публикацией; здесь — управление уже одобренными: переименование (slug сохраняется, редирект), синонимы, статистика. Новые теги ждут в «Теги на проверке».",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6245ac940c7b": {
+      "key": "legacy.6245ac940c7b",
+      "source": "По числу публикаций",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0e4f7ba7ed71": {
+      "key": "legacy.0e4f7ba7ed71",
+      "source": "По подписчикам",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.461d22517a03": {
+      "key": "legacy.461d22517a03",
+      "source": "По алфавиту",
+      "scope": "interface",
+      "context": "html:option",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.aea689a33618": {
+      "key": "legacy.aea689a33618",
+      "source": "Тег",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.b9c64a5499eb": {
+      "key": "legacy.b9c64a5499eb",
+      "source": "Публикаций",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.a831e2c5ad74": {
+      "key": "legacy.a831e2c5ad74",
+      "source": "Подписчиков",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.d5d0f59caa77": {
+      "key": "legacy.d5d0f59caa77",
+      "source": "Компоновочная модель MVP: базовая роль «Читатель» у всех + набор флагов. Полноценная RBAC-матрица (editor/channel_admin) — Phase 2. KYC-статус приходит из id.express и здесь не редактируется.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.27298dc47015": {
+      "key": "legacy.27298dc47015",
+      "source": "Пользователи и их флаги",
+      "scope": "interface",
+      "context": "html:h3",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.1fd92c46cb08": {
+      "key": "legacy.1fd92c46cb08",
+      "source": "can_create_channel",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.63b3c79a91ea": {
+      "key": "legacy.63b3c79a91ea",
+      "source": "can_manage_trusted",
+      "scope": "interface",
+      "context": "html:th",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.c1857b369d77": {
+      "key": "legacy.c1857b369d77",
+      "source": "Аналитика · Обзор платформы",
+      "scope": "interface",
+      "context": "html:h1",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4b80389072aa": {
+      "key": "legacy.4b80389072aa",
+      "source": "Метрики MVP — это цепочки поведения, не просто просмотры. Демо-данные.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4fafabeb40cb": {
+      "key": "legacy.4fafabeb40cb",
+      "source": "Система · Настройки платформы",
+      "scope": "interface",
+      "context": "html:h1",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.f5b3a448cff4": {
+      "key": "legacy.f5b3a448cff4",
+      "source": "Глобальные параметры MVP.",
+      "scope": "interface",
+      "context": "html:div",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.7f17c7c62a7f": {
+      "key": "legacy.7f17c7c62a7f",
+      "source": "Настройки",
+      "scope": "interface",
+      "context": "html:span",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.22af8f935859": {
+      "key": "legacy.22af8f935859",
+      "source": "Форма",
+      "scope": "interface",
+      "context": "html:h2",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0ec753be8df9": {
+      "key": "legacy.0ec753be8df9",
+      "source": "Отмена",
+      "scope": "interface",
+      "context": "html:button",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4864057d626a": {
+      "key": "legacy.4864057d626a",
+      "source": "Сохранить",
+      "scope": "interface",
+      "context": "html:button",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.846aff7071bb": {
+      "key": "legacy.846aff7071bb",
+      "source": "Подтверждение",
+      "scope": "interface",
+      "context": "html:h2",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.3f75368ab958": {
+      "key": "legacy.3f75368ab958",
+      "source": "Продолжить",
+      "scope": "interface",
+      "context": "html:button",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.1bd29404fa0a": {
+      "key": "legacy.1bd29404fa0a",
+      "source": "Не в MVP",
+      "scope": "interface",
+      "context": "attr:div[title]",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.dcf15f2f552d": {
+      "key": "legacy.dcf15f2f552d",
+      "source": "Поиск: публикации, материалы, каналы, теги, пользователи…",
+      "scope": "interface",
+      "context": "attr:input[placeholder]",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.b4200c3f08db": {
+      "key": "legacy.b4200c3f08db",
+      "source": "Добавить материал в Инкубатор — быстрое реагирование",
+      "scope": "interface",
+      "context": "attr:button[title]",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.33de18099467": {
+      "key": "legacy.33de18099467",
+      "source": "Помощь",
+      "scope": "interface",
+      "context": "attr:button[title]",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.ee3c35f31147": {
+      "key": "legacy.ee3c35f31147",
+      "source": "Уведомления",
+      "scope": "interface",
+      "context": "attr:button[title]",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.ae0e3aadbc85": {
+      "key": "legacy.ae0e3aadbc85",
+      "source": "Поиск по тексту публикации…",
+      "scope": "interface",
+      "context": "attr:input[placeholder]",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.1617625da254": {
+      "key": "legacy.1617625da254",
+      "source": "Поиск по названию…",
+      "scope": "interface",
+      "context": "attr:input[placeholder]",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.32af4c2d68ba": {
+      "key": "legacy.32af4c2d68ba",
+      "source": "Поиск: имя, логин, id.express subject…",
+      "scope": "interface",
+      "context": "attr:input[placeholder]",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.a7e4f9eb616a": {
+      "key": "legacy.a7e4f9eb616a",
+      "source": "Поиск по тексту материала…",
+      "scope": "interface",
+      "context": "attr:input[placeholder]",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.78bb6f24ed54": {
+      "key": "legacy.78bb6f24ed54",
+      "source": "Поиск по тегу…",
+      "scope": "interface",
+      "context": "attr:input[placeholder]",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4ae50d30739d": {
+      "key": "legacy.4ae50d30739d",
+      "source": "Закрыть",
+      "scope": "interface",
+      "context": "attr:button[aria-label]",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6b8af20fe233": {
+      "key": "legacy.6b8af20fe233",
+      "source": "Город, Страна",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.854abd066285": {
+      "key": "legacy.854abd066285",
+      "source": "Нет права выпуска в этот канал.",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.46add3055bae": {
+      "key": "legacy.46add3055bae",
+      "source": "Отказано в создании draft: нет права на канал",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.19c73ce587be": {
+      "key": "legacy.19c73ce587be",
+      "source": "Создан постоянный draft публикации из материала",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.96389d8d60c8": {
+      "key": "legacy.96389d8d60c8",
+      "source": "система (геотег)",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.c820139458fe": {
+      "key": "legacy.c820139458fe",
+      "source": "канал",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.c2792a44247f": {
+      "key": "legacy.c2792a44247f",
+      "source": "система",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.be25144b1060": {
+      "key": "legacy.be25144b1060",
+      "source": "Системный геотег «",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.df1f02e418c6": {
+      "key": "legacy.df1f02e418c6",
+      "source": "Новый тег «",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.e033f72571d8": {
+      "key": "legacy.e033f72571d8",
+      "source": "Стабильные редакционные материалы, источники всегда указаны",
+      "scope": "content_data",
+      "context": "js:string",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.82b1edc0b388": {
+      "key": "legacy.82b1edc0b388",
+      "source": "Материалы регулярно уходят в публикации без замечаний",
+      "scope": "content_data",
+      "context": "js:string",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.b215f400f027": {
+      "key": "legacy.b215f400f027",
+      "source": "Лента — верхний блок",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.42a1e6723cfa": {
+      "key": "legacy.42a1e6723cfa",
+      "source": "Лента — после 5-й публикации",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.ee9ab8e0fcda": {
+      "key": "legacy.ee9ab8e0fcda",
+      "source": "Страница публикации — под материалом",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.a8c9825a47f3": {
+      "key": "legacy.a8c9825a47f3",
+      "source": "Мой черновик: репортаж с открытия выставки, ещё дописываю описание.",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.af2c7cc6110c": {
+      "key": "legacy.af2c7cc6110c",
+      "source": "сегодня 09:15",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.edddaf7dc974": {
+      "key": "legacy.edddaf7dc974",
+      "source": "Материал создан",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.afc7acb2a9b7": {
+      "key": "legacy.afc7acb2a9b7",
+      "source": "Администратор · сегодня 09:15",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.5a38f60cda8d": {
+      "key": "legacy.5a38f60cda8d",
+      "source": "Мой материал: интервью с местным предпринимателем, аудио + фото. Готов к работе.",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.3d6ab5f7e696": {
+      "key": "legacy.3d6ab5f7e696",
+      "source": "вчера 17:40",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.4882a6a1a35d": {
+      "key": "legacy.4882a6a1a35d",
+      "source": "Администратор · вчера 17:40",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.82ac0f39d897": {
+      "key": "legacy.82ac0f39d897",
+      "source": "Добавлен в Инкубатор (active)",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5cb76e9ac6db": {
+      "key": "legacy.5cb76e9ac6db",
+      "source": "Администратор · вчера 17:55",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.e6a42851db9f": {
+      "key": "legacy.e6a42851db9f",
+      "source": "Съёмка очевидца, права переданы автором",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.8050909767f4": {
+      "key": "legacy.8050909767f4",
+      "source": "Столица, центр",
+      "scope": "content_data",
+      "context": "js:string",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.6905f6853d2f": {
+      "key": "legacy.6905f6853d2f",
+      "source": "Материал: сырые кадры концентрации в центре, вертикальное видео + 1 фото.",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.662592485dca": {
+      "key": "legacy.662592485dca",
+      "source": "Источник проверен",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.f681d48c4d8b": {
+      "key": "legacy.f681d48c4d8b",
+      "source": "Администратор · 08.06 14:58",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.31f9b36fb784": {
+      "key": "legacy.31f9b36fb784",
+      "source": "Переведён в active",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.987fcb7508d4": {
+      "key": "legacy.987fcb7508d4",
+      "source": "Администратор · 08.06 15:00",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.925dde0e084f": {
+      "key": "legacy.925dde0e084f",
+      "source": "Пресс-релиз Минздрава + собственные фото редакции · https://minsalud.gob/...",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.37af2e84fcab": {
+      "key": "legacy.37af2e84fcab",
+      "source": "Нац. уровень",
+      "scope": "content_data",
+      "context": "js:string",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.2b7635298bb8": {
+      "key": "legacy.2b7635298bb8",
+      "source": "Материал: релиз о пилотных ИИ-диагностиках + фото из клиник.",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.22a297f20e23": {
+      "key": "legacy.22a297f20e23",
+      "source": "Добавлено медиа: grafico_ia.png",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.9ad3d574b5c8": {
+      "key": "legacy.9ad3d574b5c8",
+      "source": "Публикация создана из материала",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6fc0e248cb24": {
+      "key": "legacy.6fc0e248cb24",
+      "source": "Материал: два фото стартовой площадки, источник не подтверждён.",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.0ab3fd0fc36e": {
+      "key": "legacy.0ab3fd0fc36e",
+      "source": "Тип источника: неизвестный — ожидает подтверждения",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.c0751e463a2b": {
+      "key": "legacy.c0751e463a2b",
+      "source": "система · 08.06 11:20",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.c98c09c11fa4": {
+      "key": "legacy.c98c09c11fa4",
+      "source": "Отчёт национальной метеослужбы, графики построены редакцией",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.1089c8142df8": {
+      "key": "legacy.1089c8142df8",
+      "source": "Регион",
+      "scope": "content_data",
+      "context": "js:string",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.2f45f4a624e9": {
+      "key": "legacy.2f45f4a624e9",
+      "source": "Материал: карта аномалий температуры за май.",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.f4444ae432f2": {
+      "key": "legacy.f4444ae432f2",
+      "source": "Собственный подкаст редакции",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.5874be0d8090": {
+      "key": "legacy.5874be0d8090",
+      "source": "Материал: выпуск подкаста об экономике.",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.c764b8f2720e": {
+      "key": "legacy.c764b8f2720e",
+      "source": "Администратор · 07.06 18:00",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.bf7b184113b6": {
+      "key": "legacy.bf7b184113b6",
+      "source": "Материал скрыт",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.8473d4853c16": {
+      "key": "legacy.8473d4853c16",
+      "source": "Администратор · 08.06 09:10",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.3b6c1163c283": {
+      "key": "legacy.3b6c1163c283",
+      "source": "организация Noticias Norte",
+      "scope": "content_data",
+      "context": "js:string",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.ba9491bc764e": {
+      "key": "legacy.ba9491bc764e",
+      "source": "ожидаем ответ провайдера",
+      "scope": "content_data",
+      "context": "js:string",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.fa4c7c02cb81": {
+      "key": "legacy.fa4c7c02cb81",
+      "source": "age-policy: доступ к adult_restricted запрещён",
+      "scope": "content_data",
+      "context": "js:string",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.e35ddfe3fd92": {
+      "key": "legacy.e35ddfe3fd92",
+      "source": "Уточните юридическое название организации",
+      "scope": "content_data",
+      "context": "js:string",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.b0a07680bb7b": {
+      "key": "legacy.b0a07680bb7b",
+      "source": "Протесты в столице: кадры очевидца. Vecinos del centro reportaron una concentración espontánea",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.a56043a37fb6": {
+      "key": "legacy.a56043a37fb6",
+      "source": "Столица",
+      "scope": "content_data",
+      "context": "js:string",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.04d82ac78a59": {
+      "key": "legacy.04d82ac78a59",
+      "source": "#Технологии, #Медицина",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.2961dd3477d8": {
+      "key": "legacy.2961dd3477d8",
+      "source": "Пресс-релиз Минздрава + собственные фото редакции",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.0a9ab74e9419": {
+      "key": "legacy.0a9ab74e9419",
+      "source": "Как ИИ меняет будущее медицины. La inteligencia artificial ya asiste a médicos en diagnósticos tempranos",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.9a675599b181": {
+      "key": "legacy.9a675599b181",
+      "source": "#Технологии, #Salud",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.df88647504f9": {
+      "key": "legacy.df88647504f9",
+      "source": "ИИ в медицине: что это значит для региона.",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.b27442739fc6": {
+      "key": "legacy.b27442739fc6",
+      "source": "#Космос, #Технологии",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.5c862dcad024": {
+      "key": "legacy.5c862dcad024",
+      "source": "Новый запуск SpaceX: что известно. SpaceX confirmó una nueva ventana de lanzamiento",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.df071ed4cc81": {
+      "key": "legacy.df071ed4cc81",
+      "source": "#Экология, #Климат",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.f7c82352c518": {
+      "key": "legacy.f7c82352c518",
+      "source": "Отчёт национальной метеослужбы",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.1b1e8b5fab80": {
+      "key": "legacy.1b1e8b5fab80",
+      "source": "Климат: рекордный май в регионе. Mayo registró temperaturas récord",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.7bf00500da1f": {
+      "key": "legacy.7bf00500da1f",
+      "source": "Подкаст: экономика недели. Resumen semanal en audio.",
+      "scope": "demo_content",
+      "context": "js:demo",
+      "translate": false,
+      "placeholders": []
+    },
+    "legacy.70ffe19a7ba3": {
+      "key": "legacy.70ffe19a7ba3",
+      "source": "Сделать обложкой",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.9f54f925f6bd": {
+      "key": "legacy.9f54f925f6bd",
+      "source": "Левее",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.79913937e913": {
+      "key": "legacy.79913937e913",
+      "source": "Правее",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.9c7449bfd16b": {
+      "key": "legacy.9c7449bfd16b",
+      "source": "Убрать",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5e8d641f1a57": {
+      "key": "legacy.5e8d641f1a57",
+      "source": "(без текста)",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.fe5001db82cc": {
+      "key": "legacy.fe5001db82cc",
+      "source": "внешний источник",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.39704f311a86": {
+      "key": "legacy.39704f311a86",
+      "source": "Черновик",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.fa88ad8c478e": {
+      "key": "legacy.fa88ad8c478e",
+      "source": "Опубликовано",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6bbdf8a92641": {
+      "key": "legacy.6bbdf8a92641",
+      "source": "Скрыто",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.d0c8c30b10ff": {
+      "key": "legacy.d0c8c30b10ff",
+      "source": "Снята: нет допустимых тегов",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.a8e4e042e31a": {
+      "key": "legacy.a8e4e042e31a",
+      "source": "ограничен",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4d07ef916821": {
+      "key": "legacy.4d07ef916821",
+      "source": "обычный",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.2e95e9db7e48": {
+      "key": "legacy.2e95e9db7e48",
+      "source": "снял/записал сам",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.f9c9130453b3": {
+      "key": "legacy.f9c9130453b3",
+      "source": "получил от другого человека",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.fa02ff1b86b9": {
+      "key": "legacy.fa02ff1b86b9",
+      "source": "неизвестный источник",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.c431f0638aa6": {
+      "key": "legacy.c431f0638aa6",
+      "source": "Свой блогер-канал",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.8e297fa1c294": {
+      "key": "legacy.8e297fa1c294",
+      "source": "создание и ведение блогерских каналов",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.1587a2347e1f": {
+      "key": "legacy.1587a2347e1f",
+      "source": "Управление СМИ-каналом",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5a7c6ba3c511": {
+      "key": "legacy.5a7c6ba3c511",
+      "source": "ведение медиа-выпуска от лица редакции",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.f083c3a954bd": {
+      "key": "legacy.f083c3a954bd",
+      "source": "Публикация в инкубатор",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.02df24730c0c": {
+      "key": "legacy.02df24730c0c",
+      "source": "отправка материалов в общий пул",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.629d23aba419": {
+      "key": "legacy.629d23aba419",
+      "source": "одобрение/отклонение публикаций перед лентой",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.e48cc18a90a8": {
+      "key": "legacy.e48cc18a90a8",
+      "source": "Управление доверенными авторами",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.b19730d8a4ee": {
+      "key": "legacy.b19730d8a4ee",
+      "source": "выдача и снятие статуса «Доверенный автор»",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.2023f2d01c96": {
+      "key": "legacy.2023f2d01c96",
+      "source": "полный доступ к панели",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.b2dbd958d969": {
+      "key": "legacy.b2dbd958d969",
+      "source": "Главный тег",
+      "scope": "runtime_message",
+      "context": "js:string",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.language_switcher": {
+      "key": "i18n.language_switcher",
+      "source": "Язык интерфейса",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.title": {
+      "key": "i18n.title",
+      "source": "Языки и переводы",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.subtitle": {
+      "key": "i18n.subtitle",
+      "source": "Все интерфейсные тексты, уведомления и системные сообщения управляются через ключи переводов.",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.current_language": {
+      "key": "i18n.current_language",
+      "source": "Текущий язык интерфейса",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.edit_language": {
+      "key": "i18n.edit_language",
+      "source": "Редактируемый язык",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.add_language": {
+      "key": "i18n.add_language",
+      "source": "Добавить язык",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.export": {
+      "key": "i18n.export",
+      "source": "Экспорт JSON",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.import": {
+      "key": "i18n.import",
+      "source": "Импорт JSON",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.scan": {
+      "key": "i18n.scan",
+      "source": "Проверить покрытие",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.reset": {
+      "key": "i18n.reset",
+      "source": "Сбросить пользовательские переводы",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.search_placeholder": {
+      "key": "i18n.search_placeholder",
+      "source": "Поиск по ключу или исходному тексту…",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.filter_all": {
+      "key": "i18n.filter_all",
+      "source": "Все записи",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.filter_missing": {
+      "key": "i18n.filter_missing",
+      "source": "Только без перевода",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.filter_draft": {
+      "key": "i18n.filter_draft",
+      "source": "Только черновики",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.key": {
+      "key": "i18n.key",
+      "source": "Ключ",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.source": {
+      "key": "i18n.source",
+      "source": "Исходный текст (ru)",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.translation": {
+      "key": "i18n.translation",
+      "source": "Перевод",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.save": {
+      "key": "i18n.save",
+      "source": "Сохранить перевод",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.status_published": {
+      "key": "i18n.status_published",
+      "source": "Опубликован",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.missing": {
+      "key": "i18n.missing",
+      "source": "Не заполнен",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.fallback": {
+      "key": "i18n.fallback",
+      "source": "Показывается fallback",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.coverage": {
+      "key": "i18n.coverage",
+      "source": "Покрытие переводов",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.registered": {
+      "key": "i18n.registered",
+      "source": "Зарегистрировано ключей",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.translated": {
+      "key": "i18n.translated",
+      "source": "Переведено",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.untranslated": {
+      "key": "i18n.untranslated",
+      "source": "Без перевода",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.discovered": {
+      "key": "i18n.discovered",
+      "source": "Обнаружено незарегистрированных текстов",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.page": {
+      "key": "i18n.page",
+      "source": "Страница",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.previous": {
+      "key": "i18n.previous",
+      "source": "Назад",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.next": {
+      "key": "i18n.next",
+      "source": "Далее",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.locale_code": {
+      "key": "i18n.locale_code",
+      "source": "Код языка",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.locale_name": {
+      "key": "i18n.locale_name",
+      "source": "Название языка",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.locale_added": {
+      "key": "i18n.locale_added",
+      "source": "Язык добавлен",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.translation_saved": {
+      "key": "i18n.translation_saved",
+      "source": "Перевод сохранён",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.import_done": {
+      "key": "i18n.import_done",
+      "source": "Переводы импортированы",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.invalid_file": {
+      "key": "i18n.invalid_file",
+      "source": "Файл переводов имеет неверный формат.",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.placeholder_error": {
+      "key": "i18n.placeholder_error",
+      "source": "Перевод должен содержать те же переменные: {placeholders}",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": [
+        "placeholders"
+      ]
+    },
+    "i18n.scope_interface": {
+      "key": "i18n.scope_interface",
+      "source": "Интерфейс",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.scope_error": {
+      "key": "i18n.scope_error",
+      "source": "Ошибки",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.scope_runtime": {
+      "key": "i18n.scope_runtime",
+      "source": "Системные сообщения",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.content_note": {
+      "key": "i18n.content_note",
+      "source": "Язык интерфейса не переводит тексты публикаций и материалов. Язык контента управляется отдельно.",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "common.open": {
+      "key": "common.open",
+      "source": "Открыть",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "common.search": {
+      "key": "common.search",
+      "source": "Поиск",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "common.none": {
+      "key": "common.none",
+      "source": "Нет",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "notification.media_application.approved": {
+      "key": "notification.media_application.approved",
+      "source": "Ваша заявка СМИ «{organization}» одобрена. Канал создан как черновик — активируйте его.",
+      "scope": "notification",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": [
+        "organization"
+      ]
+    },
+    "notification.media_application.changes_requested": {
+      "key": "notification.media_application.changes_requested",
+      "source": "По заявке СМИ «{organization}» запрошены изменения: {comment}",
+      "scope": "notification",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": [
+        "comment",
+        "organization"
+      ]
+    },
+    "notification.media_application.rejected": {
+      "key": "notification.media_application.rejected",
+      "source": "Ваша заявка СМИ «{organization}» отклонена: {comment}",
+      "scope": "notification",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": [
+        "comment",
+        "organization"
+      ]
+    },
+    "notification.publication.blocked_tags": {
+      "key": "notification.publication.blocked_tags",
+      "source": "Публикация {publicationId} снята с показа — нет допустимых тегов.",
+      "scope": "notification",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": [
+        "publicationId"
+      ]
+    },
+    "notification.publication.restored": {
+      "key": "notification.publication.restored",
+      "source": "Публикация {publicationId} восстановлена в показе.",
+      "scope": "notification",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": [
+        "publicationId"
+      ]
+    },
+    "error.auth_required": {
+      "key": "error.auth_required",
+      "source": "Требуется вход в систему.",
+      "scope": "error",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "error.permission_denied": {
+      "key": "error.permission_denied",
+      "source": "Недостаточно прав для выполнения действия.",
+      "scope": "error",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "error.version_conflict": {
+      "key": "error.version_conflict",
+      "source": "Сущность была изменена другим пользователем.",
+      "scope": "error",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "error.validation_failed": {
+      "key": "error.validation_failed",
+      "source": "Проверьте заполнение обязательных полей.",
+      "scope": "error",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0c74eb21ef1f": {
+      "key": "legacy.0c74eb21ef1f",
+      "source": "Новый материал",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5537fc8e69d7": {
+      "key": "legacy.5537fc8e69d7",
+      "source": "Русский",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.3b5143902e0c": {
+      "key": "legacy.3b5143902e0c",
+      "source": "Всего",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.901beb5fcd38": {
+      "key": "legacy.901beb5fcd38",
+      "source": "Редактировать",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.156f5c867e05": {
+      "key": "legacy.156f5c867e05",
+      "source": "Одобрить",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5047a0698663": {
+      "key": "legacy.5047a0698663",
+      "source": "Отклонить",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.3514fdc1270a": {
+      "key": "legacy.3514fdc1270a",
+      "source": "Открыть очередь",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.10729118a0e1": {
+      "key": "legacy.10729118a0e1",
+      "source": "Скрыть",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.9d809f884b63": {
+      "key": "legacy.9d809f884b63",
+      "source": "Изменить",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.92a86e447d99": {
+      "key": "legacy.92a86e447d99",
+      "source": "Ограничить",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.29f3b29df0d0": {
+      "key": "legacy.29f3b29df0d0",
+      "source": "Восстановить",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.db5521f4ed2b": {
+      "key": "legacy.db5521f4ed2b",
+      "source": "без лимита",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4845b0e24875": {
+      "key": "legacy.4845b0e24875",
+      "source": "Локальные права",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0d57053c516f": {
+      "key": "legacy.0d57053c516f",
+      "source": "Заблокировать",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.d4ab263ae425": {
+      "key": "legacy.d4ab263ae425",
+      "source": "Разблокировать",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.2d12946ab214": {
+      "key": "legacy.2d12946ab214",
+      "source": "доверенный",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.17af935cd0ea": {
+      "key": "legacy.17af935cd0ea",
+      "source": "доверие снято",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6de5f548eb70": {
+      "key": "legacy.6de5f548eb70",
+      "source": "KYC не подтверждён",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.2cc87dac3c7a": {
+      "key": "legacy.2cc87dac3c7a",
+      "source": "KYC подтверждён",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4fb34c296952": {
+      "key": "legacy.4fb34c296952",
+      "source": "пройден",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.51903ff40863": {
+      "key": "legacy.51903ff40863",
+      "source": "не начат",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.13ded02b4f3a": {
+      "key": "legacy.13ded02b4f3a",
+      "source": "Взять в работу",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.ef4567f9236a": {
+      "key": "legacy.ef4567f9236a",
+      "source": "Просмотр",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.7d2f474846eb": {
+      "key": "legacy.7d2f474846eb",
+      "source": "Все материалы",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.9d6ad4bef315": {
+      "key": "legacy.9d6ad4bef315",
+      "source": "Active · готовы к работе",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.da98e9027199": {
+      "key": "legacy.da98e9027199",
+      "source": "Без источника",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.b56765290b80": {
+      "key": "legacy.b56765290b80",
+      "source": "С публикациями",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.c30a6d412b6d": {
+      "key": "legacy.c30a6d412b6d",
+      "source": "+ добавить публикацию канала…",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.559a87f7cc13": {
+      "key": "legacy.559a87f7cc13",
+      "source": "Добавить",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.11476354098c": {
+      "key": "legacy.11476354098c",
+      "source": "Архивировать",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.9226b6cdb0a9": {
+      "key": "legacy.9226b6cdb0a9",
+      "source": "в процессе",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.74c344b80380": {
+      "key": "legacy.74c344b80380",
+      "source": "На проверке",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4102bc7b9936": {
+      "key": "legacy.4102bc7b9936",
+      "source": "Запросить изменения",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0bcd1cbd79a0": {
+      "key": "legacy.0bcd1cbd79a0",
+      "source": "Запрошены правки",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5642ccaa6c3d": {
+      "key": "legacy.5642ccaa6c3d",
+      "source": "Сделать синонимом",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.c8b2e9bd5541": {
+      "key": "legacy.c8b2e9bd5541",
+      "source": "Похожие утверждённые теги (pg_trgm)",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4dd6bd1559ce": {
+      "key": "legacy.4dd6bd1559ce",
+      "source": "возможный дубль",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.2996eeb3a2b3": {
+      "key": "legacy.2996eeb3a2b3",
+      "source": "нет статуса",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.7ab3b11fa53f": {
+      "key": "legacy.7ab3b11fa53f",
+      "source": "Выдать статус",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.3adf47b9e496": {
+      "key": "legacy.3adf47b9e496",
+      "source": "Снять статус",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.52cfa0bc156e": {
+      "key": "legacy.52cfa0bc156e",
+      "source": "нужен KYC",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.bbbf38509deb": {
+      "key": "legacy.bbbf38509deb",
+      "source": "включён",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0b48cc875658": {
+      "key": "legacy.0b48cc875658",
+      "source": "выключен",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.66be7e0c9aee": {
+      "key": "legacy.66be7e0c9aee",
+      "source": "Включить",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5ee528dcba78": {
+      "key": "legacy.5ee528dcba78",
+      "source": "Выключить",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.86ea33aef5e9": {
+      "key": "legacy.86ea33aef5e9",
+      "source": "Удалить",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.715e8f0c321e": {
+      "key": "legacy.715e8f0c321e",
+      "source": "Переименовать",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.3d57d95d88d3": {
+      "key": "legacy.3d57d95d88d3",
+      "source": "В синонимы",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6ee6a20083a0": {
+      "key": "legacy.6ee6a20083a0",
+      "source": "В очередь проверки",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.c7aaa9677820": {
+      "key": "legacy.c7aaa9677820",
+      "source": "Вернуть",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.f6b70397c646": {
+      "key": "legacy.f6b70397c646",
+      "source": "Участники и права",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0a7425de5077": {
+      "key": "legacy.0a7425de5077",
+      "source": "Новый канал",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6fab1f18c995": {
+      "key": "legacy.6fab1f18c995",
+      "source": "Новая публикация",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.8290a3dbc0c8": {
+      "key": "legacy.8290a3dbc0c8",
+      "source": "Источник",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.ed3f0e507a5b": {
+      "key": "legacy.ed3f0e507a5b",
+      "source": "Язык",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.ef84bf6ae52d": {
+      "key": "legacy.ef84bf6ae52d",
+      "source": "Дата события",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.9130fa9af61c": {
+      "key": "legacy.9130fa9af61c",
+      "source": "География",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.de5430cdf6a5": {
+      "key": "legacy.de5430cdf6a5",
+      "source": "Чувствительный контент",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5d092ca855f6": {
+      "key": "legacy.5d092ca855f6",
+      "source": "Предпросмотр",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.b3c43a26007d": {
+      "key": "legacy.b3c43a26007d",
+      "source": "Опубликовать",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.b3b16d3dcd6b": {
+      "key": "legacy.b3b16d3dcd6b",
+      "source": "Сохранить черновик",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.29f74d4302a6": {
+      "key": "legacy.29f74d4302a6",
+      "source": "Редактирование",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.6b9f4c713884": {
+      "key": "legacy.6b9f4c713884",
+      "source": "Выпуск",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5081a83f1c87": {
+      "key": "legacy.5081a83f1c87",
+      "source": "Истории",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4567e2095d78": {
+      "key": "legacy.4567e2095d78",
+      "source": "Профиль канала",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.81e4bb361c4a": {
+      "key": "legacy.81e4bb361c4a",
+      "source": "Состояние",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.fcb848e42690": {
+      "key": "legacy.fcb848e42690",
+      "source": "Участники",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.5c5a86cf4c3c": {
+      "key": "legacy.5c5a86cf4c3c",
+      "source": "Уведомлений нет.",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.465e9f5b4908": {
+      "key": "legacy.465e9f5b4908",
+      "source": "Отметить все прочитанными",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.c80d7e81724d": {
+      "key": "legacy.c80d7e81724d",
+      "source": "Время",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.4fe9c0675c39": {
+      "key": "legacy.4fe9c0675c39",
+      "source": "Действие",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.0c65a41dc03b": {
+      "key": "legacy.0c65a41dc03b",
+      "source": "Кто",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "legacy.1f85d2038b4e": {
+      "key": "legacy.1f85d2038b4e",
+      "source": "Объект",
+      "scope": "interface",
+      "context": "core-seed",
+      "translate": true,
+      "placeholders": []
+    },
+    "discovered.512a7fc5": {
+      "key": "discovered.512a7fc5",
+      "source": "#Технологии",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.0a0e3df9": {
+      "key": "discovered.0a0e3df9",
+      "source": "Новый запуск SpaceX: что известно.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.42716a06": {
+      "key": "discovered.42716a06",
+      "source": "#Космос",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d5778483": {
+      "key": "discovered.d5778483",
+      "source": "Запрошен: Tech World · 8 мин назад",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.ead055c3": {
+      "key": "discovered.ead055c3",
+      "source": "Запрошен: Crypto News · 15 мин назад",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.67d47e67": {
+      "key": "discovered.67d47e67",
+      "source": "Запрошен: @carlos.foto · 22 мин назад",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.7f517b87": {
+      "key": "discovered.7f517b87",
+      "source": "Запрошен: Health Life · 28 мин назад",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.bea9b06c": {
+      "key": "discovered.bea9b06c",
+      "source": "Запрошен: Eco Planet · 35 мин назад",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.15f7fe41": {
+      "key": "discovered.15f7fe41",
+      "source": "Протесты в столице: кадры очевидца.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.18bddbb5": {
+      "key": "discovered.18bddbb5",
+      "source": "ID: 542357 · mat_88140 · медиа: 2",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.dac9ec94": {
+      "key": "discovered.dac9ec94",
+      "source": "Как ИИ меняет будущее медицины.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d6ce8bac": {
+      "key": "discovered.d6ce8bac",
+      "source": "ID: 542356 · mat_88121 · медиа: 3",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.78989892": {
+      "key": "discovered.78989892",
+      "source": "#Медицина",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.3d1747c8": {
+      "key": "discovered.3d1747c8",
+      "source": "ID: 542354 · mat_88121 · медиа: 1",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.6dc2291c": {
+      "key": "discovered.6dc2291c",
+      "source": "ID: 542353 · mat_88134 · медиа: 2",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.ed17f679": {
+      "key": "discovered.ed17f679",
+      "source": "Климат: рекордный май в регионе.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.254ac9a0": {
+      "key": "discovered.254ac9a0",
+      "source": "ID: 542351 · mat_88098 · медиа: 1",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.6b824424": {
+      "key": "discovered.6b824424",
+      "source": "#Экология",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.62cbd84f": {
+      "key": "discovered.62cbd84f",
+      "source": "#Климат",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.e80486d7": {
+      "key": "discovered.e80486d7",
+      "source": "Подкаст: экономика недели.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.04d1581a": {
+      "key": "discovered.04d1581a",
+      "source": "ID: 542350 · mat_88101 · медиа: 1",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.4a7916a0": {
+      "key": "discovered.4a7916a0",
+      "source": "#Экономика",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.95747128": {
+      "key": "discovered.95747128",
+      "source": "#Политика",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.1e2bd1b6": {
+      "key": "discovered.1e2bd1b6",
+      "source": "БЛОГ",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.c5d10374": {
+      "key": "discovered.c5d10374",
+      "source": "#Фото",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.4efa1d68": {
+      "key": "discovered.4efa1d68",
+      "source": "внутренний статус",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.cac31751": {
+      "key": "discovered.cac31751",
+      "source": "20 публикаций до регистрации",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.40b2b0d9": {
+      "key": "discovered.40b2b0d9",
+      "source": "только Читатель",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.761cb586": {
+      "key": "discovered.761cb586",
+      "source": "KYB · организация",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.9e645404": {
+      "key": "discovered.9e645404",
+      "source": "Синхронизировать",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d091f04f": {
+      "key": "discovered.d091f04f",
+      "source": "Кейс у провайдера ↗",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.8e730fc9": {
+      "key": "discovered.8e730fc9",
+      "source": "KYC · физлицо",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.9085a77a": {
+      "key": "discovered.9085a77a",
+      "source": "ES · Medellín, Colombia · событие: 09.07.2026 · автор: Администратор",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.3d0239ba": {
+      "key": "discovered.3d0239ba",
+      "source": "вы",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.5ab30f68": {
+      "key": "discovered.5ab30f68",
+      "source": "· добавлен вчера 17:40",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.e5724249": {
+      "key": "discovered.e5724249",
+      "source": "Источник (снял/записал сам):",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.6b3b4f93": {
+      "key": "discovered.6b3b4f93",
+      "source": "Ваш материал — можно редактировать",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.89096e05": {
+      "key": "discovered.89096e05",
+      "source": "публикаций: 1",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.5af0e1e9": {
+      "key": "discovered.5af0e1e9",
+      "source": "ES · Столица, центр · событие: 08.06.2026 · автор: Carlos Fuentes · добавлен 06.08.2026, 14:50",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.1fc39587": {
+      "key": "discovered.1fc39587",
+      "source": "Источник (получил от другого человека):",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.8609694c": {
+      "key": "discovered.8609694c",
+      "source": "публикаций: 2",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.b01f96d3": {
+      "key": "discovered.b01f96d3",
+      "source": "ES · Нац. уровень · событие: 07.06.2026 · автор: Ricardo Cordero",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.56eda442": {
+      "key": "discovered.56eda442",
+      "source": "· добавлен 06.08.2026, 13:40",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.7007202a": {
+      "key": "discovered.7007202a",
+      "source": "Источник (внешний источник):",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.7fc7698c": {
+      "key": "discovered.7fc7698c",
+      "source": "ES · Регион · событие: 05.06.2026 · автор: Ricardo Cordero",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.48342020": {
+      "key": "discovered.48342020",
+      "source": "· добавлен 06.08.2026, 10:10",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.b0927150": {
+      "key": "discovered.b0927150",
+      "source": "Мой материал: интервью с местным предпринимателем, аудио + фото.…",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.a47caf7e": {
+      "key": "discovered.a47caf7e",
+      "source": "вчера 17:40 · ID: mat_88152",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.ad00030f": {
+      "key": "discovered.ad00030f",
+      "source": "Материал: сырые кадры концентрации в центре, вертикальное видео …",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.65b5127a": {
+      "key": "discovered.65b5127a",
+      "source": "Администратор · 15.07.2026, 19:52",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d6b815df": {
+      "key": "discovered.d6b815df",
+      "source": "распространяется",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.2b9f3f6c": {
+      "key": "discovered.2b9f3f6c",
+      "source": "Только публично видимые публикации этого канала. Одна публикация может входить в несколько Историй.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.c0107f05": {
+      "key": "discovered.c0107f05",
+      "source": "Можно готовить цепочку заранее (draft). Одна публикация может входить в несколько Историй.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.44c99cd9": {
+      "key": "discovered.44c99cd9",
+      "source": "KYB не пройден",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.9ad18f9b": {
+      "key": "discovered.9ad18f9b",
+      "source": "ждём заявителя",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d7206878": {
+      "key": "discovered.d7206878",
+      "source": "похож на существующий",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.c62e90dd": {
+      "key": "discovered.c62e90dd",
+      "source": "Запрошен:",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.e5c11adf": {
+      "key": "discovered.e5c11adf",
+      "source": "· 8 мин назад · автор: Ricardo Cordero (доверенный)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.2927967e": {
+      "key": "discovered.2927967e",
+      "source": "· 15 мин назад · автор: внешний автор",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.959a4ca5": {
+      "key": "discovered.959a4ca5",
+      "source": "· 22 мин назад · автор: Carlos Fuentes (KYC pending)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.2db63e42": {
+      "key": "discovered.2db63e42",
+      "source": "· 28 мин назад · автор: внешний автор",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.1d40400b": {
+      "key": "discovered.1d40400b",
+      "source": "· 35 мин назад · автор: Ricardo Cordero (доверенный)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.4f9f9070": {
+      "key": "discovered.4f9f9070",
+      "source": "Администратор · 12.05.2026",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d353bae9": {
+      "key": "discovered.d353bae9",
+      "source": "Администратор · 28.05.2026",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.129acb6e": {
+      "key": "discovered.129acb6e",
+      "source": "Статус выдаётся только после KYC",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d2a5c953": {
+      "key": "discovered.d2a5c953",
+      "source": "Лента · верх",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.12a375fb": {
+      "key": "discovered.12a375fb",
+      "source": "адаптивный",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.86350cdc": {
+      "key": "discovered.86350cdc",
+      "source": "Лента · между публикациями",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.db2fd2d2": {
+      "key": "discovered.db2fd2d2",
+      "source": "Публикация · под материалом",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.17a5772c": {
+      "key": "discovered.17a5772c",
+      "source": "прямоугольник 300×250",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.f59aec63": {
+      "key": "discovered.f59aec63",
+      "source": "реальные связи с публикациями",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.af8e1c0c": {
+      "key": "discovered.af8e1c0c",
+      "source": "#МразьГода",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.93104d50": {
+      "key": "discovered.93104d50",
+      "source": "оскорбление / оценочное определение",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.c69505b0": {
+      "key": "discovered.c69505b0",
+      "source": "заблокирован для повторного использования",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d2747d95": {
+      "key": "discovered.d2747d95",
+      "source": "манипуляция выдачей",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.4e9845f6": {
+      "key": "discovered.4e9845f6",
+      "source": "Читатель",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.156e136b": {
+      "key": "discovered.156e136b",
+      "source": "все",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.85c20cd8": {
+      "key": "discovered.85c20cd8",
+      "source": "Базовая роль у всех. Чтение ленты, подписки на теги и каналы (после входа).",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.82ca3887": {
+      "key": "discovered.82ca3887",
+      "source": "Автор канала",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.0e8e4cb0": {
+      "key": "discovered.0e8e4cb0",
+      "source": "2 польз.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.44af960e": {
+      "key": "discovered.44af960e",
+      "source": "Владелец канала: создаёт материалы и публикации своего канала.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.44397af9": {
+      "key": "discovered.44397af9",
+      "source": "Доверенный автор",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.e09409b2": {
+      "key": "discovered.e09409b2",
+      "source": "Ручной статус поверх пользователя. Не роль и не бейдж — внутренняя пометка.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.438d56bb": {
+      "key": "discovered.438d56bb",
+      "source": "1 польз.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.e6e1fffa": {
+      "key": "discovered.e6e1fffa",
+      "source": "Полный доступ: публикации, материалы, теги, каналы, заявки, audit log.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.3628adc1": {
+      "key": "discovered.3628adc1",
+      "source": "Публикаций всего",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.a89043f8": {
+      "key": "discovered.a89043f8",
+      "source": "▲ +18 за неделю",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.a20d4534": {
+      "key": "discovered.a20d4534",
+      "source": "Прочтений за 24ч",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.4cacb462": {
+      "key": "discovered.4cacb462",
+      "source": "▲ +12% к вчера",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.fb6bcfc3": {
+      "key": "discovered.fb6bcfc3",
+      "source": "Активных подписок",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.7430d605": {
+      "key": "discovered.7430d605",
+      "source": "▲ +2.1K за неделю",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.7752983b": {
+      "key": "discovered.7752983b",
+      "source": "Новых читателей",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.0298139b": {
+      "key": "discovered.0298139b",
+      "source": "▼ −4% к прошлой",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d191c0af": {
+      "key": "discovered.d191c0af",
+      "source": "Ключевая воронка: показ карточки → открытие публикации",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.38c0c040": {
+      "key": "discovered.38c0c040",
+      "source": "Показ карточки в ленте",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.1a112825": {
+      "key": "discovered.1a112825",
+      "source": "Открытие публикации",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.76e3cf53": {
+      "key": "discovered.76e3cf53",
+      "source": "Досмотр медиа",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.83cde1ec": {
+      "key": "discovered.83cde1ec",
+      "source": "Клик по тегу/каналу",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.18066403": {
+      "key": "discovered.18066403",
+      "source": "Основная метрика MVP — доля открытий из показов. Без скрытого алгоритма: лента хронологическая.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.15ff78de": {
+      "key": "discovered.15ff78de",
+      "source": "Аналитика · Аудитория",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.2c9c9534": {
+      "key": "discovered.2c9c9534",
+      "source": "Читателей за месяц",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d6dec413": {
+      "key": "discovered.d6dec413",
+      "source": "Зарегистрированных",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.f8a25f7d": {
+      "key": "discovered.f8a25f7d",
+      "source": "С KYC",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.5c1c8a20": {
+      "key": "discovered.5c1c8a20",
+      "source": "Ср. подписок на юзера",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.e1cc2c84": {
+      "key": "discovered.e1cc2c84",
+      "source": "География (LATAM-first)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.87cf84b1": {
+      "key": "discovered.87cf84b1",
+      "source": "США (испаноязычные)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.17d556ab": {
+      "key": "discovered.17d556ab",
+      "source": "Прочее",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.8035103d": {
+      "key": "discovered.8035103d",
+      "source": "Язык контента",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.15fa1a3a": {
+      "key": "discovered.15fa1a3a",
+      "source": "Аналитика · Активность",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.7fd2711f": {
+      "key": "discovered.7fd2711f",
+      "source": "Публикаций за 7 дней",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.a7cfcf6b": {
+      "key": "discovered.a7cfcf6b",
+      "source": "Прочтений за 7 дней",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.13dd2273": {
+      "key": "discovered.13dd2273",
+      "source": "Новых подписок",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.19792de1": {
+      "key": "discovered.19792de1",
+      "source": "Ср. открытий/публ.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.b90768d8": {
+      "key": "discovered.b90768d8",
+      "source": "Динамика прочтений (14 дней)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.a304f8af": {
+      "key": "discovered.a304f8af",
+      "source": "Топ публикаций недели",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.3dd920a9": {
+      "key": "discovered.3dd920a9",
+      "source": "Открытий",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.96ec2337": {
+      "key": "discovered.96ec2337",
+      "source": "Аналитика · Источники трафика",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.259b2326": {
+      "key": "discovered.259b2326",
+      "source": "Facebook (органика)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.44bd7783": {
+      "key": "discovered.44bd7783",
+      "source": "основной канал",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.08e8302e": {
+      "key": "discovered.08e8302e",
+      "source": "Прямые заходы",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.ec5cde77": {
+      "key": "discovered.ec5cde77",
+      "source": "Facebook (страница 1.7M)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.7f93934b": {
+      "key": "discovered.7f93934b",
+      "source": "Поисковые системы",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.41084211": {
+      "key": "discovered.41084211",
+      "source": "Реферальные ссылки",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.054bf6ae": {
+      "key": "discovered.054bf6ae",
+      "source": "⚠ Зависимость от Facebook как неконтролируемого канала дистрибуции — ключевой риск экосистемы (из стратегического анализа).",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.4a37d8fc": {
+      "key": "discovered.4a37d8fc",
+      "source": "Доступ и регистрация",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.10cf9191": {
+      "key": "discovered.10cf9191",
+      "source": "Вход через id.express",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d973fac3": {
+      "key": "discovered.d973fac3",
+      "source": "Единственный способ входа (KYC/KYB — внешний контур)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.2a5f8d21": {
+      "key": "discovered.2a5f8d21",
+      "source": "Открытая регистрация каналов",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.1634c2d6": {
+      "key": "discovered.1634c2d6",
+      "source": "Скрыто в MVP — flow за permission can_create_channel (404 без права)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.86aa4785": {
+      "key": "discovered.86aa4785",
+      "source": "Публичная кнопка «Прислать материал»",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.5cdd79e9": {
+      "key": "discovered.5cdd79e9",
+      "source": "Инкубатор — контролируемый вход, кнопки нет",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.ac51be4e": {
+      "key": "discovered.ac51be4e",
+      "source": "Лента и лимиты",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.6efb88b6": {
+      "key": "discovered.6efb88b6",
+      "source": "Лимит до обязательной регистрации",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.c35f3a54": {
+      "key": "discovered.c35f3a54",
+      "source": "прочитанных публикаций",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.92e7beec": {
+      "key": "discovered.92e7beec",
+      "source": "Хронологическая лента",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.04b349fc": {
+      "key": "discovered.04b349fc",
+      "source": "Без скрытого рекомендательного алгоритма — по дате",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.9a7216be": {
+      "key": "discovered.9a7216be",
+      "source": "Агрегация дублей по материалу",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.732f7a83": {
+      "key": "discovered.732f7a83",
+      "source": "Публикации из одного материала схлопываются в ленте",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.c234944e": {
+      "key": "discovered.c234944e",
+      "source": "Breaking в общей ленте",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.00603d4d": {
+      "key": "discovered.00603d4d",
+      "source": "минут",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.e12a80d7": {
+      "key": "discovered.e12a80d7",
+      "source": "Breaking в блоке канала",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.9d6f64b5": {
+      "key": "discovered.9d6f64b5",
+      "source": "часов",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.0930e2b4": {
+      "key": "discovered.0930e2b4",
+      "source": "Предпубликационная модерация",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.5320be28": {
+      "key": "discovered.5320be28",
+      "source": "Нет — только автоматическая backend-валидация + пост-контроль админа",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.795a62fc": {
+      "key": "discovered.795a62fc",
+      "source": "Все новые теги → pending_review",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.5dc1f434": {
+      "key": "discovered.5dc1f434",
+      "source": "Без исключений, включая доверенных авторов и СМИ",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.4b4438f3": {
+      "key": "discovered.4b4438f3",
+      "source": "Полностью исключены из MVP",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.dede6678": {
+      "key": "discovered.dede6678",
+      "source": "Система · Языки и локализация",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.33eb80e0": {
+      "key": "discovered.33eb80e0",
+      "source": "＋ Добавить язык",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.da781c72": {
+      "key": "discovered.da781c72",
+      "source": "Страница 1 / 8 · 578",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d45d13bb": {
+      "key": "discovered.d45d13bb",
+      "source": "Система · Логи системы",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.23b59bad": {
+      "key": "discovered.23b59bad",
+      "source": "Новый тег «#Медицина» → pending_review",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.f04950ac": {
+      "key": "discovered.f04950ac",
+      "source": "→ после: {\"status\":\"pending_review\",\"pubId\":542356}",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.e0a8fca8": {
+      "key": "discovered.e0a8fca8",
+      "source": "Структурированный audit log (AUDIT): actor, canonical action/commandId, API mapping, entity, before/after, reason, время. Фиксирует смену владельца, состояние каналов, операции с Историями, решения по заявкам СМИ. В реальной модели — ISO timestamp вместо «сейчас».",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.2af2f845": {
+      "key": "discovered.2af2f845",
+      "source": "Материал создаёте вы — автор проставляется автоматически. Канал выбирается позже, в редакторе публикации. Теги и Breaking у материала запрещены.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.f260140e": {
+      "key": "discovered.f260140e",
+      "source": "Медиа материала",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.8ca6a554": {
+      "key": "discovered.8ca6a554",
+      "source": "(перетаскивайте плитки; первая — обложка)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.35a1bff9": {
+      "key": "discovered.35a1bff9",
+      "source": "Пока нет медиа. Нажмите «+ Добавить файл» — первый файл станет обложкой (главным медиа).",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.b74c75e2": {
+      "key": "discovered.b74c75e2",
+      "source": "Загрузить медиа",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.530208f2": {
+      "key": "discovered.530208f2",
+      "source": "фото, видео и аудио разом",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.ad63d425": {
+      "key": "discovered.ad63d425",
+      "source": "Фото ≤20MB · видео ≤500MB/10мин · аудио ≤100MB/60мин · до 20 файлов. Файлы — в MinIO, в БД только media_asset_id и метаданные.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.8de0f7df": {
+      "key": "discovered.8de0f7df",
+      "source": "Тип источника",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.175945e7": {
+      "key": "discovered.175945e7",
+      "source": "Категория контента",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.3393d2b3": {
+      "key": "discovered.3393d2b3",
+      "source": "Ссылка на первоисточник или описание, от кого получен материал",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.000919d5": {
+      "key": "discovered.000919d5",
+      "source": "Для внешнего источника нужна ссылка. Добавьте ссылку на первоисточник.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.416c6613": {
+      "key": "discovered.416c6613",
+      "source": "Для внешнего источника ссылка обязательна. Указание источника ≠ право на копирование.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.3669fd0d": {
+      "key": "discovered.3669fd0d",
+      "source": "Текст материала",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.e29af921": {
+      "key": "discovered.e29af921",
+      "source": "Для статуса active текст материала обязателен",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.a4f7bc09": {
+      "key": "discovered.a4f7bc09",
+      "source": "Внутреннее описание, не текст публичной публикации.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.e2566741": {
+      "key": "discovered.e2566741",
+      "source": "Язык материала может не совпадать с языком публикации.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.835653c3": {
+      "key": "discovered.835653c3",
+      "source": "Дата события обязательна",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.6e4eaac3": {
+      "key": "discovered.6e4eaac3",
+      "source": "Дата события важнее даты загрузки.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.ba754405": {
+      "key": "discovered.ba754405",
+      "source": "География события",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.17a6bdb6": {
+      "key": "discovered.17a6bdb6",
+      "source": "Начните вводить: «Bo» → Bogotá, Colombia",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.187986e8": {
+      "key": "discovered.187986e8",
+      "source": "Впишите город — система подставит «Город, Страна». В проде гео определяется автоматически из EXIF-координат фото.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.dd3eae08": {
+      "key": "discovered.dd3eae08",
+      "source": "Статус материала",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.90c86f57": {
+      "key": "discovered.90c86f57",
+      "source": "Добавить в Инкубатор",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.430cc3fa": {
+      "key": "discovered.430cc3fa",
+      "source": "Черновик: можно дозаполнять, в работу пока недоступен. Скрытие — отдельной кнопкой «Скрыть» (вне формы).",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.ad0765eb": {
+      "key": "discovered.ad0765eb",
+      "source": "Создать материал",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.37816e0b": {
+      "key": "discovered.37816e0b",
+      "source": "Сохранить материал в Инкубатор (active) и сразу открыть редактор публикации — без переброса",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.536515d6": {
+      "key": "discovered.536515d6",
+      "source": "✓→ Добавить в Инкубатор и продолжить выпуск",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.515522d9": {
+      "key": "discovered.515522d9",
+      "source": "Публикация · Протесты в столице: кадры очевидца.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.029a9282": {
+      "key": "discovered.029a9282",
+      "source": "Публикация создаётся из материала (связь по material_id сохраняется). Медиа материала подтягиваются автоматически; можно догрузить свои файлы (обложка, обработанное видео). Источник наследуется snapshot-ом.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.80e9980f": {
+      "key": "discovered.80e9980f",
+      "source": "Материал (Инкубатор)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.be212ecf": {
+      "key": "discovered.be212ecf",
+      "source": "mat_88155 · ик: репортаж с открытия выставки, ещё дописываю …",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.ab3ae956": {
+      "key": "discovered.ab3ae956",
+      "source": "mat_88152 · ал: интервью с местным предпринимателем, аудио +…",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.3d4ccadb": {
+      "key": "discovered.3d4ccadb",
+      "source": "mat_88140 · сырые кадры концентрации в центре, вертикальное …",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.fda93c6a": {
+      "key": "discovered.fda93c6a",
+      "source": "mat_88121 · релиз о пилотных ИИ-диагностиках + фото из клини…",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.f183b507": {
+      "key": "discovered.f183b507",
+      "source": "mat_88134 · два фото стартовой площадки, источник не подтвер…",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.7eac7aa0": {
+      "key": "discovered.7eac7aa0",
+      "source": "mat_88098 · карта аномалий температуры за май.…",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d1f62515": {
+      "key": "discovered.d1f62515",
+      "source": "mat_88101 · выпуск подкаста об экономике.…",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.acc3ac60": {
+      "key": "discovered.acc3ac60",
+      "source": "материал закреплён за публикацией",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.7fde52a6": {
+      "key": "discovered.7fde52a6",
+      "source": "material_id неизменяем после создания публикации (спека «+ещё по теме», п.18). Из одного материала можно сделать отдельные публикации для разных каналов.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.c7b5a2b5": {
+      "key": "discovered.c7b5a2b5",
+      "source": "Текст публикации",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.bdf31b74": {
+      "key": "discovered.bdf31b74",
+      "source": "(первая фраза станет превью-строкой в ленте)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.5ba6e6db": {
+      "key": "discovered.5ba6e6db",
+      "source": "Публикация без текста невозможна",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d37f651c": {
+      "key": "discovered.d37f651c",
+      "source": "Медиа публикации",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.0ff6b580": {
+      "key": "discovered.0ff6b580",
+      "source": "(медиа материала + свои загруженные; перетащите — первая плитка станет обложкой)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d3cbf573": {
+      "key": "discovered.d3cbf573",
+      "source": "ОБЛОЖКА",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.c7d125b9": {
+      "key": "discovered.c7d125b9",
+      "source": "На обложку",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.ab8206f9": {
+      "key": "discovered.ab8206f9",
+      "source": "Загрузить свои медиа",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.2019c10f": {
+      "key": "discovered.2019c10f",
+      "source": "фото, видео и аудио разом — обработанная обложка, видео с блюром и т.д.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.fb2beed9": {
+      "key": "discovered.fb2beed9",
+      "source": "↺ Вернуть все медиа материала",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.b62abe1e": {
+      "key": "discovered.b62abe1e",
+      "source": "Медиа материала подтянуты автоматически. Свои файлы (обложка, обработанное видео) можно догрузить пакетно — они помечаются значком. Обложка = первая плитка, уходит на карточку в ленте.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.df57cc38": {
+      "key": "discovered.df57cc38",
+      "source": "Источник (snapshot из материала)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.3b23b132": {
+      "key": "discovered.3b23b132",
+      "source": "Публикация без источника невозможна",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.4ad453b8": {
+      "key": "discovered.4ad453b8",
+      "source": "Публичный показ зависит от типа: своя съёмка и «от человека» — скрыты; внешний — показывается; неизвестный — «не подтверждён»; ИИ — отметка о генерации. Изменение — в audit log.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.dac34ad1": {
+      "key": "discovered.dac34ad1",
+      "source": "Впишите город — система подставит «Город, Страна». Гео наследуется из материала, можно уточнить.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.19139553": {
+      "key": "discovered.19139553",
+      "source": "Канал публикации",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.69457234": {
+      "key": "discovered.69457234",
+      "source": "СМИ · канал закреплён за публикацией",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.49a906ff": {
+      "key": "discovered.49a906ff",
+      "source": "Канал закреплён за публикацией при создании (пара материал+канал уникальна) и не меняется. Для другого канала создайте отдельную публикацию из материала.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.a149d218": {
+      "key": "discovered.a149d218",
+      "source": "(тематические: 1–11, первый — главный)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.02255054": {
+      "key": "discovered.02255054",
+      "source": "Геотег не определён (в географии не распознана страна).",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.1fa0fbf0": {
+      "key": "discovered.1fa0fbf0",
+      "source": "Начните вводить тематический тег…",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.152c67d2": {
+      "key": "discovered.152c67d2",
+      "source": "Добавьте хотя бы один тематический тег (1–11); первый — главный",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.2751a00b": {
+      "key": "discovered.2751a00b",
+      "source": "Звёздочка (главный) и порядок относятся только к тематическим тегам. Геотег добавляется системой отдельно. Новый тематический тег уйдёт в pending_review. Можно вставить сразу список (через запятую, ; или с новой строки) — откроется панель проверки.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.1f25c9f0": {
+      "key": "discovered.1f25c9f0",
+      "source": "Чувствительность",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.cd39a802": {
+      "key": "discovered.cd39a802",
+      "source": "adult_restricted → age-policy check через id.express; hard/adult — без реального медиа в social preview.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.7413f268": {
+      "key": "discovered.7413f268",
+      "source": "Пометить как Breaking",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.60f13952": {
+      "key": "discovered.60f13952",
+      "source": "30 мин маркер в ленте · 24 ч в верхнем блоке канала · без алгоритмического буста",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.2fc57e09": {
+      "key": "discovered.2fc57e09",
+      "source": "Статус меняется командами внизу: «Сохранить черновик» / «Опубликовать» / «Скрыть» / «Восстановить». При редактировании опубликованного создаётся новая версия, дата публикации не подменяется.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.65a737b8": {
+      "key": "discovered.65a737b8",
+      "source": "Сохранить изменения",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.5023cc22": {
+      "key": "discovered.5023cc22",
+      "source": "Канал · Tech World",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.acabe057": {
+      "key": "discovered.acabe057",
+      "source": "СМИ и блогерские каналы —",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.23f8fa72": {
+      "key": "discovered.23f8fa72",
+      "source": "раздельные сущности",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.7a87350c": {
+      "key": "discovered.7a87350c",
+      "source": ". Тип после создания не меняется.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.2a1d0de3": {
+      "key": "discovered.2a1d0de3",
+      "source": "Название канала",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.17735cae": {
+      "key": "discovered.17735cae",
+      "source": "Укажи название",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.bc02fb0d": {
+      "key": "discovered.bc02fb0d",
+      "source": "СМИ (медиа-выпуск)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.b5f80ec2": {
+      "key": "discovered.b5f80ec2",
+      "source": "Блогер-канал",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.f6ee179f": {
+      "key": "discovered.f6ee179f",
+      "source": "Тип зафиксирован при создании.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.dc7052b7": {
+      "key": "discovered.dc7052b7",
+      "source": "Сменить владельца",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.43bd1ca7": {
+      "key": "discovered.43bd1ca7",
+      "source": "Владелец меняется отдельной транзакционной командой — она синхронизирует channelMembers (прежний теряет право выпуска, новый получает).",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.8fb49294": {
+      "key": "discovered.8fb49294",
+      "source": "Тематика (главный тег)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.7981e9c2": {
+      "key": "discovered.7981e9c2",
+      "source": "Статус меняется отдельными командами (Скрыть / Восстановить) в списке каналов — через них фиксируется _prevStatus и пишется audit log.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d665eed1": {
+      "key": "discovered.d665eed1",
+      "source": "У владельца не пройден KYC/KYB — публикации канала ограничены до подтверждения в id.express.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.5f1729f0": {
+      "key": "discovered.5f1729f0",
+      "source": "Локальные права · Администратор",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.ae7b7f26": {
+      "key": "discovered.ae7b7f26",
+      "source": "Identity управляется только id.express.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.4f12eabe": {
+      "key": "discovered.4f12eabe",
+      "source": "TAGS не создаёт пользователя, не хранит email и не редактирует имя/логин/KYC. Здесь меняются только локальные продуктовые права.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.e69488b6": {
+      "key": "discovered.e69488b6",
+      "source": "Профиль id.express",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.8894b478": {
+      "key": "discovered.8894b478",
+      "source": "Read-only внешний subject.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.e6f8634f": {
+      "key": "discovered.e6f8634f",
+      "source": "Отображение из id.express",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.669a0810": {
+      "key": "discovered.669a0810",
+      "source": "KYC-статус",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.29764c1a": {
+      "key": "discovered.29764c1a",
+      "source": "Источник истины — id.express / внешний KYC-провайдер.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.6c5e971d": {
+      "key": "discovered.6c5e971d",
+      "source": "Локальные флаги TAGS",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.653eecbd": {
+      "key": "discovered.653eecbd",
+      "source": "Участники и права · Tech World",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.7d4e7e20": {
+      "key": "discovered.7d4e7e20",
+      "source": "Участники канала и их операционные права. Все изменения фиксируются в audit log. Владельца нельзя отозвать здесь — только через смену владельца.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.37bdefa5": {
+      "key": "discovered.37bdefa5",
+      "source": "владелец",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.bcf62352": {
+      "key": "discovered.bcf62352",
+      "source": "управление — через смену владельца",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.c76e1d74": {
+      "key": "discovered.c76e1d74",
+      "source": "создавать и править публикации канала",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.8ceb7046": {
+      "key": "discovered.8ceb7046",
+      "source": "публиковать в ленту (нужен активный канал и KYC)",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.ffc4172a": {
+      "key": "discovered.ffc4172a",
+      "source": "управлять опубликованными Историями событий",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.0ae786a0": {
+      "key": "discovered.0ae786a0",
+      "source": "менять название и тему",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.6983f531": {
+      "key": "discovered.6983f531",
+      "source": "активировать/скрывать/восстанавливать канал",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.ef6ffddb": {
+      "key": "discovered.ef6ffddb",
+      "source": "добавлять и настраивать других участников",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.c049f5e4": {
+      "key": "discovered.c049f5e4",
+      "source": "Добавить участника",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.f6adbbff": {
+      "key": "discovered.f6adbbff",
+      "source": "(только KYC-verified)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.5167379f": {
+      "key": "discovered.5167379f",
+      "source": "Администратор · admin",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.fba58447": {
+      "key": "discovered.fba58447",
+      "source": "Добавить как editor",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.e1c89ecd": {
+      "key": "discovered.e1c89ecd",
+      "source": "Новый участник получает роль editor с правом «Редактирование». Остальные права выдаются переключателями. Владельца назначают отдельной сменой владельца.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.30430cf7": {
+      "key": "discovered.30430cf7",
+      "source": "История · Elecciones 2026: la historia completa",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.724508ab": {
+      "key": "discovered.724508ab",
+      "source": "История принадлежит одному каналу; публикации добавляются после создания. Тегов, Breaking и попадания в поиск отдельным результатом у Истории нет.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.25ad3497": {
+      "key": "discovered.25ad3497",
+      "source": "канал закреплён за Историей",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.bd3b64c4": {
+      "key": "discovered.bd3b64c4",
+      "source": "Название Истории",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.0f9e661e": {
+      "key": "discovered.0f9e661e",
+      "source": "Например: Elecciones 2026",
+      "scope": "runtime",
+      "context": "dom-attribute",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.d2610761": {
+      "key": "discovered.d2610761",
+      "source": "Название обязательно",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.81c3a6a6": {
+      "key": "discovered.81c3a6a6",
+      "source": "Это название цепочки событий, не заголовок публикации.",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "discovered.8ec69a28": {
+      "key": "discovered.8ec69a28",
+      "source": "Описание (необязательно)",
+      "scope": "runtime",
+      "context": "dom-text",
+      "translate": false,
+      "placeholders": []
+    },
+    "site.navigation.home": {
+      "key": "site.navigation.home",
+      "source": "Главная",
+      "scope": "public",
+      "namespace": "site.navigation",
+      "context": "public-site",
+      "translate": true,
+      "placeholders": []
+    },
+    "site.navigation.search": {
+      "key": "site.navigation.search",
+      "source": "Поиск",
+      "scope": "public",
+      "namespace": "site.navigation",
+      "context": "public-site",
+      "translate": true,
+      "placeholders": []
+    },
+    "site.feed.title": {
+      "key": "site.feed.title",
+      "source": "Лента",
+      "scope": "public",
+      "namespace": "site.feed",
+      "context": "public-site",
+      "translate": true,
+      "placeholders": []
+    },
+    "site.search.placeholder": {
+      "key": "site.search.placeholder",
+      "source": "Поиск публикаций, каналов, имён и тегов…",
+      "scope": "public",
+      "namespace": "site.search",
+      "context": "public-site",
+      "translate": true,
+      "placeholders": []
+    },
+    "common.all": {
+      "key": "common.all",
+      "source": "Все",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "common.cancel": {
+      "key": "common.cancel",
+      "source": "Отмена",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "common.close": {
+      "key": "common.close",
+      "source": "Закрыть",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "common.continue": {
+      "key": "common.continue",
+      "source": "Продолжить",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "common.save": {
+      "key": "common.save",
+      "source": "Сохранить",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.actions": {
+      "key": "i18n.actions",
+      "source": "Действия",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.scope_notification": {
+      "key": "i18n.scope_notification",
+      "source": "Уведомления",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.status": {
+      "key": "i18n.status",
+      "source": "Статус",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    },
+    "i18n.status_draft": {
+      "key": "i18n.status_draft",
+      "source": "Черновик",
+      "scope": "interface",
+      "context": "semantic",
+      "translate": true,
+      "placeholders": []
+    }
+  },
+  "fallbacks": {
+    "ru": [],
+    "en": [
+      "ru"
+    ],
+    "es": [
+      "ru"
+    ],
+    "pt-BR": [
+      "pt",
+      "ru"
+    ],
+    "pt": [
+      "pt-BR",
+      "ru"
+    ],
+    "zz-ZZ": [
+      "ru"
+    ]
+  }
+}

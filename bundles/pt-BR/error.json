@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "pt-BR",
+  "namespace": "error",
+  "messages": {
+    "error.auth_required": "É necessário autenticar-se.",
+    "error.permission_denied": "Você não tem permissão para realizar esta ação.",
+    "error.validation_failed": "Verifique os campos obrigatórios.",
+    "error.version_conflict": "A entidade foi alterada por outro usuário."
+  },
+  "etag": "789d9a99c5edab8819d9473ca500bc3b2cddcc40377c0b303ffcbea7ced6cc96"
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "en",
+  "namespace": "site.feed",
+  "messages": {
+    "site.feed.title": "Feed"
+  },
+  "etag": "a61fc52f244c75a112c0b43772a4b8c17aa89a876cea74ba6e2ed21e7b1ac8f4"
+}

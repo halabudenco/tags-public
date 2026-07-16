@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "es",
+  "namespace": "common",
+  "messages": {
+    "common.all": "Todos",
+    "common.cancel": "Cancelar",
+    "common.close": "Cerrar",
+    "common.continue": "Continuar",
+    "common.none": "Ninguno",
+    "common.open": "Abrir",
+    "common.save": "Guardar",
+    "common.search": "Buscar"
+  },
+  "etag": "9302f7cd5bcecdc86a97d400d9e84f017816ac6ccc1be1e3dc73052337c75e5a"
+}

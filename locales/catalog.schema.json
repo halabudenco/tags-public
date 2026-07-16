@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tags.example/schemas/i18n-catalog.schema.json",
+  "type": "object",
+  "required": ["schemaVersion", "locale", "messages"],
+  "properties": {
+    "schemaVersion": {"type": "string"},
+    "locale": {"type": "string", "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})?$"},
+    "generatedAt": {"type": "string", "format": "date-time"},
+    "messages": {
+      "type": "object",
+      "additionalProperties": {
+        "oneOf": [
+          {"type": "string"},
+          {
+            "type": "object",
+            "properties": {
+              "zero": {"type": "string"},
+              "one": {"type": "string"},
+              "two": {"type": "string"},
+              "few": {"type": "string"},
+              "many": {"type": "string"},
+              "other": {"type": "string"}
+            },
+            "required": ["other"]
+          }
+        ]
+      }
+    }
+  }
+}

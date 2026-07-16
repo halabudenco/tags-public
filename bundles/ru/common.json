@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "ru",
+  "namespace": "common",
+  "messages": {
+    "common.all": "Все",
+    "common.cancel": "Отмена",
+    "common.close": "Закрыть",
+    "common.continue": "Продолжить",
+    "common.none": "Нет",
+    "common.open": "Открыть",
+    "common.save": "Сохранить",
+    "common.search": "Поиск"
+  },
+  "etag": "bf9d093f1d0be2d625879fabf4feaa35898cade96ddba1d4592de427711cb88c"
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "ru",
+  "namespace": "error",
+  "messages": {
+    "error.auth_required": "Требуется вход в систему.",
+    "error.permission_denied": "Недостаточно прав для выполнения действия.",
+    "error.validation_failed": "Проверьте заполнение обязательных полей.",
+    "error.version_conflict": "Сущность была изменена другим пользователем."
+  },
+  "etag": "7bf81684dbafa4d669e0153f6fa162735cf41e7ea50789497f167ff8486a0079"
+}

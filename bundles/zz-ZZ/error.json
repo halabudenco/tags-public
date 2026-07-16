@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "zz-ZZ",
+  "namespace": "error",
+  "messages": {
+    "error.auth_required": "⟦Ťŕëƀüëťšä ṽĥôď ṽ šïšťëḿü. ···⟧",
+    "error.permission_denied": "⟦Ńëďôšťáťôčńô ṕŕáṽ ďĺä ṽÿṕôĺńëńïä ďëĵšťṽïä. ···⟧",
+    "error.validation_failed": "⟦Ṕŕôṽëŕьťë źáṕôĺńëńïë ôƀäźáťëĺьńÿĥ ṕôĺëĵ. ···⟧",
+    "error.version_conflict": "⟦Šüşńôšťь ƀÿĺá ïźḿëńëńá ďŕüǵïḿ ṕôĺьźôṽáťëĺëḿ. ···⟧"
+  },
+  "etag": "92b974ab20630d282aabbeb01c1473c9f44e57369076835423ac1d1392b91785"
+}

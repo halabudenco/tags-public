@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "ru",
+  "namespace": "notification",
+  "messages": {
+    "notification.media_application.approved": "Ваша заявка СМИ «{organization}» одобрена. Канал создан как черновик — активируйте его.",
+    "notification.media_application.changes_requested": "По заявке СМИ «{organization}» запрошены изменения: {comment}",
+    "notification.media_application.rejected": "Ваша заявка СМИ «{organization}» отклонена: {comment}",
+    "notification.publication.blocked_tags": "Публикация {publicationId} снята с показа — нет допустимых тегов.",
+    "notification.publication.restored": "Публикация {publicationId} восстановлена в показе."
+  },
+  "etag": "2931940bdf74fbb1fa4317e03292b1fbef0eec6210a504b6c59cc90a4ced9d90"
+}

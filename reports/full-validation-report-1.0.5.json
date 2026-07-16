@@ -1,0 +1,655 @@
+{
+  "package": "TAGS Localization Platform 1.0.5",
+  "ok": true,
+  "errors": [],
+  "checks": {
+    "json_parse": {
+      "ok": true,
+      "details": {
+        "files": 59
+      }
+    },
+    "required_key_count": {
+      "ok": true,
+      "details": {
+        "required": 386,
+        "total": 712
+      }
+    },
+    "source_fallback_explicit": {
+      "ok": true,
+      "details": {
+        "ru": [],
+        "en": [
+          "ru"
+        ],
+        "es": [
+          "ru"
+        ],
+        "pt-BR": [
+          "pt",
+          "ru"
+        ],
+        "pt": [
+          "pt-BR",
+          "ru"
+        ],
+        "zz-ZZ": [
+          "ru"
+        ]
+      }
+    },
+    "built_in_coverage": {
+      "ok": true,
+      "details": {
+        "ru": {
+          "required": 386,
+          "translated": 386,
+          "missing": 0,
+          "percent": 100.0
+        },
+        "en": {
+          "required": 386,
+          "translated": 386,
+          "missing": 0,
+          "percent": 100.0
+        },
+        "es": {
+          "required": 386,
+          "translated": 386,
+          "missing": 0,
+          "percent": 100.0
+        },
+        "pt-BR": {
+          "required": 386,
+          "translated": 386,
+          "missing": 0,
+          "percent": 100.0
+        },
+        "zz-ZZ": {
+          "required": 386,
+          "translated": 386,
+          "missing": 0,
+          "percent": 100.0
+        }
+      }
+    },
+    "bootstrap_registry_sync": {
+      "ok": true,
+      "details": null
+    },
+    "bootstrap_ru_sync": {
+      "ok": true,
+      "details": null
+    },
+    "bootstrap_en_sync": {
+      "ok": true,
+      "details": null
+    },
+    "bootstrap_es_sync": {
+      "ok": true,
+      "details": null
+    },
+    "bootstrap_pt-BR_sync": {
+      "ok": true,
+      "details": null
+    },
+    "content_value_guard": {
+      "ok": true,
+      "details": null
+    },
+    "content_dom_guard": {
+      "ok": true,
+      "details": null
+    },
+    "content_editor_filter": {
+      "ok": true,
+      "details": null
+    },
+    "architecture_i18n_allowlist": {
+      "ok": true,
+      "details": null
+    },
+    "xliff_namespace": {
+      "ok": true,
+      "details": "{urn:oasis:names:tc:xliff:document:1.2}xliff"
+    },
+    "xliff_unit_count": {
+      "ok": true,
+      "details": {
+        "units": 386,
+        "required": 386
+      }
+    },
+    "api_route_alignment": {
+      "ok": true,
+      "details": {
+        "openapi": [
+          "/v1/admin/i18n/coverage",
+          "/v1/admin/i18n/export",
+          "/v1/admin/i18n/import",
+          "/v1/admin/i18n/keys",
+          "/v1/admin/i18n/keys/{key}/values/{locale}",
+          "/v1/admin/i18n/keys/{key}/values/{locale}/publish",
+          "/v1/admin/i18n/locales",
+          "/v1/admin/i18n/releases",
+          "/v1/admin/i18n/releases/next-edit-cycle",
+          "/v1/admin/i18n/releases/{release_id}/approve",
+          "/v1/admin/i18n/releases/{release_id}/fail",
+          "/v1/admin/i18n/releases/{release_id}/publish",
+          "/v1/admin/i18n/releases/{release_id}/supersede",
+          "/v1/i18n/bundles/{locale}/{namespace}",
+          "/v1/i18n/locales",
+          "/v1/i18n/releases/current"
+        ],
+        "routes": [
+          "/v1/admin/i18n/coverage",
+          "/v1/admin/i18n/export",
+          "/v1/admin/i18n/import",
+          "/v1/admin/i18n/keys",
+          "/v1/admin/i18n/keys/{key}/values/{locale}",
+          "/v1/admin/i18n/keys/{key}/values/{locale}/publish",
+          "/v1/admin/i18n/locales",
+          "/v1/admin/i18n/releases",
+          "/v1/admin/i18n/releases/next-edit-cycle",
+          "/v1/admin/i18n/releases/{release_id}/approve",
+          "/v1/admin/i18n/releases/{release_id}/fail",
+          "/v1/admin/i18n/releases/{release_id}/publish",
+          "/v1/admin/i18n/releases/{release_id}/supersede",
+          "/v1/i18n/bundles/{locale}/{namespace}",
+          "/v1/i18n/locales",
+          "/v1/i18n/releases/current"
+        ]
+      }
+    },
+    "operation_ids_unique": {
+      "ok": true,
+      "details": [
+        "listLocales",
+        "getPublishedBundle",
+        "getCurrentTranslationRelease",
+        "createLocale",
+        "listTranslationKeys",
+        "createTranslationKey",
+        "upsertTranslationValue",
+        "publishTranslationValue",
+        "getTranslationCoverage",
+        "createTranslationRelease",
+        "importTranslationCatalog",
+        "exportTranslationCatalog",
+        "approveTranslationRelease",
+        "publishTranslationRelease",
+        "supersedeTranslationRelease",
+        "beginNextTranslationReleaseCycle",
+        "failTranslationRelease"
+      ]
+    },
+    "schema_v1_dependency_documented": {
+      "ok": true,
+      "details": null
+    },
+    "placeholder_validation": {
+      "ok": true,
+      "details": "OK: placeholders match source catalog\n"
+    },
+    "static_interface_registered": {
+      "ok": true,
+      "details": "OK: all static interface strings are registered (702 catalog entries).\n"
+    },
+    "node_check_admin": {
+      "ok": true,
+      "details": ""
+    },
+    "node_check_public": {
+      "ok": true,
+      "details": ""
+    },
+    "public_runtime_regression": {
+      "ok": true,
+      "details": "public i18n runtime: ok\n"
+    },
+    "admin_runtime_regression": {
+      "ok": true,
+      "details": "admin i18n runtime: ok\nI18n bootstrap unavailable; Russian source UI remains active. SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)\n    at JSON.parse (<anonymous>)\n    at Object.init (eval at <anonymous> (file:///mnt/data/TAGS-Localization-Platform-1.0.5/tools/test-admin-i18n-runtime.mjs:25:1), <anonymous>:10:25)\n    at file:///mnt/data/TAGS-Localization-Platform-1.0.5/tools/test-admin-i18n-runtime.mjs:28:32\n    at getActual (node:assert:531:5)\n    at Function.doesNotThrow (node:assert:697:32)\n    at file:///mnt/data/TAGS-Localization-Platform-1.0.5/tools/test-admin-i18n-runtime.mjs:28:8\n"
+    },
+    "public_demo_reference_loader": {
+      "ok": true,
+      "details": null
+    },
+    "admin_bootstrap_guard": {
+      "ok": true,
+      "details": null
+    },
+    "entries_memoization": {
+      "ok": true,
+      "details": null
+    },
+    "search_debounce": {
+      "ok": true,
+      "details": null
+    },
+    "managed_dom_guard": {
+      "ok": true,
+      "details": null
+    },
+    "shared_escape_helper": {
+      "ok": true,
+      "details": null
+    },
+    "orm_field_reviewed_by": {
+      "ok": true,
+      "details": null
+    },
+    "orm_field_published_by": {
+      "ok": true,
+      "details": null
+    },
+    "orm_field_reviewed_at": {
+      "ok": true,
+      "details": null
+    },
+    "orm_field_published_at": {
+      "ok": true,
+      "details": null
+    },
+    "orm_field_created_by": {
+      "ok": true,
+      "details": null
+    },
+    "release_guard_bound": {
+      "ok": true,
+      "details": null
+    },
+    "service_write_guard": {
+      "ok": true,
+      "details": null
+    },
+    "namespace_coverage_catalog_filter": {
+      "ok": true,
+      "details": {
+        "locales": [
+          "en",
+          "es",
+          "pt-BR",
+          "ru",
+          "zz-ZZ"
+        ],
+        "output": "{\n  \"en\": {\n    \"common\": {\n      \"total\": 8,\n      \"translated\": 8,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"error\": {\n      \"total\": 4,\n      \"translated\": 4,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"i18n\": {\n      \"total\": 44,\n      \"translated\": 44,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"legacy\": {\n      \"total\": 321,\n      \"translated\": 321,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"notification.media_application\": {\n      \"total\": 3,\n      \"translated\": 3,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"notification.publication\": {\n      \"total\": 2,\n      \"translated\": 2,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.feed\": {\n      \"total\": 1,\n      \"translated\": 1,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.navigation\": {\n      \"total\": 2,\n      \"translated\": 2,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.search\": {\n      \"total\": 1,\n      \"translated\": 1,\n      \"missing\": 0,\n      \"percent\": 100.0\n    }\n  },\n  \"es\": {\n    \"common\": {\n      \"total\": 8,\n      \"translated\": 8,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"error\": {\n      \"total\": 4,\n      \"translated\": 4,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"i18n\": {\n      \"total\": 44,\n      \"translated\": 44,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"legacy\": {\n      \"total\": 321,\n      \"translated\": 321,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"notification.media_application\": {\n      \"total\": 3,\n      \"translated\": 3,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"notification.publication\": {\n      \"total\": 2,\n      \"translated\": 2,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.feed\": {\n      \"total\": 1,\n      \"translated\": 1,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.navigation\": {\n      \"total\": 2,\n      \"translated\": 2,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.search\": {\n      \"total\": 1,\n      \"translated\": 1,\n      \"missing\": 0,\n      \"percent\": 100.0\n    }\n  },\n  \"pt-BR\": {\n    \"common\": {\n      \"total\": 8,\n      \"translated\": 8,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"error\": {\n      \"total\": 4,\n      \"translated\": 4,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"i18n\": {\n      \"total\": 44,\n      \"translated\": 44,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"legacy\": {\n      \"total\": 321,\n      \"translated\": 321,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"notification.media_application\": {\n      \"total\": 3,\n      \"translated\": 3,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"notification.publication\": {\n      \"total\": 2,\n      \"translated\": 2,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.feed\": {\n      \"total\": 1,\n      \"translated\": 1,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.navigation\": {\n      \"total\": 2,\n      \"translated\": 2,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.search\": {\n      \"total\": 1,\n      \"translated\": 1,\n      \"missing\": 0,\n      \"percent\": 100.0\n    }\n  },\n  \"ru\": {\n    \"common\": {\n      \"total\": 8,\n      \"translated\": 8,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"error\": {\n      \"total\": 4,\n      \"translated\": 4,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"i18n\": {\n      \"total\": 44,\n      \"translated\": 44,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"legacy\": {\n      \"total\": 321,\n      \"translated\": 321,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"notification.media_application\": {\n      \"total\": 3,\n      \"translated\": 3,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"notification.publication\": {\n      \"total\": 2,\n      \"translated\": 2,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.feed\": {\n      \"total\": 1,\n      \"translated\": 1,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.navigation\": {\n      \"total\": 2,\n      \"translated\": 2,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.search\": {\n      \"total\": 1,\n      \"translated\": 1,\n      \"missing\": 0,\n      \"percent\": 100.0\n    }\n  },\n  \"zz-ZZ\": {\n    \"common\": {\n      \"total\": 8,\n      \"translated\": 8,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"error\": {\n      \"total\": 4,\n      \"translated\": 4,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"i18n\": {\n      \"total\": 44,\n      \"translated\": 44,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"legacy\": {\n      \"total\": 321,\n      \"translated\": 321,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"notification.media_application\": {\n      \"total\": 3,\n      \"translated\": 3,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"notification.publication\": {\n      \"total\": 2,\n      \"translated\": 2,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.feed\": {\n      \"total\": 1,\n      \"translated\": 1,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.navigation\": {\n      \"total\": 2,\n      \"translated\": 2,\n      \"missing\": 0,\n      \"percent\": 100.0\n    },\n    \"site.search\": {\n      \"total\": 1,\n      \"translated\": 1,\n      \"missing\": 0,\n      \"percent\": 100.0\n    }\n  }\n}\n"
+      }
+    },
+    "deterministic_bundle_build": {
+      "ok": true,
+      "details": "{\n  \"ok\": true,\n  \"left_hash\": \"e9927ab3e0f0f1e5408f55895218896bd1ebb358432574fe107249c671f2db3f\",\n  \"right_hash\": \"e9927ab3e0f0f1e5408f55895218896bd1ebb358432574fe107249c671f2db3f\"\n}\n"
+    },
+    "unknown_translation_keys": {
+      "ok": true,
+      "details": {
+        "unknown": [],
+        "output": "{\n  \"ok\": true,\n  \"used\": 39,\n  \"registered\": 386,\n  \"unknown_used\": [],\n  \"orphan_registered\": [\n    \"common.all\",\n    \"common.cancel\",\n    \"common.close\",\n    \"common.open\",\n    \"common.search\",\n    \"error.auth_required\",\n    \"error.permission_denied\",\n    \"error.validation_failed\",\n    \"error.version_conflict\",\n    \"i18n.actions\",\n    \"i18n.coverage\",\n    \"i18n.fallback\",\n    \"i18n.language_switcher\",\n    \"i18n.scope_error\",\n    \"i18n.scope_interface\",\n    \"i18n.scope_notification\",\n    \"i18n.scope_runtime\",\n    \"notification.media_application.approved\",\n    \"notification.media_application.changes_requested\",\n    \"notification.media_application.rejected\",\n    \"notification.publication.blocked_tags\",\n    \"notification.publication.restored\",\n    \"site.feed.title\",\n    \"site.navigation.home\",\n    \"site.navigation.search\",\n    \"site.search.placeholder\"\n  ]\n}\n"
+      }
+    },
+    "single_canonical_manifest": {
+      "ok": true,
+      "details": [
+        "manifest.json"
+      ]
+    },
+    "babel_dependency": {
+      "ok": true,
+      "details": null
+    },
+    "cldr_plural_rules": {
+      "ok": true,
+      "details": null
+    },
+    "source_update_stale_in_service": {
+      "ok": true,
+      "details": null
+    },
+    "timezone_aware_orm_defaults": {
+      "ok": true,
+      "details": null
+    },
+    "admin_rbac_dependencies": {
+      "ok": true,
+      "details": null
+    },
+    "release_failed_path": {
+      "ok": true,
+      "details": null
+    },
+    "precompiled_release_bundles": {
+      "ok": true,
+      "details": null
+    },
+    "production_in_memory_guard": {
+      "ok": true,
+      "details": null
+    },
+    "stale_trigger": {
+      "ok": true,
+      "details": null
+    },
+    "translation_search_indexes": {
+      "ok": true,
+      "details": null
+    },
+    "public_prefetch": {
+      "ok": true,
+      "details": null
+    },
+    "params_parse_observable": {
+      "ok": true,
+      "details": null
+    },
+    "python_compile": {
+      "ok": true,
+      "details": ""
+    },
+    "backend_unit_tests": {
+      "ok": true,
+      "details": ".....................................                                    [100%]\n37 passed in 3.94s\n"
+    },
+    "chromium_regression": {
+      "ok": true,
+      "details": {
+        "package": "TAGS Localization Platform 1.0.5",
+        "tests": [
+          {
+            "name": "ArchitectureAudit passes",
+            "ok": true,
+            "details": {
+              "ok": true,
+              "findings": [],
+              "commandLiterals": [
+                "ad_slot.create",
+                "ad_slot.delete",
+                "ad_slot.disable",
+                "ad_slot.enable",
+                "ad_slot.update",
+                "channel.activate",
+                "channel.change_owner",
+                "channel.create",
+                "channel.edit",
+                "channel.hide",
+                "channel.owner_transfer",
+                "channel.restore",
+                "channel.resume",
+                "channel.suspend",
+                "channel.unhide",
+                "channel.unsuspend",
+                "channel.update",
+                "material.activate",
+                "material.create",
+                "material.hide",
+                "material.history_import",
+                "material.restore",
+                "material.save_draft",
+                "material.update",
+                "media_application.approve",
+                "media_application.changes_request",
+                "media_application.reject",
+                "media_application.review_start",
+                "membership.add",
+                "membership.permission_update",
+                "membership.reinstate",
+                "membership.restore",
+                "membership.revoke",
+                "membership.update",
+                "notification.create",
+                "notification.read",
+                "notification.read_all",
+                "publication.create_draft",
+                "publication.distribution",
+                "publication.distribution_recalculate",
+                "publication.draft_create",
+                "publication.draft_create_denied",
+                "publication.draft_denied",
+                "publication.draft_save",
+                "publication.hide",
+                "publication.publish",
+                "publication.restore",
+                "publication.save_draft",
+                "publication.tag_unlink",
+                "publication.update",
+                "settings.update",
+                "smi.approve",
+                "smi.changes_requested",
+                "smi.reject",
+                "smi.to_review",
+                "story.add_pub",
+                "story.archive",
+                "story.archive_draft",
+                "story.create",
+                "story.edit",
+                "story.hide",
+                "story.publication_add",
+                "story.publication_remove",
+                "story.publication_reorder",
+                "story.publish",
+                "story.remove_pub",
+                "story.reorder",
+                "story.restore",
+                "story.update",
+                "tag.approve",
+                "tag.create_geo",
+                "tag.create_pending",
+                "tag.reject",
+                "tag.reject_link",
+                "tag.rename",
+                "tag.synonym",
+                "tag.synonym_remove",
+                "tag.unsynonym",
+                "trusted_author.grant",
+                "trusted_author.revoke",
+                "user.block",
+                "user.create",
+                "user.permission_update",
+                "user.system_permission_update",
+                "user.trusted_grant",
+                "user.trusted_revoke",
+                "user.unblock",
+                "user.update"
+              ],
+              "checkedAt": "2026-07-16T11:54:19.886Z"
+            }
+          },
+          {
+            "name": "RuntimeIntegrity passes",
+            "ok": true,
+            "details": {
+              "ok": true,
+              "errors": [],
+              "warnings": [],
+              "checkedAt": "2026-07-16T11:54:19.880Z"
+            }
+          },
+          {
+            "name": "Permission QA passes",
+            "ok": true,
+            "details": {
+              "ok": true,
+              "results": [
+                {
+                  "name": "admin is system admin",
+                  "actual": true,
+                  "expected": true,
+                  "pass": true
+                },
+                {
+                  "name": "verified owner publishes own active СМИ channel",
+                  "actual": true,
+                  "expected": true,
+                  "pass": true
+                },
+                {
+                  "name": "unrelated verified user cannot publish чужой канал",
+                  "actual": false,
+                  "expected": false,
+                  "pass": true
+                },
+                {
+                  "name": "non-KYC reader cannot publish",
+                  "actual": false,
+                  "expected": false,
+                  "pass": true
+                },
+                {
+                  "name": "blocked actor cannot edit story channel",
+                  "actual": false,
+                  "expected": false,
+                  "pass": true
+                },
+                {
+                  "name": "editor with manage_members cannot modify self",
+                  "actual": false,
+                  "expected": false,
+                  "pass": true
+                },
+                {
+                  "name": "editor with manage_members can modify other",
+                  "actual": true,
+                  "expected": true,
+                  "pass": true
+                },
+                {
+                  "name": "editor without can_publish cannot publish",
+                  "actual": false,
+                  "expected": false,
+                  "pass": true
+                },
+                {
+                  "name": "admin can manage media applications",
+                  "actual": true,
+                  "expected": true,
+                  "pass": true
+                },
+                {
+                  "name": "ordinary user cannot manage media applications",
+                  "actual": false,
+                  "expected": false,
+                  "pass": true
+                }
+              ],
+              "checkedAt": "2026-07-16T11:54:19.880Z"
+            }
+          },
+          {
+            "name": "Bootstrap parsed normally",
+            "ok": true,
+            "details": null
+          },
+          {
+            "name": "Localization status header translated",
+            "ok": true,
+            "details": "СТАТУС"
+          },
+          {
+            "name": "Localization draft option translated",
+            "ok": true,
+            "details": "Черновик"
+          },
+          {
+            "name": "Localization UI marked managed",
+            "ok": true,
+            "details": null
+          },
+          {
+            "name": "Explicit empty translation preserved",
+            "ok": true,
+            "details": {
+              "value": "",
+              "translated": 386,
+              "hasValue": true
+            }
+          },
+          {
+            "name": "Entries memoization and invalidation",
+            "ok": true,
+            "details": {
+              "same": true,
+              "changed": true
+            }
+          },
+          {
+            "name": "Search is debounced",
+            "ok": true,
+            "details": 1
+          },
+          {
+            "name": "Public demo loads Russian",
+            "ok": true,
+            "details": null
+          },
+          {
+            "name": "Public demo switches to English",
+            "ok": true,
+            "details": null
+          },
+          {
+            "name": "Editorial content remains unchanged",
+            "ok": true,
+            "details": null
+          },
+          {
+            "name": "Public demo has no console errors",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "Public demo has no page errors",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "Admin has no console errors",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "Admin has no page errors",
+            "ok": true,
+            "details": []
+          }
+        ],
+        "console_errors": [],
+        "page_errors": [],
+        "passed": 17,
+        "total": 17,
+        "ok": true
+      }
+    }
+  },
+  "coverage": {
+    "ru": {
+      "required": 386,
+      "translated": 386,
+      "missing": 0,
+      "percent": 100.0
+    },
+    "en": {
+      "required": 386,
+      "translated": 386,
+      "missing": 0,
+      "percent": 100.0
+    },
+    "es": {
+      "required": 386,
+      "translated": 386,
+      "missing": 0,
+      "percent": 100.0
+    },
+    "pt-BR": {
+      "required": 386,
+      "translated": 386,
+      "missing": 0,
+      "percent": 100.0
+    },
+    "zz-ZZ": {
+      "required": 386,
+      "translated": 386,
+      "missing": 0,
+      "percent": 100.0
+    }
+  }
+}

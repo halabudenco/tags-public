@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "zz-ZZ",
+  "namespace": "notification",
+  "messages": {
+    "notification.media_application.approved": "⟦Ṽáŝá źáäṽķá ŠḾÏ «{organization}» ôďôƀŕëńá. Ķáńáĺ šôźďáń ķáķ čëŕńôṽïķ — áķťïṽïŕüĵťë ëǵô. ···⟧",
+    "notification.media_application.changes_requested": "⟦Ṕô źáäṽķë ŠḾÏ «{organization}» źáṕŕôŝëńÿ ïźḿëńëńïä: {comment} ···⟧",
+    "notification.media_application.rejected": "⟦Ṽáŝá źáäṽķá ŠḾÏ «{organization}» ôťķĺôńëńá: {comment} ···⟧",
+    "notification.publication.blocked_tags": "⟦Ṕüƀĺïķáçïä {publicationId} šńäťá š ṕôķáźá — ńëť ďôṕüšťïḿÿĥ ťëǵôṽ. ···⟧",
+    "notification.publication.restored": "⟦Ṕüƀĺïķáçïä {publicationId} ṽôššťáńôṽĺëńá ṽ ṕôķáźë. ···⟧"
+  },
+  "etag": "1c8eaa86f2353ce89318602309fd1881fbce7e968d86fcb27d6ce8b0a5679aa0"
+}

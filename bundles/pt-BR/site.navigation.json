@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "pt-BR",
+  "namespace": "site.navigation",
+  "messages": {
+    "site.navigation.home": "Início",
+    "site.navigation.search": "Buscar"
+  },
+  "etag": "ccb790c05bc37fae53535b82a35178b1c5c8319a7a99cb6c8e7877652cc0c7d6"
+}

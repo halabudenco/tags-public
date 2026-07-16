@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "ru",
+  "namespace": "site.feed",
+  "messages": {
+    "site.feed.title": "Лента"
+  },
+  "etag": "3395b2083206338ea7e3c04a152ba22e1b669ba6ea55a05f26fad5498dbb74a0"
+}

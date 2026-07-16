@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "locale": "pt-BR",
+  "namespace": "site.search",
+  "messages": {
+    "site.search.placeholder": "Buscar publicações, canais, nomes e tags…"
+  },
+  "etag": "ad0af02954bc9b0361e1261b4ea6cc1fa92c6f4d4a202a87074eafff54122fc1"
+}
